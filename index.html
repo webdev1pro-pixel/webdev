@@ -1,246 +1,261 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="no-js" data-theme="light">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Web Dev — مواقع تجيب طلبات</title>
 <meta name="description" content="نبني صفحات ومواقع للمنشآت الصغيرة والمتوسطة: تشرح ما تقدمه في الشاشة الأولى، وتأخذ من الزائر ما يحتاجه، وتوصله إليك.">
-<meta name="theme-color" content="#0F3D35" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B1714" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F3EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1512" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Tajawal-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/Tajawal-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/Tajawal-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/IBMPlexSansArabic-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/IBMPlexSansArabic-600-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var t=localStorage.getItem('webdev-theme');var d=document.documentElement;d.setAttribute('data-theme',t==='dark'?'dark':'light');var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0B1714':'#0F3D35');}catch(e){}</script>
+<script>try{var t=localStorage.getItem('webdev-theme');var d=document.documentElement;d.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 
-<div class="sticky-top">
-  <a class="neon-bar" href="#services" aria-label="خصم خمسة عشر بالمئة على الباقات عند الحجز قبل الحادي عشر من يناير ألفين وسبعة وعشرين — انتقل إلى الباقات">
-    <span class="neon-dot" aria-hidden="true"></span>
-    <span class="neon-txt">خصم <b>١٥٪</b> على الباقات عند الحجز قبل ١١ يناير ٢٠٢٧</span>
-    <span class="neon-cta" aria-hidden="true">شاهد الباقات</span>
-  </a>
-
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="#top" aria-label="Web Dev — أول الصفحة">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6.2 9.2 9 12l-2.8 2.8"/><path d="M12.6 15.2h5.2"/>
-        </svg>
-      </span>
-      <span class="brand-txt">
-        <span class="brand-name">Web Dev</span>
-        <span class="brand-sub">تصميم وبناء مواقع</span>
-      </span>
-    </a>
-    <div class="head-tools">
-      <nav class="nav" aria-label="أقسام الصفحة">
-        <a href="#services">الباقات</a>
-        <a href="#how">كيف نعمل</a>
-        <a href="#work">مواقعنا</a>
-        <a href="#contact" class="nav-cta">تواصل</a>
-      </nav>
-      <button class="theme-btn" type="button" id="themeToggle" aria-label="تبديل الوضع الغامق" aria-pressed="false">
-        <span class="theme-ico theme-ico--sun" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>
-        </span>
-        <span class="theme-ico theme-ico--moon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.4A8.2 8.2 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z"/></svg>
-        </span>
-        <span class="theme-txt">الوضع الغامق</span>
-      </button>
-    </div>
+<div class="rule-bar">
+  <div class="wrap rule-bar-in">
+    <p class="kicker">منشأة مواقع للمنشآت الصغيرة والمتوسطة</p>
+    <p class="kicker kicker--end">القاهرة · نعمل عن بُعد</p>
   </div>
-</header>
 </div>
 
+<header class="head">
+  <div class="wrap head-in">
+    <a class="wordmark" href="#top">Web&nbsp;Dev</a>
+    <nav class="head-nav" aria-label="أقسام الصفحة">
+      <a href="#services">الباقات</a>
+      <a href="#difference">الفارق</a>
+      <a href="#how">كيف نعمل</a>
+      <a href="#work">المواقع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <button class="theme-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="تبديل الوضع الغامق">
+      <span class="theme-dot" aria-hidden="true"></span>
+      <span class="theme-lbl">غامق</span>
+    </button>
+  </div>
+</header>
+
 <main id="main">
+
+  <!-- ============ ٠١ الشاشة الأولى ============ -->
   <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">من أول فكرة حتى آخر زر</p>
-        <h1>موقعك يستقبل طلب عميلك في <span class="nw">منتصف الليل</span>، ويوصلك مكتوبًا.</h1>
-        <p class="lead">
-          نبني صفحات ومواقع للمنشآت الصغيرة والمتوسطة. يعرف الزائر من الشاشة الأولى ما تقدمه، ويرسل المقاس أو الموعد أو الرقم. تفتح في الصباح فتجد طلبات بأسماء.
-        </p>
-        <div class="actions">
-          <a class="btn btn--primary" href="#work">شاهد المواقع</a>
-          <a class="btn btn--ghost" href="#contact">تواصل معنا</a>
-        </div>
-        <ul class="hero-facts">
-          <li><b>من ١٠ أيام</b><span>لصفحة واحدة جاهزة، بعد استلام المحتوى</span></li>
-          <li><b>أربعة</b><span>مواقع كاملة لكل نشاط</span></li>
-          <li><b>ملفات كاملة</b><span>تُسلَّم لك عند التسليم</span></li>
-        </ul>
+    <div class="wrap">
+      <div class="hero-top">
+        <p class="folio">٠١ <span>الشاشة الأولى</span></p>
+        <p class="folio folio--end">تصميم وبناء مواقع</p>
       </div>
 
-      <div class="hero-show">
-        <div class="show-card atropos" data-tilt>
-          <div class="atropos-scale"><div class="atropos-rotate"><div class="atropos-inner">
-          <div class="show-top">
-            <span class="show-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          </div>
-          <h2>خشبان للأثاث التفصيلي</h2>
-          <p class="show-sub">محل أثاث في المعادي، صفحة واحدة</p>
-          <ul class="show-rows">
-            <li><span>الشاشة الأولى</span><b>وعد واحد واضح</b></li>
-            <li><span>الاستمارة</span><b>خمسة حقول</b></li>
-            <li><span>ما يصل إليك</span><b>طلب فيه المقاس والمنطقة</b></li>
-          </ul>
-          <div class="show-foot">
-            <span class="show-bar"><i style="--w:78%"></i></span>
-            <span class="show-note">زيارة تتحول إلى طلب</span>
-          </div>
-          </div></div></div>
+      <h1 class="display">
+        موقعك يستقبل طلب عميلك<br>
+        في <span class="mark">منتصف الليل</span>،
+        ويوصلك <em>مكتوبًا</em>.
+      </h1>
+
+      <div class="hero-body">
+        <p class="lead">
+          نبني صفحات ومواقع للمنشآت الصغيرة والمتوسطة. يعرف الزائر من الشاشة الأولى ما تقدمه،
+          ويرسل المقاس أو الموعد أو الرقم. تفتح في الصباح فتجد طلبات بأسماء.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn--solid" href="#work">شاهد المواقع</a>
+          <a class="btn btn--line" href="#contact">تواصل معنا</a>
         </div>
       </div>
+
+      <div class="hero-grid">
+        <div class="sheet" aria-label="ورقة مشروع">
+          <p class="sheet-head"><span>ورقة مشروع</span><span>خشبان للأثاث التفصيلي</span></p>
+          <dl class="sheet-rows">
+            <div><dt>الشاشة الأولى</dt><dd>وعد واحد واضح</dd></div>
+            <div><dt>الاستمارة</dt><dd>خمسة حقول</dd></div>
+            <div><dt>ما يصل إليك</dt><dd>المقاس والمنطقة والرقم</dd></div>
+            <div><dt>المدة</dt><dd>من ١٠ أيام</dd></div>
+          </dl>
+          <p class="stamp" aria-hidden="true">طلب<br>مكتمل</p>
+        </div>
+
+        <dl class="facts">
+          <div><dt>من ١٠ أيام</dt><dd>لصفحة واحدة جاهزة، بعد استلام المحتوى</dd></div>
+          <div><dt>أربعة</dt><dd>مواقع كاملة لكل نشاط</dd></div>
+          <div><dt>ملفات كاملة</dt><dd>تُسلَّم لك عند التسليم</dd></div>
+          <div><dt>الرد في نفس اليوم</dt><dd>وأقصى مدة ٢٤ ساعة</dd></div>
+        </dl>
+      </div>
+
+      <nav class="index" aria-label="فهرس الصفحة">
+        <a href="#services"><b>٠١</b><span>الباقات</span></a>
+        <a href="#difference"><b>٠٢</b><span>الفارق</span></a>
+        <a href="#how"><b>٠٣</b><span>كيف نعمل</span></a>
+        <a href="#work"><b>٠٤</b><span>المواقع</span></a>
+        <a href="#contact"><b>٠٥</b><span>تواصل</span></a>
+      </nav>
     </div>
   </section>
 
-  <section class="section" id="services">
+  <!-- ============ ٠٢ الباقات ============ -->
+  <section class="band" id="services">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">الباقات</p>
-        <h2>كل باقة تعالج حاجة واحدة في عملك</h2>
-        <p class="sec-lead">أربع حالات تتكرر في المنشآت الصغيرة. تنقّل بين الباقات، واختر ما يناسبك، ويصل اختيارك مع طلبك.</p>
+        <p class="folio">٠٢ <span>الباقات</span></p>
+        <h2 class="display display--2">كل باقة تعالج حاجة واحدة في عملك.</h2>
+        <p class="sec-lead">
+          أربع حالات تتكرر في المنشآت الصغيرة. افتح الباقة التي تشبه حالتك،
+          ويصل اختيارك مع طلبك.
+        </p>
       </div>
 
-      <div class="slider" data-slider>
-        <div class="slider-head">
-          <div class="slider-nav">
-            <button class="s-btn" type="button" data-dir="prev" aria-label="الباقة السابقة">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
-            </button>
-            <button class="s-btn" type="button" data-dir="next" aria-label="الباقة التالية">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
-            </button>
-          </div>
-          <p class="slider-count" aria-live="polite"><b data-count>1</b> من <span data-total>4</span></p>
-        </div>
-
-        <div class="track" data-track tabindex="0" role="group" aria-label="الباقات">
-          <article class="pkg" data-pkg="صفحة واحدة تجيب طلبًا">
-            <p class="pkg-num">01</p>
-            <h3>صفحة واحدة تجيب طلبًا</h3>
-            <p class="pkg-out">عميل يصل من إعلان على الهاتف ويسأل عن السعر. الصفحة تشرح ما تقدمه، وتأخذ منه المقاس والمنطقة والرقم، فيصلك السؤال طلبًا مكتملًا.</p>
-            <ul class="pkg-list">
+      <div class="ledger" data-track>
+        <details class="row pkg" data-pkg="صفحة واحدة تجيب طلبًا" open>
+          <summary>
+            <span class="row-num">٠١</span>
+            <span class="row-main">
+              <span class="row-title">صفحة واحدة تجيب طلبًا</span>
+              <span class="row-out">عميل يصل من إعلان على الهاتف، ويترك طلبه مكتملًا.</span>
+            </span>
+            <span class="row-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="row-body">
+            <ul class="ticks">
               <li>شاشة أولى تقول ما تقدمه في سطر</li>
               <li>استمارة طلب بحقول قليلة</li>
               <li>رسالة واتساب جاهزة بالطلب</li>
               <li>التسليم من ١٠ أيام بعد استلام المحتوى</li>
             </ul>
-            <button class="pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
-          </article>
+            <button class="pick pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
+          </div>
+        </details>
 
-          <article class="pkg" data-pkg="موقع شركة كامل">
-            <p class="pkg-num">02</p>
-            <h3>موقع شركة كامل</h3>
-            <p class="pkg-out">من يبحث عن اسم شركتك يجد شركة عاملة: خدمات، وفروع، وطريقة تواصل. وكل صفحة بالشكل نفسه، فيتذكرك من رآك في مكانين.</p>
-            <ul class="pkg-list">
+        <details class="row pkg" data-pkg="موقع شركة كامل">
+          <summary>
+            <span class="row-num">٠٢</span>
+            <span class="row-main">
+              <span class="row-title">موقع شركة كامل</span>
+              <span class="row-out">من يبحث عن اسم شركتك يجد شركة عاملة: خدمات وفروع وطريقة تواصل.</span>
+            </span>
+            <span class="row-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="row-body">
+            <ul class="ticks">
               <li>من خمس إلى عشر صفحات</li>
               <li>شكل واحد على كل الصفحات</li>
               <li>صفحة تواصل بكل الطرق</li>
               <li>التسليم ١٠-١٤ يومًا بعد استلام المحتوى</li>
             </ul>
-            <button class="pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
-          </article>
+            <button class="pick pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
+          </div>
+        </details>
 
-          <article class="pkg" data-pkg="حجز بمواعيد حقيقية">
-            <p class="pkg-num">03</p>
-            <h3>حجز بمواعيد حقيقية</h3>
-            <p class="pkg-out">بدلًا من الرد على سؤال المواعيد طوال اليوم، يعرض الجدول الأوقات المتاحة، ويحجز الزائر بنفسه، ويصل التأكيد على واتساب.</p>
-            <ul class="pkg-list">
+        <details class="row pkg" data-pkg="حجز بمواعيد حقيقية">
+          <summary>
+            <span class="row-num">٠٣</span>
+            <span class="row-main">
+              <span class="row-title">حجز بمواعيد حقيقية</span>
+              <span class="row-out">بدلًا من الرد على سؤال المواعيد طوال اليوم، يحجز الزائر بنفسه.</span>
+            </span>
+            <span class="row-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="row-body">
+            <ul class="ticks">
               <li>جدول مواعيد يُحدَّث</li>
               <li>تأكيد على واتساب</li>
               <li>منع الحجز المكرر</li>
               <li>التسليم ١٠-١٤ يومًا بعد استلام المحتوى</li>
             </ul>
-            <button class="pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
-          </article>
+            <button class="pick pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
+          </div>
+        </details>
 
-          <article class="pkg" data-pkg="شكل موحّد للمنشأة">
-            <p class="pkg-num">04</p>
-            <h3>شكل موحّد للمنشأة</h3>
-            <p class="pkg-out">العلامة والألوان نفسها على الموقع، والفاتورة، واللافتة، وحساب التواصل. تظهر بالشكل نفسه في كل مكان يراها فيه عميلك.</p>
-            <ul class="pkg-list">
+        <details class="row pkg" data-pkg="شكل موحّد للمنشأة">
+          <summary>
+            <span class="row-num">٠٤</span>
+            <span class="row-main">
+              <span class="row-title">شكل موحّد للمنشأة</span>
+              <span class="row-out">العلامة والألوان نفسها على الموقع والفاتورة واللافتة وحساب التواصل.</span>
+            </span>
+            <span class="row-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="row-body">
+            <ul class="ticks">
               <li>علامة مرسومة للمنشأة</li>
               <li>ألوان وخطوط لكل شيء</li>
               <li>تطبيقات على اللافتة والفاتورة</li>
               <li>التسليم ١٠-١٤ يومًا بعد استلام المحتوى</li>
             </ul>
-            <button class="pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
-          </article>
-        </div>
-        <div class="slider-dots" data-dots aria-label="اختيار الباقة"></div>
-        <p class="fineprint fineprint--small">الخصم ١٥٪ يُحسب على قيمة الباقة، ويُثبَّت عند دفع العربون. العرض ساري حتى ١١ يناير ٢٠٢٧.</p>
+            <button class="pick pkg-pick" type="button" aria-pressed="false">اختيار هذه الباقة</button>
+          </div>
+        </details>
+      </div>
 
+      <div class="table-block">
         <div class="cmp">
           <button class="cmp-btn" type="button" data-compare-toggle aria-expanded="false" aria-controls="cmpTable">
             <span>قارن ما يشمله كل مستوى</span>
             <span class="cmp-ico" aria-hidden="true"></span>
           </button>
           <div class="cmp-wrap" id="cmpTable" data-compare hidden>
-            <table class="cmp-table">
-              <caption>ما يشمله العمل في كل مستوى</caption>
-              <thead>
-                <tr>
-                  <th scope="col">ما يشمله العمل</th>
-                  <th scope="col">صفحة واحدة</th>
-                  <th scope="col">موقع شركة</th>
-                  <th scope="col">حجز بمواعيد</th>
-                  <th scope="col">شكل موحّد</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">شاشة أولى مكتوبة</th><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">استمارة طلب أو حجز</th><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">من خمس إلى عشر صفحات</th><td class="no">لا</td><td class="yes">يشمل</td><td class="no">لا</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">جدول مواعيد وحجز مؤكد</th><td class="no">لا</td><td class="no">لا</td><td class="yes">يشمل</td><td class="no">لا</td></tr>
-                <tr><th scope="row">علامة وألوان موحّدة</th><td class="no">لا</td><td class="no">لا</td><td class="no">لا</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">ربط واتساب</th><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">النص يُكتب معك</th><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">مراجعة على هاتف حقيقي</th><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-                <tr><th scope="row">التسليم من ١٠ أيام</th><td class="yes">يشمل</td><td class="no">لا</td><td class="no">لا</td><td class="no">لا</td></tr>
-                <tr><th scope="row">التسليم ١٠-١٤ يومًا</th><td class="no">لا</td><td class="yes">يشمل</td><td class="yes">يشمل</td><td class="yes">يشمل</td></tr>
-              </tbody>
-            </table>
+            <div class="table-scroll">
+              <table class="matrix">
+                <caption>ما يشمله العمل في كل مستوى</caption>
+                <thead>
+                  <tr><th scope="col">ما يشمله العمل</th><th scope="col">صفحة واحدة</th><th scope="col">موقع شركة</th><th scope="col">حجز بمواعيد</th><th scope="col">شكل موحّد</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">شاشة أولى مكتوبة</th><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">استمارة طلب أو حجز</th><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">من خمس إلى عشر صفحات</th><td class="n">—</td><td class="y">يشمل</td><td class="n">—</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">جدول مواعيد وحجز مؤكد</th><td class="n">—</td><td class="n">—</td><td class="y">يشمل</td><td class="n">—</td></tr>
+                  <tr><th scope="row">علامة وألوان موحّدة</th><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">ربط واتساب</th><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">النص يُكتب معك</th><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">مراجعة على هاتف حقيقي</th><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                  <tr><th scope="row">التسليم من ١٠ أيام</th><td class="y">يشمل</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+                  <tr><th scope="row">التسليم ١٠-١٤ يومًا</th><td class="n">—</td><td class="y">يشمل</td><td class="y">يشمل</td><td class="y">يشمل</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
+        <p class="note">الخصم ١٥٪ يُحسب على قيمة الباقة، ويُثبَّت عند دفع العربون. العرض ساري حتى ١١ يناير ٢٠٢٧.</p>
       </div>
-
-      <p class="fineprint">نحدد التفاصيل في محادثة واحدة، بعد أن نعرف العمل وما يحتاجه.</p>
     </div>
   </section>
 
-  <section class="section section--mint" id="difference">
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>شاشة أولى واضحة</span><i>✳</i><span>طلب يوصلك مكتوبًا</span><i>✳</i><span>سرعة على الهاتف</span><i>✳</i><span>وضع غامق</span><i>✳</i><span>ملفات باسمك</span><i>✳</i><span>تسليم بموعد</span><i>✳</i>
+      <span>شاشة أولى واضحة</span><i>✳</i><span>طلب يوصلك مكتوبًا</span><i>✳</i><span>سرعة على الهاتف</span><i>✳</i><span>وضع غامق</span><i>✳</i><span>ملفات باسمك</span><i>✳</i><span>تسليم بموعد</span><i>✳</i>
+    </div>
+  </div>
+
+  <!-- ============ ٠٣ الفارق ============ -->
+  <section class="band band--alt" id="difference">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">قبل وبعد</p>
-        <h2>الفارق ليس في الشكل، بل فيما يحدث بعد ذلك.</h2>
+        <p class="folio">٠٣ <span>الفارق</span></p>
+        <h2 class="display display--2">الفارق ليس في الشكل،<br>بل فيما يحدث بعد ذلك.</h2>
       </div>
-      <div class="ba">
-        <div class="ba-card reveal">
-          <p class="ba-tag">قبل</p>
-          <h3>زائر يسأل ثم يمضي</h3>
-          <ul>
+
+      <div class="split">
+        <div class="side">
+          <p class="side-tag">قبل</p>
+          <h3 class="side-title">زائر يسأل ثم يمضي</h3>
+          <ul class="side-list side-list--before">
             <li>يسأل عن السعر في التعليقات</li>
             <li>تنسى أن ترد عليه</li>
             <li>ينسى هو أيضًا</li>
             <li>ينتهي الأمر دون طلب</li>
           </ul>
         </div>
-        <div class="ba-card ba-card--after reveal">
-          <p class="ba-tag">بعد</p>
-          <h3>زائر يترك طلبًا</h3>
-          <ul>
+        <div class="side side--after">
+          <p class="side-tag">بعد</p>
+          <h3 class="side-title">زائر يترك طلبًا</h3>
+          <ul class="side-list">
             <li>يقرأ ما تقدمه في الشاشة الأولى</li>
             <li>يرسل المقاس والمنطقة والرقم</li>
             <li>يصل الطلب مكتوبًا</li>
@@ -248,31 +263,29 @@
           </ul>
         </div>
       </div>
-      <p class="ba-line">الفارق في المنشأة: طلبات بأسماء بدلًا من أسئلة بلا إجابة.</p>
+
+      <blockquote class="pull">
+        <p>الفارق في المنشأة: <span class="mark">طلبات بأسماء</span>، بدلًا من أسئلة بلا إجابة.</p>
+      </blockquote>
     </div>
   </section>
 
-  <div class="marquee" data-marquee aria-hidden="true">
-    <div class="marquee-track">
-      <span>شاشة أولى واضحة</span><i></i><span>طلب يوصلك مكتوبًا</span><i></i><span>سرعة على الهاتف</span><i></i><span>وضع غامق</span><i></i><span>ملفات باسمك</span><i></i><span>تسليم بموعد</span><i></i>
-    </div>
-  </div>
-
-  <section class="section section--mint" id="how">
+  <!-- ============ ٠٤ كيف نعمل ============ -->
+  <section class="band" id="how">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">كيف نعمل</p>
-        <h2>خمس مراحل، تعرف في كل واحدة أين أنت وما سيصل إليك</h2>
+        <p class="folio">٠٤ <span>كيف نعمل</span></p>
+        <h2 class="display display--2">خمس مراحل، تعرف في كل واحدة أين أنت وما سيصل إليك.</h2>
         <p class="sec-lead">اضغط على أي مرحلة لتعرف ما يحدث فيها وما يخرج منها.</p>
       </div>
 
       <div class="steps" data-steps>
         <div class="steps-tabs" role="tablist" aria-label="مراحل العمل">
           <button class="step-tab" type="button" role="tab" data-step aria-selected="true" id="step-1" aria-controls="panel-1"><b>١</b><span>نسمع</span></button>
-          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-2" aria-controls="panel-2"><b>٢</b><span>نرسم</span></button>
-          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-3" aria-controls="panel-3"><b>٣</b><span>نبني</span></button>
-          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-4" aria-controls="panel-4"><b>٤</b><span>نجرّب</span></button>
-          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-5" aria-controls="panel-5"><b>٥</b><span>نسلّم</span></button>
+          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-2" aria-controls="panel-2" tabindex="-1"><b>٢</b><span>نرسم</span></button>
+          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-3" aria-controls="panel-3" tabindex="-1"><b>٣</b><span>نبني</span></button>
+          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-4" aria-controls="panel-4" tabindex="-1"><b>٤</b><span>نجرّب</span></button>
+          <button class="step-tab" type="button" role="tab" data-step aria-selected="false" id="step-5" aria-controls="panel-5" tabindex="-1"><b>٥</b><span>نسلّم</span></button>
         </div>
 
         <div class="steps-panels">
@@ -321,17 +334,19 @@
     </div>
   </section>
 
-  <section class="section" id="work">
+  <!-- ============ ٠٥ المواقع ============ -->
+  <section class="band band--alt" id="work">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow">مواقعنا</p>
-        <h2>أربعة مواقع، كل واحد لنشاط مختلف</h2>
+        <p class="folio">٠٥ <span>المواقع</span></p>
+        <h2 class="display display--2">أربعة مواقع، كل واحد لنشاط مختلف.</h2>
         <p class="sec-lead">صفحات بنيناها لأربعة أنشطة. لكل واحدة ألوانها وترتيبها وطريقة الطلب فيها، وكلها تعمل على الهاتف أولًا.</p>
       </div>
+
       <div class="work">
-        <article class="wk wk--feature reveal" data-brand="shop">
+        <article class="wk" data-brand="shop">
           <div class="wk-shot">
-            <img data-shot="shop" src="previews/shop.jpg" alt="صفحة خشبان للأثاث على الهاتف" loading="lazy" width="480" height="640">
+            <img src="previews/shop.jpg" alt="صفحة خشبان للأثاث على الهاتف" width="480" height="640">
             <span class="wk-badge">صفحة كاملة</span>
           </div>
           <div class="wk-body">
@@ -345,113 +360,128 @@
             </ul>
           </div>
         </article>
-        <article class="wk reveal" data-brand="train">
+
+        <article class="wk" data-brand="train">
           <div class="wk-shot">
-            <img data-shot="train" src="previews/train.jpg" alt="صفحة لوح وقلم على الهاتف" loading="lazy" width="480" height="640">
+            <img src="previews/train.jpg" alt="صفحة لوح وقلم على الهاتف" width="480" height="640">
             <span class="wk-badge">صفحة كاملة</span>
           </div>
           <div class="wk-body">
             <div class="wk-id"><span class="wk-mark" aria-hidden="true">ل</span><p class="wk-kind">مركز دورات</p></div>
             <h3>لوح وقلم</h3>
             <p class="wk-line">دورة واحدة في صفحة: المواعيد، والسعر، وزر يحجز مقعدًا.</p>
+            <ul class="wk-facts">
+              <li>مواعيد واضحة</li>
+              <li>حجز مقعد</li>
+              <li>سعر مكتوب</li>
+            </ul>
           </div>
         </article>
-        <article class="wk reveal" data-brand="branch">
+
+        <article class="wk" data-brand="branch">
           <div class="wk-shot">
-            <img data-shot="branch" src="previews/branch.jpg" alt="صفحة مفتاح وموتور على الهاتف" loading="lazy" width="480" height="640">
+            <img src="previews/branch.jpg" alt="صفحة مفتاح وموتور على الهاتف" width="480" height="640">
             <span class="wk-badge">صفحة كاملة</span>
           </div>
           <div class="wk-body">
             <div class="wk-id"><span class="wk-mark" aria-hidden="true">م</span><p class="wk-kind">صيانة بثلاثة فروع</p></div>
             <h3>مفتاح وموتور</h3>
             <p class="wk-line">ثلاثة فروع، وشكل واحد، وأسعار واحدة في كل فرع.</p>
+            <ul class="wk-facts">
+              <li>صفحة لكل فرع</li>
+              <li>طلب زيارة</li>
+              <li>رقم واحد للتواصل</li>
+            </ul>
           </div>
         </article>
-        <article class="wk reveal" data-brand="nursery">
+
+        <article class="wk" data-brand="nursery">
           <div class="wk-shot">
-            <img data-shot="nursery" src="previews/nursery.jpg" alt="صفحة زغرودة على الهاتف" loading="lazy" width="480" height="640">
+            <img src="previews/nursery.jpg" alt="صفحة زغرودة على الهاتف" width="480" height="640">
             <span class="wk-badge">صفحة كاملة</span>
           </div>
           <div class="wk-body">
             <div class="wk-id"><span class="wk-mark" aria-hidden="true">ز</span><p class="wk-kind">حضانة أطفال</p></div>
             <h3>زغرودة</h3>
             <p class="wk-line">اليوم بفتراته، والاشتراك باختياراته، وحجز زيارة.</p>
+            <ul class="wk-facts">
+              <li>فترات اليوم</li>
+              <li>حجز زيارة</li>
+              <li>صفحة واحدة على الهاتف</li>
+            </ul>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section section--dark" id="contact">
-    <div class="wrap contact-grid">
-      <div class="contact-copy">
-        <p class="eyebrow eyebrow--light">التواصل</p>
-        <h2>أخبرنا بنشاطك، ونخبرك بما ينبغي بناؤه أولًا.</h2>
-        <p class="contact-lead">لا حاجة لمعرفة اسم الخدمة. أرسل لنا عملك في سطرين، ونسألك عن الباقي هاتفيًا.</p>
-        <ul class="contact-list">
-          <li>
-            <span class="c-label">البريد</span>
-            <a href="mailto:webdev1pro@gmail.com">webdev1pro@gmail.com</a>
-            <button class="copy-btn" type="button" data-copy="webdev1pro@gmail.com">انسخ</button>
-          </li>
-          <li>
-            <span class="c-label">الهاتف</span>
-            <a href="tel:+201552316270" dir="ltr">+20 155 231 6270</a>
-          </li>
-        </ul>
-        <a class="btn btn--whatsapp" href="https://wa.me/201552316270?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/><path d="M8.6 7.3c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.5.8 1.2 1.5 2.1 2 .3.2.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.4.4s0 .9-.3 1.3c-.3.4-.9.8-1.6.8-1.6 0-3.9-1.1-5.2-3.3-.5-.9-.7-1.7-.7-2.4 0-.8.3-1.4.6-1.9Z"/></svg>
-          ابدأ محادثة على واتساب
-        </a>
+  <!-- ============ ٠٦ تواصل ============ -->
+  <section class="band band--ink" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="folio folio--light">٠٦ <span>تواصل</span></p>
+        <h2 class="display display--2">أخبرنا بنشاطك، ونخبرك بما ينبغي بناؤه أولًا.</h2>
+        <p class="sec-lead">لا حاجة لمعرفة اسم الخدمة. أرسل لنا عملك في سطرين، ونسألك عن الباقي هاتفيًا.</p>
       </div>
 
-      <div class="contact-card">
-        <h3 class="cc-title">أو أرسل الطلب من هنا</h3>
-        <p class="cc-sub">اكتب الأساسيات، ويفتح الزر واتساب برسالة فيها ما كتبت.</p>
-        <div class="form" id="requestForm" novalidate>
-          <label class="field">
-            <span class="field-label">اسمك</span>
-            <input type="text" name="name" id="f-name" autocomplete="name" placeholder="مثال: أحمد">
-          </label>
-          <label class="field">
-            <span class="field-label">نشاطك</span>
-            <input type="text" name="biz" id="f-biz" placeholder="مثال: محل أثاث">
-          </label>
-          <label class="field">
-            <span class="field-label">ما تحتاجه</span>
-            <select name="need" id="f-need">
-              <option value="">لم أحدد بعد</option>
-              <option value="صفحة واحدة تجيب طلبًا">صفحة واحدة تجيب طلبًا</option>
-              <option value="موقع شركة كامل">موقع شركة كامل</option>
-              <option value="حجز بمواعيد حقيقية">حجز بمواعيد حقيقية</option>
-              <option value="شكل موحّد للمنشأة">شكل موحّد للمنشأة</option>
-            </select>
-          </label>
-          <p class="picked" id="pickedNote" hidden>الباقة المختارة: <b id="pickedName">—</b></p>
-          <p class="form-error" id="f-error" role="alert" hidden>اكتب اسمك ونشاطك، لنعرف على من نرد.</p>
-          <button class="btn btn--primary btn--block" type="button" id="f-send" data-state="idle">
-            <span class="btn-txt">أكمل على واتساب</span>
-            <span class="btn-spin" aria-hidden="true"></span>
-          </button>
-          <p class="fineprint fineprint--small">لا تُخزَّن بياناتك على الموقع. يفتح الزر محادثة واتساب برسالة جاهزة فيها ما كتبت، وأنت من يرسلها.</p>
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <ul class="contact-list">
+            <li>
+              <span class="c-label">البريد</span>
+              <a href="mailto:webdev1pro@gmail.com">webdev1pro@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="webdev1pro@gmail.com">انسخ</button>
+            </li>
+            <li>
+              <span class="c-label">الهاتف</span>
+              <a href="tel:+201552316270" dir="ltr">+20 155 231 6270</a>
+            </li>
+          </ul>
+          <a class="btn btn--gold" href="https://wa.me/201552316270?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9" target="_blank" rel="noopener">
+            ابدأ محادثة على واتساب
+          </a>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-title">أو أرسل الطلب من هنا</h3>
+          <p class="form-sub">اكتب الأساسيات، ويفتح الزر واتساب برسالة فيها ما كتبت.</p>
+          <div class="form" id="requestForm" novalidate>
+            <label class="field">
+              <span class="field-label">اسمك</span>
+              <input type="text" name="name" id="f-name" autocomplete="name" placeholder="مثال: أحمد">
+            </label>
+            <label class="field">
+              <span class="field-label">نشاطك</span>
+              <input type="text" name="biz" id="f-biz" placeholder="مثال: محل أثاث">
+            </label>
+            <label class="field">
+              <span class="field-label">ما تحتاجه</span>
+              <select name="need" id="f-need">
+                <option value="لم أحدد بعد">لم أحدد بعد</option>
+                <option value="صفحة واحدة تجيب طلبًا">صفحة واحدة تجيب طلبًا</option>
+                <option value="موقع شركة كامل">موقع شركة كامل</option>
+                <option value="حجز بمواعيد حقيقية">حجز بمواعيد حقيقية</option>
+                <option value="شكل موحّد للمنشأة">شكل موحّد للمنشأة</option>
+              </select>
+            </label>
+            <p class="picked" id="pickedNote" hidden>الباقة المختارة: <b id="pickedName">—</b></p>
+            <p class="form-error" id="f-error" role="alert" hidden>اكتب اسمك ونشاطك، لنعرف على من نرد.</p>
+            <button class="btn btn--solid btn--block" type="button" id="f-send" data-state="idle">
+              <span class="btn-txt">أكمل على واتساب</span>
+              <span class="btn-spin" aria-hidden="true"></span>
+            </button>
+            <p class="note note--light">لا تُخزَّن بياناتك على الموقع. يفتح الزر محادثة واتساب برسالة جاهزة فيها ما كتبت، وأنت من يرسلها.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap foot-row">
-    <div class="foot-brand">
-      <span class="brand-mark brand-mark--sm" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6.2 9.2 9 12l-2.8 2.8"/><path d="M12.6 15.2h5.2"/>
-        </svg>
-      </span>
-      <span>Web Dev</span>
-    </div>
-    <p class="foot-note">مواقع تجيب طلبات.</p>
-    <a class="foot-top" href="#top">فوق</a>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Web Dev — تصميم وبناء مواقع للمنشآت الصغيرة والمتوسطة.</p>
+    <a class="foot-top" href="#top">فوق ↑</a>
   </div>
 </footer>
 
