@@ -281,3 +281,17 @@ html[data-theme="dark"] .row-ico{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08
   html[data-theme="dark"]{--glass:linear-gradient(158deg,rgba(18,34,29,.96),rgba(16,31,26,.94));--glass-brd:rgba(255,255,255,.16)}
   .hero{-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+
+/* ---------- زر اللغة وترتيب أدوات الهيدر ---------- */
+.top-actions{display:flex;align-items:center;gap:8px}
+.lang-btn{
+  display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;
+  padding:0 11px;border-radius:999px;text-decoration:none;
+  font-family:var(--f-body);font-size:12.5px;font-weight:700;letter-spacing:.06em;
+  color:#F6F1E7;border:1px solid rgba(246,241,231,.42);background:rgba(246,241,231,.10);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  transition:background-color .2s ease,border-color .2s ease;
+}
+.lang-btn:hover{background:rgba(246,241,231,.18);border-color:rgba(246,241,231,.72)}
+html[dir="ltr"] .chev svg{transform:scaleX(-1)}
+html[dir="ltr"] .hero h1,html[dir="ltr"] .card h2,html[dir="ltr"] .card h3,html[dir="ltr"] .step-head h2{letter-spacing:-.01em}

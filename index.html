@@ -3,46 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web Dev — كل روابطنا في مكان واحد</title>
-<meta name="description" content="كل روابط Web Dev في صفحة واحدة: الموقع، الباقات، الأعمال، كيف نعمل، العروض، واتساب، والبريد.">
+<title>Web Dev — مواقع تُقنع الزائر وتأخذ طلبه</title>
+<meta name="description" content="صفحات هبوط، تحديث مواقع، هوية موحّدة، وفيديوهات قصيرة. ابدأ من هنا: الباقات، الأعمال، طريقة العمل، والتواصل.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="shared/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F3D35" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A1A16" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="shared/fonts/Tajawal-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/index.html">
+<link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/index.html">
 <link rel="stylesheet" href="shared/base.css">
 <script>try{var t=localStorage.getItem('webdev-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
 <body>
-<a class="skip" href="#links">تخطَّ إلى الروابط</a>
-
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <div class="page">
 
   <header class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-top">
       <a class="pill" href="about.html">من نحن</a>
-      <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الغامق">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
-      </button>
+      <span class="top-actions">
+        <a class="lang-btn" id="langToggle" href="en/index.html" hreflang="en" lang="en">EN</a>
+        <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الداكن">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
+        </button>
+      </span>
     </div>
 
     <div class="hero-in">
       <div class="brand">
         <img src="shared/logo.svg" alt="Web Dev" width="141" height="32" decoding="async">
       </div>
-      <h1>أهلًا، نحن Web Dev</h1>
-      <p class="bio">متخصصون في صفحات الهبوط، وتحديث المواقع، والريبراندينج.</p>
+      <h1>موقع يُقنع الزائر ويأخذ طلبه</h1>
+      <p class="bio">صفحة واحدة تُقنع زائرًا قادمًا من إعلان، أو موقع قائم نُحدّثه، أو هوية واحدة على كل ما يظهر عليه نشاطك.</p>
     </div>
   </header>
 
-  <main id="links">
+  <main id="main">
     <figure class="intro">
-      <img src="intro.gif" srcset="intro-640.gif 640w, intro.gif 960w" sizes="(max-width:699px) 92vw, 528px" width="960" height="540" loading="lazy" decoding="async" alt="مميزات مواقعنا: سرعة على الجوال، عربي من اليمين لليسار، وضع ليلي، تسليم كامل، ومتابعة بعد التسليم.">
+      <img src="intro.gif" srcset="intro-640.gif 640w, intro.gif 960w" sizes="(max-width:699px) 92vw, 528px" width="960" height="540" loading="lazy" decoding="async" alt="مميزات مواقعنا: سرعة على الجوال، عربي من اليمين لليسار، وضع داكن، تسليم كامل، ومتابعة بعد التسليم.">
     </figure>
 
     <ul class="rows">
-
       <li>
         <a class="row glass t-green" href="about.html">
           <span class="row-ico ico--green" aria-hidden="true">
@@ -50,14 +53,13 @@
           </span>
           <span class="row-txt">
             <span class="row-title">من نحن</span>
-            <span class="row-sub">من نحن، وكيف نتواصل</span>
+            <span class="row-sub">فريق واحد من الفكرة إلى التسليم</span>
           </span>
           <span class="chev" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-gold" href="packages/">
           <span class="row-ico ico--gold" aria-hidden="true">
@@ -65,14 +67,13 @@
           </span>
           <span class="row-txt">
             <span class="row-title">الباقات</span>
-            <span class="row-sub">أربع باقات للمواقع، وباقة لفيديوهات السوشيال</span>
+            <span class="row-sub">اختر ما يشبه حالتك وابدأ</span>
           </span>
           <span class="chev" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-deep" href="work/">
           <span class="row-ico ico--deep" aria-hidden="true">
@@ -80,14 +81,13 @@
           </span>
           <span class="row-txt">
             <span class="row-title">الأعمال</span>
-            <span class="row-sub">أربع صفحات بنيناها لأربعة أنشطة</span>
+            <span class="row-sub">صفحات بنيناها لأنشطة مختلفة</span>
           </span>
           <span class="chev" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-teal" href="how/">
           <span class="row-ico ico--teal" aria-hidden="true">
@@ -95,14 +95,13 @@
           </span>
           <span class="row-txt">
             <span class="row-title">كيف نعمل</span>
-            <span class="row-sub">خمس مراحل، وما يصل إليك في كل واحدة</span>
+            <span class="row-sub">تعرف كل خطوة قبل أن تبدأ</span>
           </span>
           <span class="chev" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-gold" href="offers/">
           <span class="row-ico ico--gold" aria-hidden="true">
@@ -117,7 +116,6 @@
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-wa" href="https://wa.me/201552316270?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D8%A8%D9%86%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9" target="_blank" rel="noopener">
           <span class="row-ico ico--wa" aria-hidden="true">
@@ -125,14 +123,13 @@
           </span>
           <span class="row-txt">
             <span class="row-title">واتساب</span>
-            <span class="row-sub">ابدأ محادثة، والرد في نفس اليوم</span>
+            <span class="row-sub">اكتب لنا، والرد في نفس يوم العمل</span>
           </span>
           <span class="chev" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6 8 12l6 6"/></svg>
           </span>
         </a>
       </li>
-
       <li>
         <a class="row glass t-ink" href="mailto:webdev1pro@gmail.com">
           <span class="row-ico ico--ink" aria-hidden="true">
@@ -147,7 +144,6 @@
           </span>
         </a>
       </li>
-
     </ul>
   </main>
 
@@ -160,10 +156,11 @@
 (function(){
   var root=document.documentElement, btn=document.getElementById('themeToggle');
   var IC={moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>',sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M4.4 12H2M22 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></svg>'};
+  var LBL={dark:'التبديل إلى الوضع الداكن',light:'التبديل إلى الوضع الفاتح'};
   function sync(){
     var dark=root.getAttribute('data-theme')==='dark';
     btn.setAttribute('aria-pressed',dark?'true':'false');
-    btn.setAttribute('aria-label',dark?'التبديل إلى الوضع الفاتح':'التبديل إلى الوضع الغامق');
+    btn.setAttribute('aria-label',dark?LBL.light:LBL.dark);
     btn.querySelector('.ic').innerHTML=dark?IC.sun:IC.moon;
   }
   btn.addEventListener('click',function(){
@@ -173,6 +170,22 @@
     sync();
   });
   sync();
+})();
+(function(){
+  var LANG='ar', KEY='webdev-lang', OTHER={ar:'en',en:'ar'};
+  var a=document.getElementById('langToggle');
+  if(!a) return;
+  try{
+    var pref=localStorage.getItem(KEY);
+    if(pref && pref!==LANG && !sessionStorage.getItem('webdev-lang-moved')){
+      sessionStorage.setItem('webdev-lang-moved','1');
+      location.replace(a.getAttribute('href'));
+      return;
+    }
+  }catch(e){}
+  a.addEventListener('click',function(){
+    try{localStorage.setItem(KEY,OTHER[LANG]);}catch(e){}
+  });
 })();
 </script>
 </body>

@@ -45,7 +45,7 @@
     root.setAttribute('data-theme', mode);
     if (toggle) {
       toggle.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
-      toggle.setAttribute('aria-label', mode === 'dark' ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الغامق');
+      toggle.setAttribute('aria-label', mode === 'dark' ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الداكن');
       var ic = toggle.querySelector('.ic');
       if (ic) ic.innerHTML = mode === 'dark' ? ICON_SUN : ICON_MOON;
     }

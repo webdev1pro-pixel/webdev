@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>كيف نعمل · Web Dev</title>
-<meta name="description" content="خمس مراحل واضحة من أول مكالمة حتى التسليم، وما يصل إليك في كل مرحلة.">
+<meta name="description" content="خطوات واضحة من أول مكالمة حتى التسليم، وما يصل إليك في كل خطوة.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F3D35" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A1A16" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../shared/fonts/Tajawal-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/how/">
+<link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/how/">
 <link rel="stylesheet" href="../shared/base.css">
 <script>try{var t=localStorage.getItem('webdev-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
@@ -20,10 +22,13 @@
   <header class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-top">
-      <a class="pill" href="../links/">كل الروابط</a>
-      <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الغامق">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
-      </button>
+      <a class="pill" href="../">الرئيسية</a>
+      <span class="top-actions">
+        <a class="lang-btn" id="langToggle" href="../en/how/" hreflang="en" lang="en">EN</a>
+        <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الداكن">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
+        </button>
+      </span>
     </div>
 
     <div class="hero-in">
@@ -31,7 +36,7 @@
         <img src="../shared/logo.svg" alt="Web Dev" width="141" height="32" decoding="async">
       </div>
       <h1>كيف نعمل</h1>
-      <p class="bio">خمس مراحل، تعرف في كل واحدة أين أنت وما سيصل إليك.</p>
+      <p class="bio">تعرف في كل خطوة أين أنت، وما سيصل إليك.</p>
     </div>
   </header>
 
@@ -42,44 +47,48 @@
           <span class="stepnum" aria-hidden="true">١</span>
           <h2>نسمع أولًا</h2>
         </div>
-        <p class="lead">مكالمة قصيرة نعرف فيها نشاطك، ومن يطلب منك، وما يشتكي منه الزائر الآن. لا نبدأ بالتصميم قبل أن نعرف الجواب.</p>
+        <p class="lead"><b>تعرف ما سيُبنى قبل أن يُبنى.</b> مكالمة قصيرة نفهم فيها نشاطك، ومن يطلب منك، وما يشتكي منه الزائر الآن.</p>
         <p class="step-out"><b>ما يصل إليك:</b> ملاحظات مكتوبة بما اتفقنا عليه، قبل أي عمل.</p>
       </article>
+
       <article class="card glass t-gold">
         <div class="step-head">
           <span class="stepnum" aria-hidden="true">٢</span>
           <h2>نرسم الشاشة الأولى</h2>
         </div>
-        <p class="lead">نحدد ما يُقرأ أولًا، وأين يقف الزر، وما الذي يدفع الزائر للكتابة. الشكل يأتي بعد هذا، لا قبله.</p>
+        <p class="lead"><b>ترى الصفحة قبل أن تُكتب.</b> نحدد ما يُقرأ أولًا، وأين يقف الزر، وما الذي يدفع الزائر للكتابة.</p>
         <p class="step-out"><b>ما يصل إليك:</b> مخطط الصفحة، تعدّله قبل أن يُكتب أي سطر.</p>
       </article>
+
       <article class="card glass t-teal">
         <div class="step-head">
           <span class="stepnum" aria-hidden="true">٣</span>
           <h2>نبني ونكتب</h2>
         </div>
-        <p class="lead">نبني الصفحة بالشكل والألوان، ونكتب النص معك لا عنك: نأخذ كلامك ونرتّبه، ولا نخترع أرقامًا ولا وعودًا.</p>
+        <p class="lead"><b>النص بلغتك وبكلام عميلك.</b> نبني الصفحة بالشكل والألوان، ونكتب النص معك لا عنك، ولا نخترع أرقامًا ولا وعودًا.</p>
         <p class="step-out"><b>ما يصل إليك:</b> رابط تجربه على هاتفك في أي وقت.</p>
       </article>
+
       <article class="card glass t-deep">
         <div class="step-head">
           <span class="stepnum" aria-hidden="true">٤</span>
           <h2>نجرّب على هواتف حقيقية</h2>
         </div>
-        <p class="lead">نفتح الصفحة على شاشة ٣٢٠ بكسل، وفي الوضع الغامق، وعلى شبكة بطيئة. كل عيب يظهر يُصلح قبل التسليم.</p>
-        <p class="step-out"><b>ما يصل إليك:</b> قائمة فحص موقّعة بما جُرّب وما أُصلح.</p>
+        <p class="lead"><b>لا مفاجآت بعد التسليم.</b> نفتح الصفحة على شاشة ٣٢٠ بكسل، وفي الوضع الداكن، وعلى شبكة بطيئة، ونصلح كل عيب يظهر.</p>
+        <p class="step-out"><b>ما يصل إليك:</b> قائمة فحص بما جُرّب وما أُصلح.</p>
       </article>
+
       <article class="card glass t-gold">
         <div class="step-head">
           <span class="stepnum" aria-hidden="true">٥</span>
           <h2>نسلّم ونبقى</h2>
         </div>
-        <p class="lead">نسلّم الملفات والحسابات باسمك، ونشرح كل شيء في مكالمة مسجّلة تبقى معك.</p>
+        <p class="lead"><b>كل شيء باسمك.</b> نسلّم الملفات والحسابات، ونشرح كل شيء في مكالمة مسجّلة تبقى معك.</p>
         <p class="step-out"><b>ما يصل إليك:</b> الملفات كاملة، وشرح مكتوب، وأسبوعان من الأسئلة بعد التسليم.</p>
       </article>
 
       <section class="cta glass t-wa">
-        <p class="cta-lead">تعرف الآن ما يحدث في كل مرحلة. الخطوة الأولى مكالمة قصيرة.</p>
+        <p class="cta-lead">تعرف الآن ما يحدث في كل خطوة. الخطوة الأولى مكالمة قصيرة.</p>
         <a class="btn" href="https://wa.me/201552316270?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%AF%D8%A1%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%85%D8%B9%D9%83%D9%85." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.5a1.7 1.7 0 0 0 .3-.5.5.5 0 0 0 0-.5l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
           ابدأ محادثة على واتساب
@@ -98,10 +107,11 @@
 (function(){
   var root=document.documentElement, btn=document.getElementById('themeToggle');
   var IC={moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>',sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M4.4 12H2M22 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></svg>'};
+  var LBL={dark:'التبديل إلى الوضع الداكن',light:'التبديل إلى الوضع الفاتح'};
   function sync(){
     var dark=root.getAttribute('data-theme')==='dark';
     btn.setAttribute('aria-pressed',dark?'true':'false');
-    btn.setAttribute('aria-label',dark?'التبديل إلى الوضع الفاتح':'التبديل إلى الوضع الغامق');
+    btn.setAttribute('aria-label',dark?LBL.light:LBL.dark);
     btn.querySelector('.ic').innerHTML=dark?IC.sun:IC.moon;
   }
   btn.addEventListener('click',function(){
@@ -111,6 +121,22 @@
     sync();
   });
   sync();
+})();
+(function(){
+  var LANG='ar', KEY='webdev-lang', OTHER={ar:'en',en:'ar'};
+  var a=document.getElementById('langToggle');
+  if(!a) return;
+  try{
+    var pref=localStorage.getItem(KEY);
+    if(pref && pref!==LANG && !sessionStorage.getItem('webdev-lang-moved')){
+      sessionStorage.setItem('webdev-lang-moved','1');
+      location.replace(a.getAttribute('href'));
+      return;
+    }
+  }catch(e){}
+  a.addEventListener('click',function(){
+    try{localStorage.setItem(KEY,OTHER[LANG]);}catch(e){}
+  });
 })();
 </script>
 </body>

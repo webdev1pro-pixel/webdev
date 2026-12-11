@@ -10,6 +10,8 @@
 <meta name="theme-color" content="#0F3D35" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A1A16" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="../shared/fonts/Tajawal-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/offers/">
+<link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/offers/">
 <link rel="stylesheet" href="../shared/base.css">
 <script>try{var t=localStorage.getItem('webdev-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
@@ -20,10 +22,13 @@
   <header class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-top">
-      <a class="pill" href="../links/">كل الروابط</a>
-      <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الغامق">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
-      </button>
+      <a class="pill" href="../">الرئيسية</a>
+      <span class="top-actions">
+        <a class="lang-btn" id="langToggle" href="../en/offers/" hreflang="en" lang="en">EN</a>
+        <button class="icon-btn" type="button" id="themeToggle" aria-pressed="false" aria-label="التبديل إلى الوضع الداكن">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span>
+        </button>
+      </span>
     </div>
 
     <div class="hero-in">
@@ -31,7 +36,7 @@
         <img src="../shared/logo.svg" alt="Web Dev" width="141" height="32" decoding="async">
       </div>
       <h1>العروض</h1>
-      <p class="bio">عرض واحد واضح: خصم ١٥٪ على الباقات، يُثبَّت عند دفع العربون.</p>
+      <p class="bio">عرض واحد واضح، يُثبَّت عند دفع العربون.</p>
     </div>
   </header>
 
@@ -45,21 +50,14 @@
 
       <article class="card glass t-green">
         <h3>ما يضمنه العمل</h3>
-        <ul class="feat">
-          <li><span class="ft">الرد في نفس اليوم، وأقصى مدة ٢٤ ساعة</span></li>
-          <li><span class="ft">موعد التسليم مكتوب في العرض قبل البدء</span></li>
-          <li><span class="ft">تعديلان في كل مرحلة قبل الانتقال للتالية</span></li>
-          <li><span class="ft">الصفحة تُسلَّم بالنص مكتوبًا وواتساب مربوطًا</span></li>
-          <li><span class="ft">الملفات والحسابات تُسلَّم باسمك</span></li>
+<ul class="feat">
+          <li><span class="ft"><b>الرد في نفس اليوم</b>، وأقصى مدة ٢٤ ساعة.</span></li>
+          <li><span class="ft"><b>موعد التسليم مكتوب</b> في العرض قبل البدء.</span></li>
+          <li><span class="ft"><b>تعديلان في كل مرحلة</b> قبل الانتقال للتالية.</span></li>
+          <li><span class="ft"><b>الصفحة تُسلَّم</b> بالنص مكتوبًا وواتساب مربوطًا.</span></li>
+          <li><span class="ft"><b>الملفات والحسابات باسمك.</b></span></li>
         </ul>
       </article>
-
-      <section class="stats" aria-label="أرقام مختصرة">
-        <div class="stat glass t-green"><b>٥</b><span>مراحل واضحة</span></div>
-        <div class="stat glass t-gold"><b>١٠</b><span>أيام لأقصر باقة</span></div>
-        <div class="stat glass t-teal"><b>١٤</b><span>يومًا أقصى مدة تسليم</span></div>
-        <div class="stat glass t-deep"><b>٢٤</b><span>ساعة لمدة الرد</span></div>
-      </section>
 
       <section class="cta glass t-wa">
         <p class="cta-lead">العرض لفترة محدودة. أخبرنا بالباقة التي تناسبك ونثبّت الخصم.</p>
@@ -81,10 +79,11 @@
 (function(){
   var root=document.documentElement, btn=document.getElementById('themeToggle');
   var IC={moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>',sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M4.4 12H2M22 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></svg>'};
+  var LBL={dark:'التبديل إلى الوضع الداكن',light:'التبديل إلى الوضع الفاتح'};
   function sync(){
     var dark=root.getAttribute('data-theme')==='dark';
     btn.setAttribute('aria-pressed',dark?'true':'false');
-    btn.setAttribute('aria-label',dark?'التبديل إلى الوضع الفاتح':'التبديل إلى الوضع الغامق');
+    btn.setAttribute('aria-label',dark?LBL.light:LBL.dark);
     btn.querySelector('.ic').innerHTML=dark?IC.sun:IC.moon;
   }
   btn.addEventListener('click',function(){
@@ -94,6 +93,22 @@
     sync();
   });
   sync();
+})();
+(function(){
+  var LANG='ar', KEY='webdev-lang', OTHER={ar:'en',en:'ar'};
+  var a=document.getElementById('langToggle');
+  if(!a) return;
+  try{
+    var pref=localStorage.getItem(KEY);
+    if(pref && pref!==LANG && !sessionStorage.getItem('webdev-lang-moved')){
+      sessionStorage.setItem('webdev-lang-moved','1');
+      location.replace(a.getAttribute('href'));
+      return;
+    }
+  }catch(e){}
+  a.addEventListener('click',function(){
+    try{localStorage.setItem(KEY,OTHER[LANG]);}catch(e){}
+  });
 })();
 </script>
 </body>
