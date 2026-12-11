@@ -43,8 +43,7 @@ a{color:inherit;text-decoration:none}
 .skip:focus{right:12px;top:12px}
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
 .hero__art{position:absolute;inset:0;z-index:1;pointer-events:none}
-.hero__wheat{position:absolute;left:2%;bottom:-8%;height:92%;width:auto;color:var(--terra);opacity:.13}
-.hero__loaf{position:absolute;left:6px;bottom:58px;width:clamp(196px,31vw,292px);height:auto;z-index:1;pointer-events:none;display:block}
+.hero__trade{position:absolute;left:10px;bottom:52px;width:clamp(250px,40vw,402px);height:auto;display:block}
 .topbar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px var(--pad);border-bottom:1px solid rgba(27,20,16,.16)}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:27px;line-height:1}
 .brand svg{width:24px;height:24px;color:var(--terra);flex:none}
@@ -127,8 +126,21 @@ section{position:relative}
 .receipt__total{display:flex;align-items:baseline;justify-content:space-between;margin-top:14px;padding-top:14px;border-top:2px solid var(--ink);font-weight:700}
 .receipt__total b{font-family:var(--display);font-size:30px;font-weight:400;line-height:1}
 .receipt__total b i{font-family:var(--body);font-style:normal;font-size:12px;font-weight:400;color:var(--ink-soft);margin-inline-start:4px}
-.receipt .btn{width:100%;justify-content:center;margin-top:16px}
-.receipt .btn[aria-disabled="true"]{opacity:.42;cursor:not-allowed}
+.receipt .btn{width:100%;justify-content:center;margin-top:6px}
+.receipt .btn:disabled{opacity:.4;cursor:not-allowed}
+.receipt__hint{font-size:12px;color:var(--ink-soft);text-align:center;margin-top:2px}
+.order{display:grid;gap:10px;margin-top:16px}
+.order[hidden]{display:none}
+.field{display:grid;gap:5px}
+.field label{font-size:11.5px;letter-spacing:.08em;color:var(--ink-soft);font-weight:500}
+.field input{height:46px;padding:0 14px;border:1.5px solid rgba(27,20,16,.22);border-radius:10px;background:#FFFDF9;font-family:var(--body);font-size:15px;color:var(--ink);width:100%}
+.field input[dir="ltr"]{text-align:right;unicode-bidi:isolate}
+.field input:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px rgba(196,85,43,.15)}
+.done{border-top:1px solid rgba(27,20,16,.16);margin-top:16px;padding-top:14px}
+.done[hidden]{display:none}
+.done b{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--ink)}
+.done b svg{width:18px;height:18px;color:var(--terra);flex:0 0 auto}
+.done p{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--ink-soft)}
 .receipt__hint{margin-top:9px;font-size:12px;color:var(--ink-soft);text-align:center}
 
 /* ---------- story ---------- */
@@ -167,9 +179,8 @@ section{position:relative}
   .hero{min-height:auto}
   .hero__body{justify-content:flex-start;padding-bottom:6px}
   .hero__strip{margin-top:auto}
-  .hero__art{position:static;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:0 var(--pad) 12px}
-  .hero__wheat{position:static;height:136px;width:auto;opacity:.28}
-  .hero__loaf{position:static;width:172px}
+  .hero__art{position:static;display:flex;align-items:flex-end;justify-content:center;padding:4px var(--pad) 12px}
+  .hero__trade{position:static;width:232px;max-width:72vw}
 }
 @media (max-width:860px){
   .menu__grid,.box__grid,.story__grid,.visit__grid{grid-template-columns:1fr}
@@ -222,26 +233,31 @@ section{position:relative}
   </div>
 
   <div class="hero__art" aria-hidden="true">
-  <svg class="hero__wheat" viewBox="0 0 120 300" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
-    <path d="M60 300V96" stroke="currentColor" stroke-width="3"/>
-    <g fill="currentColor">
-      <path d="M60 96c0-14 6-24 16-30 0 15-6 25-16 30Z"/><path d="M60 96c0-14-6-24-16-30 0 15 6 25 16 30Z"/>
-      <path d="M60 130c0-14 6-24 16-30 0 15-6 25-16 30Z"/><path d="M60 130c0-14-6-24-16-30 0 15 6 25 16 30Z"/>
-      <path d="M60 164c0-14 6-24 16-30 0 15-6 25-16 30Z"/><path d="M60 164c0-14-6-24-16-30 0 15 6 25 16 30Z"/>
-      <path d="M60 198c0-14 6-24 16-30 0 15-6 25-16 30Z"/><path d="M60 198c0-14-6-24-16-30 0 15 6 25 16 30Z"/>
-      <path d="M60 232c0-14 6-24 16-30 0 15-6 25-16 30Z"/><path d="M60 232c0-14-6-24-16-30 0 15 6 25 16 30Z"/>
-      <path d="M60 74c6-12 4-24-2-34-6 12-6 24 2 34Z"/>
+  <svg class="hero__trade" viewBox="0 0 380 262" fill="none" role="img" aria-label="رغيف على قماش، وسِنة قمح">
+    <!-- ground -->
+    <path d="M14 244h352" stroke="#1B1410" stroke-opacity=".13" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- linen cloth -->
+    <path d="M64 240c-7-15 1-27 16-29 26-4 52-6 78-6s52 2 78 6c15 2 23 14 16 29-2 6-10 9-18 9H82c-8 0-16-3-18-9Z" fill="#E8D3BE"/>
+    <path d="M76 238c-3-10 3-18 12-19 24-4 48-5 72-5s48 1 72 5c9 1 15 9 12 19" stroke="#C9A48C" stroke-width="1.7" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <!-- wheat sprig -->
+    <path d="M318 232c-7-42-5-86 11-124" stroke="#1B1410" stroke-opacity=".42" stroke-width="2.3" stroke-linecap="round"/>
+    <g fill="#1B1410" fill-opacity=".42">
+      <path d="M321 200c9-2 14-9 16-18-10-1-15 6-16 18Z"/><path d="M320 200c-9-2-14-9-16-18 10-1 15 6 16 18Z"/>
+      <path d="M322 174c9-2 14-9 16-18-10-1-15 6-16 18Z"/><path d="M321 174c-9-2-14-9-16-18 10-1 15 6 16 18Z"/>
+      <path d="M324 148c9-2 14-9 16-18-10-1-15 6-16 18Z"/><path d="M323 148c-9-2-14-9-16-18 10-1 15 6 16 18Z"/>
+      <path d="M327 124c9-3 13-10 14-19-10 0-14 7-14 19Z"/>
     </g>
-  </svg>
-  <svg class="hero__loaf" viewBox="0 0 300 226" fill="none" aria-hidden="true">
-    <path d="M12 208h276" stroke="#C9A48C" stroke-width="3" stroke-linecap="round"/>
-    <path d="M30 180C30 110 84 58 150 58s120 52 120 122c0 16-54 24-120 24S30 196 30 180Z" fill="#E0B49A"/>
-    <path d="M30 180c0-70 54-122 120-122s120 52 120 122c0 4-4 8-11 11-18-52-60-86-109-86s-91 34-109 86c-7-3-11-7-11-11Z" fill="#CFA189" opacity=".55"/>
-    <g stroke="#F7EFE2" stroke-width="10" stroke-linecap="round" fill="none">
-      <path d="M68 132c22-22 50-34 78-38"/>
-      <path d="M100 158c22-22 50-34 78-38"/>
-      <path d="M136 182c22-22 50-34 78-38"/>
+    <!-- boule -->
+    <path d="M126 208c0-57 30-101 64-101s64 44 64 101c0 7-29 12-64 12s-64-5-64-12Z" fill="#C4552B"/>
+    <path d="M126 208c0-7 29-12 64-12s64 5 64 12c0 7-29 12-64 12s-64-5-64-12Z" fill="#A3421C"/>
+    <g stroke="#F7EFE2" stroke-width="8" stroke-linecap="round">
+      <path d="M152 172c14-19 34-30 56-33"/>
+      <path d="M174 196c14-19 34-30 56-33"/>
+      <path d="M160 146c14-19 34-30 56-33"/>
     </g>
+    <path d="M132 200c16 9 34 13 58 13s44-4 58-13" stroke="#F7EFE2" stroke-opacity=".42" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- crumbs -->
+    <circle cx="104" cy="231" r="3.2" fill="#C9A48C"/><circle cx="122" cy="238" r="2.4" fill="#C9A48C"/><circle cx="272" cy="236" r="2.8" fill="#C9A48C"/>
   </svg>
   </div>
   <div class="hero__strip">
@@ -315,7 +331,7 @@ section{position:relative}
   <div class="wrap">
     <span class="eyebrow">اطلب</span>
     <h2 class="h2">صندوق خمير: اختر ثلاثة، ونحن نخبزها لك.</h2>
-    <p class="sub">الطلب يُحضَّر في الدفعة التالية. اختر أصنافك، وسيظهر الإجمالي فورًا، ثم أرسل الطلب على واتساب بضغطة واحدة.</p>
+    <p class="sub">الطلب يُحضَّر في الدفعة التالية. اختر أصنافك، وسيظهر الإجمالي فورًا، ثم اكتب اسمك ووسيلة تواصل لنؤكد الطلب.</p>
 
     <div class="box__grid">
       <div class="picks" id="picks">
@@ -335,8 +351,22 @@ section{position:relative}
           <li class="receipt__empty" style="border:0">لم تختر شيئًا بعد. اختر صنفًا واحدًا على الأقل ليتكوّن الطلب.</li>
         </ul>
         <div class="receipt__total"><span>الإجمالي</span><b id="total">٠<i>ج.م</i></b></div>
-        <a class="btn btn--solid" id="send" href="#box" aria-disabled="true">أرسل الطلب على واتساب</a>
-        <p class="receipt__hint">سيفتح واتساب والطلب مكتوب وجاهز للإرسال.</p>
+        <form class="order" id="order">
+          <div class="field">
+            <label for="f-name">الاسم</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-contact">التليفون أو الإيميل</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="tel" dir="ltr" required>
+          </div>
+          <button class="btn btn--solid" id="send" type="submit" disabled>أرسل الطلب</button>
+          <p class="receipt__hint">نؤكد موعد الاستلام بعد الإرسال.</p>
+        </form>
+        <div class="done" id="done" hidden aria-live="polite">
+          <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 12.5 10.5 15.5 16.5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>وصلنا طلبك.</b>
+          <p id="done-msg"></p>
+        </div>
       </div>
     </div>
   </div>
@@ -379,7 +409,7 @@ section{position:relative}
         <div><dt>العنوان</dt><dd>التجمع الخامس، القاهرة الجديدة — بجوار الجامعة الأمريكية</dd></div>
         <div><dt>المواعيد</dt><dd>يوميًا من ٧:٠٠ ص إلى ١١:٠٠ م</dd></div>
         <div><dt>الدفعات</dt><dd>٩:٠٠ ص و ٤:٠٠ م</dd></div>
-        <div><dt>للتواصل</dt><dd><a href="mailto:salam@khamir.eg" style="border-bottom:1px solid rgba(27,20,16,.35)">salam@khamir.eg</a></dd></div>
+        <div><dt>للتواصل</dt><dd><span dir="ltr" style="display:inline-block">salam@khamir.eg</span></dd></div>
       </dl>
       <div class="hours">
         <div><span>السبت — الخميس</span><span>٧:٠٠ ص — ١١:٠٠ م</span></div>
@@ -395,7 +425,7 @@ section{position:relative}
   <div class="foot__in">
     <b>خمير</b>
     <span>مخبز حجري وقهوة · التجمع الخامس، القاهرة الجديدة</span>
-    <span><a href="mailto:salam@khamir.eg">salam@khamir.eg</a> · <a href="https://maps.google.com/?q=%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9+%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3+%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9+%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9" target="_blank" rel="noopener">الموقع على الخريطة</a></span>
+    <span><span dir="ltr" style="display:inline-block">salam@khamir.eg</span> · مفتوح يوميًا ٧ ص — ١١ م</span>
   </div>
 </footer>
 
@@ -407,30 +437,46 @@ section{position:relative}
   var lines=document.getElementById('lines');
   var totalEl=document.getElementById('total');
   var send=document.getElementById('send');
+  var form=document.getElementById('order');
+  var done=document.getElementById('done');
+  var doneMsg=document.getElementById('done-msg');
+  var fName=document.getElementById('f-name');
+  var fContact=document.getElementById('f-contact');
+  var chosen=[];
 
   function render(){
-    var chosen=[],sum=0;
+    var sum=0;chosen=[];
     picks.forEach(function(i){
       if(i.checked){chosen.push({n:i.dataset.name,p:+i.dataset.price});sum+=+i.dataset.price;}
     });
     if(!chosen.length){
       lines.innerHTML='<li class="receipt__empty" style="border:0">لم تختر شيئًا بعد. اختر صنفًا واحدًا على الأقل ليتكوّن الطلب.</li>';
       totalEl.innerHTML='٠<i>ج.م</i>';
-      send.setAttribute('aria-disabled','true');
-      send.setAttribute('href','#box');
+      send.disabled=true;
       return;
     }
     lines.innerHTML=chosen.map(function(c){
       return '<li><span>'+c.n+'</span><span>'+ar(c.p)+'</span></li>';
     }).join('');
     totalEl.innerHTML=ar(sum)+'<i>ج.م</i>';
-    send.removeAttribute('aria-disabled');
-    var txt='طلب من خمير:\n'+chosen.map(function(c){return '• '+c.n+' — '+ar(c.p)+' ج.م';}).join('\n')+'\nالإجمالي: '+ar(sum)+' ج.م';
-    send.setAttribute('href','https://wa.me/?text='+encodeURIComponent(txt));
+    send.disabled=false;
   }
   picks.forEach(function(i){i.addEventListener('change',render);});
-  send.addEventListener('click',function(e){
-    if(send.getAttribute('aria-disabled')==='true'){e.preventDefault();}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!chosen.length){return;}
+    var n=fName.value.trim(),c=fContact.value.trim();
+    if(!n){fName.focus();return;}
+    if(!c){fContact.focus();return;}
+    var sp=document.createElement('span');
+    sp.setAttribute('dir','ltr');
+    sp.style.unicodeBidi='isolate';
+    sp.textContent=c;
+    doneMsg.textContent='سنتواصل معك على ';
+    doneMsg.appendChild(sp);
+    doneMsg.appendChild(document.createTextNode(' لتأكيد موعد الاستلام.'));
+    form.hidden=true;
+    done.hidden=false;
   });
   render();
 })();
