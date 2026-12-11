@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/about.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/packages/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/packages/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/packages/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/work/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/work/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/work/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/how/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/how/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/how/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/offers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/offers/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/about.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/packages/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/packages/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/packages/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/work/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/work/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/work/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/how/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/how/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/how/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://webdev1pro-pixel.github.io/webdev/en/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webdev1pro-pixel.github.io/webdev/en/offers/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://webdev1pro-pixel.github.io/webdev/offers/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

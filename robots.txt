@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webdev1pro-pixel.github.io/webdev/sitemap.xml
