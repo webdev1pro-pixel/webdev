@@ -302,3 +302,9 @@ html[data-theme="dark"] .chips span{
   background:color-mix(in srgb,var(--gold) 18%,transparent);
   border-color:color-mix(in srgb,var(--gold) 46%,var(--glass-brd));
 }
+
+/* صور المشاريع في صفحة أعمالنا */
+.work-shot{margin:0 0 14px;border-radius:14px;overflow:hidden;background:#fff;
+  border:1px solid rgba(15,61,53,.12);box-shadow:0 8px 20px rgba(15,61,53,.08)}
+.work-shot img{display:block;width:100%;height:auto}
+html[data-theme="dark"] .work-shot{border-color:rgba(255,255,255,.16);box-shadow:0 8px 20px rgba(0,0,0,.35)}
