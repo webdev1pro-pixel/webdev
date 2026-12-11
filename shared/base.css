@@ -133,7 +133,16 @@ html[data-theme="dark"] .hero{box-shadow:0 14px 34px rgba(0,0,0,.45),inset 0 1px
   transition:background-color .2s ease,border-color .2s ease;
 }
 .pill:hover{background:rgba(246,241,231,.16);border-color:rgba(246,241,231,.7)}
-.pill--btn{font-family:var(--f-body)}
+/* زر الثيم: رمز بس، ٤٤ بكسل للمس */
+.icon-btn{
+  width:44px;height:44px;padding:0;border-radius:999px;display:grid;place-items:center;flex:none;
+  border:1px solid rgba(246,241,231,.42);color:#F6F1E7;background:rgba(246,241,231,.10);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);cursor:pointer;
+  transition:background-color .2s ease,border-color .2s ease,transform .2s ease;
+}
+.icon-btn:hover{background:rgba(246,241,231,.18);border-color:rgba(246,241,231,.72)}
+.icon-btn:active{transform:scale(.96)}
+.icon-btn svg{width:20px;height:20px;display:block}
 .pill .dot{width:9px;height:9px;border-radius:50%;background:var(--gold-soft);display:block}
 html[data-theme="dark"] .pill .dot{background:#8FC7B4}
 

@@ -36,12 +36,19 @@
   });
 
   var KEY = 'webdev-theme';
+  var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.4A8.5 8.5 0 0 1 9.6 4a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>';
+  var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.2 12H2M22 12h-2.2M6.3 6.3 4.8 4.8M19.2 19.2l-1.5-1.5M17.7 6.3l1.5-1.5M4.8 19.2l1.5-1.5"/></svg>';
   var root = document.documentElement;
   var toggle = document.getElementById('themeToggle');
 
   function applyTheme(mode, save) {
     root.setAttribute('data-theme', mode);
-    if (toggle) toggle.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+    if (toggle) {
+      toggle.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+      toggle.setAttribute('aria-label', mode === 'dark' ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الغامق');
+      var ic = toggle.querySelector('.ic');
+      if (ic) ic.innerHTML = mode === 'dark' ? ICON_SUN : ICON_MOON;
+    }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', mode === 'dark' ? '#0B1714' : '#0F3D35');
     if (save) { try { localStorage.setItem(KEY, mode); } catch (e) {} }
