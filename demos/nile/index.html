@@ -83,17 +83,18 @@ h1 em{font-style:normal;color:#FFB59E}
 .facts svg{width:15px;height:15px;color:#41D6C3;flex:none}
 
 /* ticket card */
-.ticket{position:relative;background:var(--card);color:var(--ink);border-radius:var(--radius);padding:18px;box-shadow:0 26px 60px rgba(6,16,32,.34)}
-.ticket-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:9px;border-bottom:1px dashed var(--line)}
+.hero-art{order:-1;justify-self:start;margin:0;display:block}
+.hero-art svg{display:block;width:100%;height:46px}
+.ticket{position:relative;background:var(--card);color:var(--ink);border-radius:var(--radius);padding:16px;box-shadow:0 26px 60px rgba(6,16,32,.34)}
+.ticket-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
 .ticket-top b{font-family:'NileDisplay';font-weight:800;font-size:15.5px}
 .ticket-top span{font-size:11.5px;color:var(--ink-3)}
 .plist{list-style:none;margin:0;padding:2px 0 0}
-.plist li{display:flex;align-items:baseline;gap:8px;padding:7.5px 0;font-size:14px}
+.plist li{display:flex;align-items:baseline;gap:8px;padding:6px 0;font-size:14px}
 .plist li:last-child{border-bottom:0}.plist .dots{flex:1;border-bottom:1px dotted #C9D4E2;transform:translateY(-4px);min-width:12px}
 .plist b{font-family:'NileDisplay';font-weight:800;font-size:16px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .plist b small{font-family:'NileText';font-weight:400;font-size:11.5px;color:var(--ink-3);margin-inline-start:3px}
-.ticket .btn--block{margin-top:12px;min-height:48px}
-.ticket-note{margin-top:8px;font-size:11px;line-height:1.55;color:var(--ink-3);text-align:center}
+.ticket .btn--block{margin-top:10px;min-height:48px}
 
 /* ---------- section shell ---------- */
 .section{padding-block:clamp(38px,5vw,64px)}
@@ -171,9 +172,22 @@ h2{font-size:clamp(23px,3.2vw,32px)}
 .foot{padding-block:26px 34px;color:var(--ink-3);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
 .foot a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);display:inline-flex;align-items:center;min-height:44px}
 
+@media (max-width:619px){
+  .hero-in{gap:16px}
+  .hero-art svg{height:40px}
+  .facts{gap:6px 14px}
+  .facts li{font-size:12.5px}
+  .facts svg{width:14px;height:14px}
+  .plist li{padding:5px 0}
+  .ticket .btn--block{min-height:46px}
+}
 @media (min-width:620px){
-  .hero-in{grid-template-columns:1.32fr .92fr;align-items:center;gap:32px;padding-block:26px 30px}
-  .ticket{padding:22px}
+  .hero-in{grid-template-columns:1.32fr .92fr;grid-template-rows:auto auto;align-items:center;gap:32px;padding-block:18px 18px}
+  .hero-art svg{height:44px}
+  .plist li{padding:5.5px 0}
+  .ticket{padding:16px;grid-column:2;grid-row:2}
+  .hero-copy{grid-column:1;grid-row:1/3}
+  .hero-art{grid-column:2;grid-row:1;order:0;margin-bottom:8px}
   .bar-hours{display:block}
   .price-grid{grid-template-columns:1fr 1fr;gap:22px 44px}
   .svc{grid-template-columns:1fr 1fr;column-gap:40px}
@@ -219,7 +233,25 @@ h2{font-size:clamp(23px,3.2vw,32px)}
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
-      <div class="hero-copy">
+      <figure class="hero-art" role="img" aria-label="مرآة ومسبار وسن، أدوات العيادة">
+      <svg viewBox="0 0 236 46" fill="none" aria-hidden="true" focusable="false">
+        <g stroke="#CFDEEC" stroke-opacity=".74" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 41 26.5 23.5"/>
+          <path d="M26.5 23.5 31 19"/>
+          <circle cx="36" cy="14" r="7"/>
+          <circle cx="36" cy="14" r="4.3" stroke-opacity=".38"/>
+          <path d="M32.4 11.2c1.7-1.5 4.2-1.7 6.1-.6" stroke-opacity=".45"/>
+          <path d="M70 10v26" stroke-opacity=".26" stroke-dasharray="1 4.5"/>
+          <path d="M166 10v26" stroke-opacity=".26" stroke-dasharray="1 4.5"/>
+          <path d="M227 41 200 16.5"/>
+          <path d="M200 16.5c-3.4-3.2-8.2-3.6-11.2-.5-1.6 1.6-1.9 4-1 5.9"/>
+        </g>
+        <path d="M100.5 21.5C100.5 11 107.5 4.2 118 4.2s17.5 6.8 17.5 17.3c0 4.6-2.5 6.2-4.5 9.2-2 3-3 8.2-3 11.2 0 2.7-3 3.5-4.2.7-1.2-2.8-2.2-9.2-3.9-11.6-.7-.9-3.1-.9-3.8 0-1.7 2.4-2.7 8.8-3.9 11.6-1.2 2.8-4.2 2-4.2-.7 0-3-1-8.2-3-11.2-2-3-4.5-4.6-4.5-9.2Z" stroke="#FFB59E" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M6 45h224" stroke="#C7D8E8" stroke-opacity=".2" stroke-width="1"/>
+      </svg>
+    </figure>
+
+    <div class="hero-copy">
         <span class="eyebrow"><i aria-hidden="true"></i> كشف · حشو · عصب · تركيبات · زراعة</span>
         <h1>أسنانك تتظبط،<br>والسعر معروف <em>قبل</em> ما تقعد على الكرسي.</h1>
         <p class="lead">عيادة أسنان في شارع الجيش بالمنصورة. بنقولك التكلفة وخطة العلاج قبل ما نبدأ، والكشف بيتخصم من العلاج.</p>
@@ -249,7 +281,6 @@ h2{font-size:clamp(23px,3.2vw,32px)}
           <li><span>زراعة سن</span><i class="dots"></i><b>20,000<small>ج.م</small></b></li>
         </ul>
         <a class="btn btn--block" href="#book">احجز ميعادك</a>
-        <p class="ticket-note">السعر النهائي بعد الفحص والأشعة، وقبل أي شغل.</p>
       </aside>
     </div>
   </section>

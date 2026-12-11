@@ -45,7 +45,7 @@ img,svg{max-width:100%;display:block}
 /* ---------- hero ---------- */
 .hero{padding-block:10px 12px}
 .hero-grid{display:grid;gap:20px;align-items:start}
-@media(min-width:620px){ .hero-grid{grid-template-columns:1.06fr .94fr;gap:26px;align-items:center} }
+@media(min-width:640px){ .hero-grid{grid-template-columns:1.06fr .94fr;gap:26px;align-items:start} }
 .kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.02em;
   color:var(--brick);background:color-mix(in srgb,var(--brick) 8%,transparent);border:1px solid color-mix(in srgb,var(--brick) 24%,transparent);
   padding:5px 11px;border-radius:999px}
@@ -64,6 +64,13 @@ h1 em{font-style:normal;color:var(--brick);text-decoration:underline;text-decora
 .hero-note{display:flex;flex-wrap:wrap;gap:5px 15px;margin-block-start:10px;font-size:12.5px;color:var(--muted)}
 .hero-note span{display:inline-flex;align-items:center;gap:6px}
 .hero-note svg{width:13px;height:13px;stroke:var(--sage);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+
+/* ---------- hero garment (hanger) ---------- */
+.kick-row{display:flex;align-items:center;gap:10px}
+.hang{width:42px;height:50px;flex:none;stroke:var(--ink);fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.hang .hk{stroke:var(--brick)}
+@media(min-width:900px){ .hang{width:50px;height:60px} }
 
 /* ---------- receipt / order card ---------- */
 .receipt{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);position:relative;
@@ -187,7 +194,13 @@ td.n,th.n{text-align:end;font-variant-numeric:tabular-nums}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="kick"><i aria-hidden="true"></i> متجر ملابس أونلاين · القاهرة</span>
+      <div class="kick-row">
+        <svg class="hang" width="44" height="54" viewBox="0 0 64 76" role="img" aria-label="قطعة ملابس معلّقة على شمّاعة">
+          <g class="hk"><circle cx="32" cy="9" r="4"/><path d="M32 13v7"/><path d="M32 22 8 36h48L32 22Z"/></g>
+          <path d="M32 36c-3 0-6-1-7-2l-9 4-4 11 7 3 3-6v26h20V46l3 6 7-3-4-11-9-4c-1 1-4 2-7 2Z"/>
+        </svg>
+        <span class="kick"><i aria-hidden="true"></i> متجر ملابس أونلاين · القاهرة</span>
+      </div>
       <h1>اعرف مقاسك وسعر الشحن <em>قبل ما تدفع</em>.</h1>
       <p class="lead">كل قطعة بمقاساتها بالسنتيمتر، وسعر شحن محافظتك مكتوب، والاستبدال ١٤ يوم — تعرف التكلفة وميعاد الوصول قبل ما تدفع.</p>
       <div class="cta-row">

@@ -34,7 +34,7 @@ img,svg{display:block}
 .skip:focus{inset-block-start:12px}
 
 /* ---------- hero ---------- */
-.hero{position:relative;background:var(--ink);color:#f4f2ea;overflow:hidden;min-height:100vh;display:flex;flex-direction:column}
+.hero{position:relative;background:var(--ink);color:#f4f2ea;overflow:hidden;display:flex;flex-direction:column}
 .hero::before{content:"";position:absolute;inset:0;background:
   radial-gradient(680px 420px at 88% -10%,rgba(217,244,91,.20),transparent 62%),
   radial-gradient(520px 360px at 6% 108%,rgba(217,244,91,.07),transparent 60%);pointer-events:none}
@@ -54,7 +54,7 @@ img,svg{display:block}
 .nav a:hover{color:#fff;border-color:var(--lime)}
 .top-cta{font-size:13px;font-weight:700;color:var(--ink);background:var(--lime);padding:9px 15px;border-radius:999px;white-space:nowrap}
 
-.hero-grid{display:grid;gap:18px;padding-block:4px 16px;flex:1;align-content:center}
+.hero-grid{display:grid;gap:18px;padding-block:2px 14px;flex:1;align-content:start}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;color:#b9bfc7;letter-spacing:.02em;margin-block-end:14px}
 .eyebrow i{width:22px;height:2px;background:var(--lime);display:block}
 .hero h1{font-size:clamp(33px,7.2vw,50px);letter-spacing:-.025em}
@@ -70,6 +70,10 @@ img,svg{display:block}
 .hero-facts{display:flex;flex-wrap:wrap;gap:6px 16px;margin-block-start:22px;padding:0;list-style:none;font-size:12.5px;color:#9aa1ab}
 .hero-facts li{display:flex;align-items:center;gap:7px}
 .hero-facts li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lime)}
+.hero-art{width:min(284px,72%);opacity:.96}
+.hero-art--top{margin-block:2px 16px}
+.hero-art--copy{display:none}
+.hero-art svg{width:100%;height:auto;display:block;overflow:visible}
 .hero-price{margin-block-start:14px;font-size:13px;color:#9aa1ab}
 .hero-price b{font-family:var(--f-head);font-weight:800;font-size:15px;color:#f4f2ea;margin-inline-start:4px}
 
@@ -177,7 +181,10 @@ img,svg{display:block}
 @media (min-width:640px){
   .nav{display:flex}
   .topbar{padding-block:20px}
-  .hero-grid{grid-template-columns:1.04fr .96fr;gap:12px 30px;align-items:start;padding-block:0 14px}
+  .hero{min-height:100vh}
+  .hero-grid{grid-template-columns:1.04fr .96fr;gap:12px 30px;align-items:start;padding-block:0 14px;align-content:center}
+  .hero-art--top{display:none}
+  .hero-art--copy{display:block;margin-block-start:20px}
   .hero h1{font-size:clamp(33px,5.6vw,44px)}
   .hero-lead{margin-block-start:10px}
   .cta-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}
@@ -225,6 +232,22 @@ img,svg{display:block}
 
   <div class="wrap hero-grid" id="top">
     <div class="hero-top">
+      <div class="hero-art hero-art--top" aria-hidden="true">
+        <svg viewBox="15 0 254 64" role="presentation" focusable="false">
+          <g fill="none" stroke="#D9F45B" stroke-width="2.6" stroke-linejoin="round">
+            <rect x="52" y="7" width="20" height="50" rx="3.5"/>
+            <rect x="34" y="15" width="15" height="34" rx="3"/>
+            <rect x="21" y="22" width="10" height="20" rx="2.5"/>
+            <rect x="212" y="7" width="20" height="50" rx="3.5"/>
+            <rect x="235" y="15" width="15" height="34" rx="3"/>
+            <rect x="253" y="22" width="10" height="20" rx="2.5"/>
+          </g>
+          <rect x="68" y="28" width="148" height="8" rx="4" fill="#D9F45B"/>
+          <g stroke="#14161a" stroke-width="2.4" stroke-linecap="round">
+            <path d="M132 24.5v15M142 24.5v15M152 24.5v15"/>
+          </g>
+        </svg>
+      </div>
       <p class="eyebrow"><i></i>ستوديو تدريب في المعادي</p>
       <h1>حصتك <em>محجوزة</em> قبل ما توصل.</h1>
     </div>
@@ -234,12 +257,23 @@ img,svg{display:block}
         <a class="btn btn--lime" href="#book">احجز حصة تجريبية</a>
         <a class="btn btn--ghost" href="#schedule">شوف الجدول</a>
       </div>
-      <ul class="hero-facts">
-        <li>أوزان حرة</li>
-        <li>حصص جماعية</li>
-        <li>تدريب شخصي</li>
-      </ul>
       <p class="hero-price">الاشتراك الشهري من <b>1,600 ج.م</b></p>
+      <div class="hero-art hero-art--copy" aria-hidden="true">
+        <svg viewBox="15 0 254 64" role="presentation" focusable="false">
+          <g fill="none" stroke="#D9F45B" stroke-width="2.6" stroke-linejoin="round">
+            <rect x="52" y="7" width="20" height="50" rx="3.5"/>
+            <rect x="34" y="15" width="15" height="34" rx="3"/>
+            <rect x="21" y="22" width="10" height="20" rx="2.5"/>
+            <rect x="212" y="7" width="20" height="50" rx="3.5"/>
+            <rect x="235" y="15" width="15" height="34" rx="3"/>
+            <rect x="253" y="22" width="10" height="20" rx="2.5"/>
+          </g>
+          <rect x="68" y="28" width="148" height="8" rx="4" fill="#D9F45B"/>
+          <g stroke="#14161a" stroke-width="2.4" stroke-linecap="round">
+            <path d="M132 24.5v15M142 24.5v15M152 24.5v15"/>
+          </g>
+        </svg>
+      </div>
     </div>
 
     <aside class="today" aria-label="حصص النهاردة">
