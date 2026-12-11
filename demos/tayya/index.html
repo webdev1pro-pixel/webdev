@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طيّة — ملابس بمقاسات مكتوبة وشروط واضحة قبل الشراء</title>
+<meta name="description" content="متجر ملابس أونلاين: مقاسات بالسنتيمتر، سعر شحن لكل محافظة، واستبدال ١٤ يوم. تعرف كل شيء قبل ما تدفع.">
+<style>
+:root{
+  --paper:#F5EFE4; --card:#FFFCF6; --ink:#191512; --ink2:#3D342C; --muted:#6E6357;
+  --line:#E3D7C4; --brick:#B2452C; --brick-d:#8B3420; --sage:#5D6E50; --sand:#EFE3D0;
+  --radius:18px; --maxw:1120px;
+  --f-head:"Noto Naskh Arabic","Amiri","Scheherazade New","Traditional Arabic",Georgia,serif;
+  --f-body:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{font-family:var(--f-head);font-weight:700;letter-spacing:0;margin:0;line-height:1.25}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:18px}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;inset-block-start:-60px;inset-inline-start:12px;background:var(--ink);color:#fff;
+  padding:10px 16px;border-radius:0 0 12px 12px;z-index:99;transition:top .15s}
+.skip:focus{inset-block-start:0}
+:where(a,button,select,summary):focus-visible{outline:2.5px solid var(--brick);outline-offset:3px;border-radius:10px}
+
+/* ---------- header ---------- */
+.hd{border-block-end:1px solid var(--line);background:color-mix(in srgb,var(--paper) 88%,#fff)}
+.hd-in{display:flex;align-items:center;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-head);font-size:22px;font-weight:700}
+.brand .mk{width:30px;height:30px;border-radius:9px;background:var(--brick);display:grid;place-items:center;flex:none}
+.brand .mk svg{width:16px;height:16px;stroke:#FFF7EC;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nav{display:none;gap:22px;font-size:14.5px;color:var(--ink2);margin-inline-start:auto}
+.nav a:hover{color:var(--brick)}
+.hd .cart{margin-inline-start:auto;display:flex;align-items:center;gap:8px;border:1px solid var(--line);
+  background:var(--card);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600}
+.hd .cart b{color:var(--brick)}
+@media(min-width:820px){ .nav{display:flex;margin-inline-start:auto} .hd .cart{margin-inline-start:0} }
+
+/* ---------- hero ---------- */
+.hero{padding-block:10px 12px}
+.hero-grid{display:grid;gap:20px;align-items:start}
+@media(min-width:620px){ .hero-grid{grid-template-columns:1.06fr .94fr;gap:26px;align-items:center} }
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.02em;
+  color:var(--brick);background:color-mix(in srgb,var(--brick) 8%,transparent);border:1px solid color-mix(in srgb,var(--brick) 24%,transparent);
+  padding:5px 11px;border-radius:999px}
+.kick i{width:6px;height:6px;border-radius:50%;background:var(--brick);display:block}
+h1{font-size:clamp(26px,4.2vw,46px);margin-block:10px 0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--brick);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;
+  text-decoration-color:color-mix(in srgb,var(--brick) 35%,transparent)}
+.lead{font-size:clamp(13.5px,1.35vw,16.5px);color:var(--ink2);margin-block-start:8px;max-width:44ch}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block-start:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;
+  font-family:var(--f-body);font-size:15px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s}
+.btn-p{background:var(--brick);color:#FFF6EA;box-shadow:0 8px 18px -8px rgba(139,52,32,.7)}
+.btn-p:hover{background:var(--brick-d);transform:translateY(-1px)}
+.btn-g{background:transparent;color:var(--ink);border-color:var(--line);background:var(--card)}
+.btn-g:hover{border-color:var(--ink)}
+.hero-note{display:flex;flex-wrap:wrap;gap:5px 15px;margin-block-start:10px;font-size:12.5px;color:var(--muted)}
+.hero-note span{display:inline-flex;align-items:center;gap:6px}
+.hero-note svg{width:13px;height:13px;stroke:var(--sage);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ---------- receipt / order card ---------- */
+.receipt{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);position:relative;
+  box-shadow:0 1px 0 #fff inset,0 18px 34px -26px rgba(25,21,18,.55);overflow:hidden}
+.receipt::after{content:"";position:absolute;inset-inline:0;inset-block-end:-1px;height:9px;
+  background:radial-gradient(circle at 5px 9px,var(--paper) 4.4px,transparent 4.6px) repeat-x;background-size:10px 9px}
+.r-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;
+  border-block-end:1px dashed var(--line);font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.r-top b{font-family:var(--f-head);font-size:15px;color:var(--ink);letter-spacing:0}
+.r-body{padding:3px 14px 2px}
+.r-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:5px 0;border-block-end:1px dashed var(--line)}
+.r-row:last-child{border:0}
+.r-row .k{font-size:12.5px;color:var(--muted);flex:none}
+.r-row .v{font-size:14px;font-weight:600;text-align:end}
+.r-row .v small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);margin-block-start:1px}
+.r-sel{border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:4px 8px;font-family:var(--f-body);
+  font-size:12.5px;font-weight:600;color:var(--ink);min-height:32px}
+.r-total{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 14px 0;padding:9px 11px;
+  background:color-mix(in srgb,var(--sand) 62%,#fff);border-radius:12px}
+.r-total .k{font-size:12.5px;color:var(--ink2)}
+.r-total .v{font-family:var(--f-head);font-size:21px;font-weight:700;color:var(--brick)}
+.r-total .v span{font-family:var(--f-body);font-size:12.5px;font-weight:600;color:var(--ink2);margin-inline-start:3px}
+.r-foot{padding:8px 14px 12px}
+.r-foot .btn{width:100%}
+.r-fine{font-size:11px;color:var(--muted);text-align:center;margin-block-start:5px;line-height:1.5}
+.r-sizes{display:flex;gap:6px}
+.sz{min-width:32px;min-height:28px;border:1px solid var(--line);background:var(--paper);border-radius:8px;
+  font-family:var(--f-body);font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer}
+.sz[aria-pressed="true"]{background:var(--ink);color:#FFF7EC;border-color:var(--ink)}
+
+/* ---------- sections ---------- */
+.sec{padding-block:30px 6px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-block-end:16px}
+.sec-head h2{font-size:clamp(21px,2.7vw,29px)}
+.sec-head p{font-size:13.5px;color:var(--muted);max-width:52ch}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.09em;color:var(--brick);margin-block-end:4px}
+
+.band{display:grid;gap:12px}
+@media(min-width:640px){ .band{grid-template-columns:repeat(3,1fr);gap:14px} }
+.band article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:grid;gap:6px}
+.band .ic{width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--sage) 14%,#fff);display:grid;place-items:center;margin-block-end:2px}
+.band .ic svg{width:18px;height:18px;stroke:var(--sage);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.band h3{font-size:15.5px}
+.band p{font-size:13px;color:var(--ink2);line-height:1.6}
+.band b{color:var(--brick);font-weight:700}
+
+.prods{display:grid;gap:14px}
+@media(min-width:560px){ .prods{grid-template-columns:repeat(3,1fr)} }
+.prod{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.prod .pic{aspect-ratio:4/3.1;display:grid;place-items:center;position:relative;border-block-end:1px solid var(--line)}
+.prod .pic svg{width:47%;height:auto;stroke:rgba(25,21,18,.66);fill:none;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.prod .pic::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.28) 0 2px,transparent 2px 7px);opacity:.55}
+.prod .tag{position:absolute;inset-block-start:9px;inset-inline-start:9px;font-size:10.5px;font-weight:700;
+  background:rgba(255,252,246,.92);border:1px solid var(--line);border-radius:999px;padding:3px 8px;color:var(--ink2)}
+.p1 .pic{background:linear-gradient(160deg,#EFE7D9,#E4D6C1)}
+.p2 .pic{background:linear-gradient(160deg,#E7E6DF,#D7D6CC)}
+.p3 .pic{background:linear-gradient(160deg,#E4E7DC,#CFD6C4)}
+.prod .info{padding:12px 13px 14px;display:grid;gap:7px;flex:1}
+.prod h3{font-size:15.5px}
+.prod .price{font-family:var(--f-head);font-size:19px;font-weight:700}
+.prod .price span{font-family:var(--f-body);font-size:11.5px;font-weight:600;color:var(--muted);margin-inline-start:2px}
+.sw{display:flex;gap:5px;align-items:center}
+.sw i{width:13px;height:13px;border-radius:50%;border:1px solid rgba(25,21,18,.18);display:block}
+.prod .sizes{display:flex;gap:4px;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.prod .sizes b{font-weight:600;color:var(--ink2)}
+.prod .btn{margin-block-start:auto;min-height:40px;font-size:13.5px;border-radius:10px}
+
+.two{display:grid;gap:16px}
+@media(min-width:760px){ .two{grid-template-columns:1.05fr .95fr;gap:20px;align-items:start} }
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+caption{text-align:start;font-size:12px;color:var(--muted);padding-block-end:8px}
+th,td{padding:9px 4px;border-block-end:1px solid var(--line);text-align:start}
+th{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+tbody tr:last-child td{border-block-end:0}
+td.n,th.n{text-align:end;font-variant-numeric:tabular-nums}
+.free{margin-block-start:10px;font-size:12.5px;background:color-mix(in srgb,var(--sage) 10%,#fff);
+  border:1px solid color-mix(in srgb,var(--sage) 26%,transparent);border-radius:10px;padding:8px 11px;color:#3C4A34}
+.rules{list-style:none;counter-reset:r;display:grid;gap:10px;margin:0;padding:0}
+.rules li{counter-increment:r;display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:13.5px;color:var(--ink2)}
+.rules li::before{content:counter(r);font-family:var(--f-head);font-size:13px;font-weight:700;color:var(--brick);
+  width:24px;height:24px;border-radius:7px;background:color-mix(in srgb,var(--brick) 9%,#fff);
+  display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--brick) 22%,transparent)}
+.rules b{color:var(--ink);font-weight:700}
+.excl{margin-block-start:12px;font-size:12.5px;color:var(--ink2);background:color-mix(in srgb,var(--brick) 6%,#fff);
+  border:1px dashed color-mix(in srgb,var(--brick) 34%,transparent);border-radius:10px;padding:9px 11px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:6px}
+.pay span{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;border:1px solid var(--line);
+  background:var(--paper);border-radius:999px;padding:7px 12px}
+.pay span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
+
+.ft{margin-block-start:34px;background:#1E1915;color:#EFE4D3;padding-block:22px 26px;font-size:12.5px}
+.ft .brand{color:#FFF7EC}
+.ft .brand .mk{background:var(--brick)}
+.ft-in{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between}
+.ft p{color:#C8B9A4}
+.ft a:hover{color:#fff}
+.ft nav{display:flex;gap:18px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" aria-label="طيّة، الصفحة الرئيسية">
+      <span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 7v10a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V7"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span>
+      طيّة
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#products">القطع</a>
+      <a href="#sizes">المقاسات</a>
+      <a href="#shipping">الشحن</a>
+      <a href="#returns">الاستبدال</a>
+    </nav>
+    <a class="cart" href="#order">السلة <b class="num" id="cartN">١</b></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kick"><i aria-hidden="true"></i> متجر ملابس أونلاين · القاهرة</span>
+      <h1>اعرف مقاسك وسعر الشحن <em>قبل ما تدفع</em>.</h1>
+      <p class="lead">كل قطعة بمقاساتها بالسنتيمتر، وسعر شحن محافظتك مكتوب، والاستبدال ١٤ يوم — تعرف التكلفة وميعاد الوصول قبل ما تدفع.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#products">اختار قطعتك</a>
+        <a class="btn btn-g" href="#returns">اقرا شروط الاستبدال</a>
+      </div>
+      <div class="hero-note">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> الدفع عند الاستلام</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> استبدال ١٤ يوم</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> شحن مجاني فوق ٢٬٥٠٠ ج.م</span>
+      </div>
+    </div>
+
+    <aside class="receipt" id="order" aria-label="ملخص الطلب">
+      <div class="r-top"><b>طيّة</b><span>ملخص الطلب قبل التأكيد</span></div>
+      <div class="r-body">
+        <div class="r-row">
+          <span class="k">القطعة</span>
+          <span class="v" id="oItem">قميص كتان — أوف-وايت<small>كتان ١٠٠٪ · فصل صيف</small></span>
+        </div>
+        <div class="r-row">
+          <span class="k">المقاس</span>
+          <div class="r-sizes" role="group" aria-label="المقاس">
+            <button class="sz" type="button" aria-pressed="false" data-size="S">S</button>
+            <button class="sz" type="button" aria-pressed="true" data-size="M">M</button>
+            <button class="sz" type="button" aria-pressed="false" data-size="L">L</button>
+            <button class="sz" type="button" aria-pressed="false" data-size="XL">XL</button>
+          </div>
+        </div>
+        <div class="r-row">
+          <span class="k"><label for="gov">الشحن إلى</label></span>
+          <select class="r-sel" id="gov">
+            <option value="60" data-days="٢–٣" selected>القاهرة والجيزة</option>
+            <option value="75" data-days="٢–٣">الإسكندرية</option>
+            <option value="85" data-days="٣–٤">الدلتا</option>
+            <option value="95" data-days="٤–٥">الصعيد</option>
+            <option value="120" data-days="٥–٦">البحر الأحمر وجنوب سيناء</option>
+          </select>
+        </div>
+        <div class="r-row">
+          <span class="k">سعر القطعة</span>
+          <span class="v num" id="oPrice">٦٤٩ ج.م</span>
+        </div>
+        <div class="r-row">
+          <span class="k">الشحن</span>
+          <span class="v num" id="oShip">٦٠ ج.م<small id="oDays">يوصلك في ٢–٣ أيام عمل</small></span>
+        </div>
+      </div>
+      <div class="r-total" aria-live="polite">
+        <span class="k">الإجمالي عند الاستلام</span>
+        <span class="v num" id="oTotal">٧٠٩ <span>ج.م</span></span>
+      </div>
+      <div class="r-foot">
+        <button class="btn btn-p" type="button" id="confirm">أكمل الطلب</button>
+        <p class="r-fine">السعر شامل الضريبة · استبدال ١٤ يوم</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="sec wrap" aria-labelledby="before">
+  <div class="sec-head">
+    <div><p class="eyebrow">قبل ما تطلب</p><h2 id="before">التلات حاجات اللي بتوقف الناس عن الشراء أونلاين</h2></div>
+    <p>المقاس، والشحن، والاستبدال. بنحلهم على الصفحة قبل السلة، مش في الأسئلة الشائعة.</p>
+  </div>
+  <div class="band">
+    <article>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7V5h16v2"/><path d="M6 7v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7"/><path d="M10 7v3M14 7v3"/></svg></span>
+      <h3>مقاسك بالسنتيمتر</h3>
+      <p>كل قطعة ليها جدول مقاسات بالصدر والوسط والطول. <b>لو بين مقاسين، خد الأكبر</b>، والاستبدال علينا.</p>
+    </article>
+    <article>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg></span>
+      <h3>الشحن محسوب قبل الدفع</h3>
+      <p>سعر الشحن ثابت لكل محافظة وبيظهر في ملخص الطلب. <b>فوق ٢٬٥٠٠ ج.م الشحن مجاني</b>.</p>
+    </article>
+    <article>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h13l3 4v6H4z"/><path d="M8 8V6h8v2"/><path d="M9 14h6"/></svg></span>
+      <h3>استبدال ١٤ يوم</h3>
+      <p>غيّر المقاس أو اللون مرة واحدة بنفس السعر، والشحن علينا. <b>المبلغ يرجع في ٥ أيام عمل</b>.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap" id="products" aria-labelledby="prods-h">
+  <div class="sec-head">
+    <div><p class="eyebrow">القطع</p><h2 id="prods-h">تلات قطع، ومقاساتها مكتوبة</h2></div>
+    <p>كل قطعة بصورتها ومقاساتها وألوانها وسعرها. اختار وابدأ الطلب من هنا.</p>
+  </div>
+  <div class="prods">
+    <article class="prod p1">
+      <div class="pic"><span class="tag">كتان ١٠٠٪</span>
+        <svg viewBox="0 0 120 140" role="img" aria-label="رسم قميص كتان بأكمام وفتحة أمامية"><ellipse cx="60" cy="133" rx="30" ry="3.5" fill="rgba(25,21,18,.10)" stroke="none"/><path d="M44 14c4 12 28 12 32 0l18 8 14 22-14 12-10-10v78H36V46L26 56 12 44l14-22Z"/><path d="M44 14c4 12 28 12 32 0"/><path d="M60 30v88"/><path d="M46 44h10v12H46z"/></svg>
+      </div>
+      <div class="info">
+        <h3>قميص كتان — أوف-وايت</h3>
+        <p class="price num">٦٤٩ <span>ج.م</span></p>
+        <div class="sw" aria-label="الألوان المتاحة"><i style="background:#EDE3D2"></i><i style="background:#B2452C"></i><i style="background:#23324A"></i><span style="font-size:11.5px;color:var(--muted)">٣ ألوان</span></div>
+        <p class="sizes">المقاسات: <b>S · M · L · XL</b></p>
+        <button class="btn btn-g" type="button" data-add="shirt">أضف للطلب</button>
+      </div>
+    </article>
+    <article class="prod p2">
+      <div class="pic"><span class="tag">قصة واسعة</span>
+        <svg viewBox="0 0 120 140" role="img" aria-label="رسم بنطلون واسع بخصر وطيتين"><ellipse cx="60" cy="133" rx="30" ry="3.5" fill="rgba(25,21,18,.10)" stroke="none"/><path d="M36 12h48l4 116H63L60 68 57 128H32Z"/><path d="M36 26h48"/><path d="M42 32l4 18M78 32l-4 18"/></svg>
+      </div>
+      <div class="info">
+        <h3>بنطلون واسع — أسود</h3>
+        <p class="price num">٧٩٩ <span>ج.م</span></p>
+        <div class="sw" aria-label="الألوان المتاحة"><i style="background:#1C1B1A"></i><i style="background:#C9B392"></i><span style="font-size:11.5px;color:var(--muted)">لونان</span></div>
+        <p class="sizes">المقاسات: <b>S · M · L · XL</b></p>
+        <button class="btn btn-g" type="button" data-add="pants">أضف للطلب</button>
+      </div>
+    </article>
+    <article class="prod p3">
+      <div class="pic"><span class="tag">قطن مصري</span>
+        <svg viewBox="0 0 120 140" role="img" aria-label="رسم فستان قطن بخصر واسع"><ellipse cx="60" cy="133" rx="32" ry="3.5" fill="rgba(25,21,18,.10)" stroke="none"/><path d="M44 12h32l6 28 16 88H22l16-88Z"/><path d="M44 12c4 8 28 8 32 0"/><path d="M38 66h44"/></svg>
+      </div>
+      <div class="info">
+        <h3>فستان قطن — أخضر زيتي</h3>
+        <p class="price num">١٬١٩٠ <span>ج.م</span></p>
+        <div class="sw" aria-label="الألوان المتاحة"><i style="background:#5D6E50"></i><i style="background:#E8DCC4"></i><span style="font-size:11.5px;color:var(--muted)">لونان</span></div>
+        <p class="sizes">المقاسات: <b>S · M · L</b></p>
+        <button class="btn btn-g" type="button" data-add="dress">أضف للطلب</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec wrap" id="sizes" aria-labelledby="sizes-h">
+  <div class="sec-head">
+    <div><p class="eyebrow">المقاسات</p><h2 id="sizes-h">جدول واحد لكل القطع</h2></div>
+    <p>قيس حاجة عندك بنفس الطريقة وقارن. كل الأرقام بالسنتيمتر.</p>
+  </div>
+  <div class="panel">
+    <table>
+      <caption>القياسات على الجسم، مش على القطعة</caption>
+      <thead><tr><th scope="col">المقاس</th><th scope="col" class="n">الصدر</th><th scope="col" class="n">الوسط</th><th scope="col" class="n">الطول</th><th scope="col" class="n">الكتف</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">S</th><td class="n num">٩٦</td><td class="n num">٨٠</td><td class="n num">٦٨</td><td class="n num">٤٢</td></tr>
+        <tr><th scope="row">M</th><td class="n num">١٠٢</td><td class="n num">٨٦</td><td class="n num">٧٠</td><td class="n num">٤٤</td></tr>
+        <tr><th scope="row">L</th><td class="n num">١٠٨</td><td class="n num">٩٢</td><td class="n num">٧٢</td><td class="n num">٤٦</td></tr>
+        <tr><th scope="row">XL</th><td class="n num">١١٤</td><td class="n num">٩٨</td><td class="n num">٧٤</td><td class="n num">٤٨</td></tr>
+      </tbody>
+    </table>
+    <p class="free">بين مقاسين؟ خد الأكبر. استبدال المقاس مرة واحدة على حسابنا خلال ١٤ يوم.</p>
+  </div>
+</section>
+
+<section class="sec wrap two" id="shipping">
+  <div>
+    <div class="sec-head"><div><p class="eyebrow">الشحن</p><h2 id="ship-h">سعر وميعاد لكل محافظة</h2></div></div>
+    <div class="panel">
+      <table>
+        <caption>أسعار ثابتة للطلب الواحد، مهما كان عدد القطع</caption>
+        <thead><tr><th scope="col">المحافظة</th><th scope="col" class="n">الشحن</th><th scope="col" class="n">يوصلك في</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">القاهرة والجيزة</th><td class="n num">٦٠ ج.م</td><td class="n">٢–٣ أيام عمل</td></tr>
+          <tr><th scope="row">الإسكندرية</th><td class="n num">٧٥ ج.م</td><td class="n">٢–٣ أيام عمل</td></tr>
+          <tr><th scope="row">الدلتا</th><td class="n num">٨٥ ج.م</td><td class="n">٣–٤ أيام عمل</td></tr>
+          <tr><th scope="row">الصعيد</th><td class="n num">٩٥ ج.م</td><td class="n">٤–٥ أيام عمل</td></tr>
+          <tr><th scope="row">البحر الأحمر وجنوب سيناء</th><td class="n num">١٢٠ ج.م</td><td class="n">٥–٦ أيام عمل</td></tr>
+        </tbody>
+      </table>
+      <p class="free">الشحن مجاني للطلبات فوق ٢٬٥٠٠ ج.م · الطلب اللي يتلغي قبل الشحن مفيش عليه أي رسوم.</p>
+    </div>
+  </div>
+  <div id="returns">
+    <div class="sec-head"><div><p class="eyebrow">الاستبدال والاسترجاع</p><h2 id="ret-h">خمس قواعد مكتوبة</h2></div></div>
+    <div class="panel">
+      <ol class="rules">
+        <li><span><b>١٤ يوم</b> من يوم الاستلام للاستبدال أو الاسترجاع.</span></li>
+        <li><span>القطعة <b>بحالتها وبالملصق</b>، من غير غسيل أو عطر أو آثار استخدام.</span></li>
+        <li><span>تغيير المقاس أو اللون <b>مرة واحدة</b> بنفس السعر، والشحن علينا.</span></li>
+        <li><span>المبلغ يرجع <b>خلال ٥ أيام عمل</b> على نفس وسيلة الدفع.</span></li>
+        <li><span>الاسترجاع بفلوس يخصم منه <b>سعر الشحن الأصلي</b>، إلا لو القطعة وصلت بعيب.</span></li>
+      </ol>
+      <p class="excl">مش داخل الاستبدال: الملابس الداخلية، وقطع التخفيضات النهائية اللي عليها خصم ٥٠٪ أو أكتر (بتتكتب على القطعة نفسها).</p>
+      <div class="pay" aria-label="طرق الدفع">
+        <span>الدفع عند الاستلام</span><span>إنستاباي أو تحويل</span><span>محفظة إلكترونية</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <a class="brand" href="#top"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 7v10a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V7"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span> طيّة</a>
+    <p>الأسعار بالجنيه المصري وشاملة الضريبة · الشحن يتحسب على المحافظة</p>
+    <nav aria-label="روابط"><a href="#products">القطع</a><a href="#sizes">المقاسات</a><a href="#shipping">الشحن</a><a href="#returns">الاستبدال</a></nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u066C').replace(/[0-9]/g,function(d){return AR[+d]}); }
+  var items={
+    shirt:{name:'قميص كتان — أوف-وايت', sub:'كتان ١٠٠٪ · فصل صيف', price:649, sizes:['S','M','L','XL']},
+    pants:{name:'بنطلون واسع — أسود', sub:'قصة واسعة · كتان', price:799, sizes:['S','M','L','XL']},
+    dress:{name:'فستان قطن — أخضر زيتي', sub:'قطن مصري · طول ١٢٠', price:1190, sizes:['S','M','L']}
+  };
+  var cur='shirt', size='M';
+  var $=function(s){return document.querySelector(s)};
+  var gov=$('#gov'), sizesBox=$('.r-sizes');
+  function price(){ return items[cur].price; }
+  function ship(){
+    var fee=+gov.value;
+    if(price()>=2500) return 0;
+    return fee;
+  }
+  function days(){ return gov.options[gov.selectedIndex].dataset.days; }
+  function renderSizes(){
+    sizesBox.innerHTML='';
+    items[cur].sizes.forEach(function(s){
+      var b=document.createElement('button');
+      b.type='button'; b.className='sz'; b.textContent=s; b.dataset.size=s;
+      b.setAttribute('aria-pressed', s===size?'true':'false');
+      b.addEventListener('click',function(){ size=s; renderSizes(); });
+      sizesBox.appendChild(b);
+    });
+  }
+  function render(){
+    $('#oItem').innerHTML=items[cur].name+'<small>'+items[cur].sub+'</small>';
+    $('#oPrice').textContent=fmt(price())+' ج.م';
+    $('#oShip').innerHTML=(ship()===0?'مجاني':fmt(ship())+' ج.م')+'<small>يوصلك في '+days()+' أيام عمل</small>';
+    $('#oTotal').innerHTML=fmt(price()+ship())+' <span>ج.م</span>';
+    $('#cartN').textContent='١';
+  }
+  gov.addEventListener('change',render);
+  document.querySelectorAll('[data-add]').forEach(function(b){
+    b.addEventListener('click',function(){
+      cur=b.dataset.add; size=items[cur].sizes.indexOf('M')>-1?'M':items[cur].sizes[0];
+      renderSizes(); render();
+      document.getElementById('order').scrollIntoView({behavior:'smooth',block:'center'});
+      $('#confirm').focus({preventScroll:true});
+    });
+  });
+  $('#confirm').addEventListener('click',function(){
+    var fine=document.querySelector('.r-fine');
+    fine.textContent='ملخص طلبك: '+items[cur].name+' — مقاس '+size+' — '+fmt(price()+ship())+' ج.م، يوصلك في '+days()+' أيام عمل. الخطوة الجاية: تأكيد العنوان ورقم التواصل.';
+    fine.style.color='var(--ink2)';
+    this.textContent='راجع الطلب مرة أخرى';
+  });
+  renderSizes(); render();
+})();
+</script>
+</body>
+</html>
