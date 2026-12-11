@@ -207,14 +207,18 @@ html[data-theme="dark"] .theme-dot{background:var(--gold-ink)}
 
 /* ===== أقسام إضافية: كيف نعمل، المواقع، تواصل، التذييل ===== */
 .folio--light{color:var(--gold-ink)}
-.band--ink{background:var(--ink);color:var(--bg);border-block-start:var(--lh) solid var(--rule)}
-html[data-theme="dark"] .band--ink{background:#050B09;color:var(--ink);border-block-start-color:var(--rule)}
-.band--ink .display--2,.band--ink h2,.band--ink h3{color:var(--bg)}
-html[data-theme="dark"] .band--ink .display--2,html[data-theme="dark"] .band--ink h2,html[data-theme="dark"] .band--ink h3{color:var(--ink)}
-.band--ink .sec-lead{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-html[data-theme="dark"] .band--ink .sec-lead{color:var(--muted)}
+/* قسم التواصل: خلفية معتمة داكنة في الوضعين، ونصوص فاتحة دايمًا */
+.band--ink{
+  --bg:#F7F3EA; --ink:#12211C; --ink-2:#D6DED8; --muted:#A9B6AE;
+  --paper:#0B1512; --rule:#E9E3D6; --rule-soft:#2C3B35;
+  --green:#8FC7B4; --gold:#D8B267; --gold-ink:#E7C889;
+  background:#0A100E; color:#F7F3EA;
+  border-block-start:var(--lh) solid var(--rule);
+}
+.band--ink .sec-lead{color:#C9D4CD}
 .band--ink .folio--light{color:var(--gold)}
-.band--ink .folio--light span{color:color-mix(in srgb,var(--bg) 60%,transparent)}
+.band--ink .folio--light span{color:#9FADA6}
+.band--ink .form-error{color:#F2B8B5}
 
 /* المراحل */
 .steps{border-block-start:var(--lh) solid var(--rule)}
@@ -315,3 +319,7 @@ html[data-theme="dark"] .band--ink .sec-lead{color:var(--muted)}
 
 /* التذييل */
 .foot-top{font-family:var(--f-head);font-weight:700;color:var(--ink)}
+
+/* زر الإرسال داخل قسم التواصل: فاتح وواضح */
+.band--ink #f-send{background:#F7F3EA;color:#12211C;border-color:#F7F3EA}
+.band--ink #f-send:hover{background:var(--gold);border-color:var(--gold);color:#1A1206}
