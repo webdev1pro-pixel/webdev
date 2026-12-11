@@ -212,9 +212,10 @@ html[data-theme="dark"] .row-ico{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08
 .card h3{font-size:15.5px}
 .lead{color:var(--ink-2);font-size:14.5px;line-height:1.75;margin-block-start:6px}
 .feat{display:grid;gap:8px;margin-block-start:12px}
-.feat li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px;align-items:start;font-size:14px;color:var(--ink-2);line-height:1.65}
+.feat li{display:flex;gap:9px;align-items:flex-start;font-size:14px;color:var(--ink-2);line-height:1.65}
+.feat li .ft{flex:1 1 auto;min-width:0}
 .feat li::before{
-  content:"";width:16px;height:16px;margin-block-start:5px;border-radius:50%;flex:none;
+  content:"";width:16px;height:16px;margin-block-start:5px;border-radius:50%;flex:0 0 16px;
   background:
     radial-gradient(circle at 50% 50%,var(--gold) 0 2.6px,transparent 3px),
     color-mix(in srgb,var(--gold) 22%,transparent);
