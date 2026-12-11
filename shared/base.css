@@ -302,13 +302,3 @@ html[data-theme="dark"] .chips span{
   background:color-mix(in srgb,var(--gold) 18%,transparent);
   border-color:color-mix(in srgb,var(--gold) 46%,var(--glass-brd));
 }
-
-/* صور المشاريع في صفحة أعمالنا */
-.work-shot{margin:0 0 14px;max-width:100%}
-.work-shot picture{display:block;max-width:100%;border-radius:12px;overflow:hidden;
-  border:1px solid rgba(15,61,53,.12);background:#fff}
-.work-shot img{display:block;width:100%;max-width:100%;height:auto;
-  aspect-ratio:660/508;object-fit:cover}
-.work-cap{margin:9px 2px 0;font-size:13px;line-height:1.6;color:var(--muted);text-align:start}
-html[data-theme="dark"] .work-shot picture{border-color:rgba(255,255,255,.18)}
-html[data-theme="dark"] .work-cap{color:#C9D3CE}
