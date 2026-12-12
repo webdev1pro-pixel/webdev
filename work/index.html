@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أعمالنا · Web Dev</title>
-<meta name="description" content="صفحات بنيناها لأنشطة مختلفة: أثاث، دورات، صيانة، وحضانة. لكل واحدة ألوانها وترتيبها وطريقة طلبها.">
+<meta name="description" content="ثلاث صفحات لمخبز ومتجر ملابس وعيادة أسنان، لكل مشروع تصميمه وطريقة طلب تناسب نشاطه.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0F3D35" media="(prefers-color-scheme: light)">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Web Dev">
 <meta property="og:title" content="أعمالنا · Web Dev">
-<meta property="og:description" content="صفحات بنيناها لأنشطة مختلفة: أثاث، دورات، صيانة، وحضانة. لكل واحدة ألوانها وترتيبها وطريقة طلبها.">
+<meta property="og:description" content="ثلاث صفحات لمخبز ومتجر ملابس وعيادة أسنان، لكل مشروع تصميمه وطريقة طلب تناسب نشاطه.">
 <meta property="og:url" content="https://webdev1pro-pixel.github.io/webdev/work/">
 <meta property="og:image" content="https://webdev1pro-pixel.github.io/webdev/shared/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:locale" content="ar_AR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="أعمالنا · Web Dev">
-<meta name="twitter:description" content="صفحات بنيناها لأنشطة مختلفة: أثاث، دورات، صيانة، وحضانة. لكل واحدة ألوانها وترتيبها وطريقة طلبها.">
+<meta name="twitter:description" content="ثلاث صفحات لمخبز ومتجر ملابس وعيادة أسنان، لكل مشروع تصميمه وطريقة طلب تناسب نشاطه.">
 <meta name="twitter:image" content="https://webdev1pro-pixel.github.io/webdev/shared/og.jpg">
 <link rel="stylesheet" href="../shared/base.css?v=10">
 <script>try{var t=localStorage.getItem('webdev-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
@@ -56,55 +56,76 @@
   </header>
 
   <main id="main">
-    <div class="wrap">
-      <article class="card glass t-ink">
-        <p class="kicker">خدماتنا</p>
-        <h2>ما نقدمه</h2>
-<ul class="feat">
-          <li><span class="ft">صفحات الهبوط: <b>زائر الإعلان يفهم عرضك ويترك طلبه مكتوبًا.</b></span></li>
-          <li><span class="ft">تحديث المواقع: <b>موقعك يبدو ويعمل كأنه جديد، دون إعادة بناء.</b></span></li>
-          <li><span class="ft">الريبراندينج: <b>شكل واحد يعرفك به عميلك في كل مكان.</b></span></li>
-          <li><span class="ft">فيديوهات سوشيال ميديا: <b>محتوى جاهز للنشر دون تصوير معقّد.</b></span></li>
-        </ul>
-      </article>
+    <div class="wrap work-wrap">
+      <section class="portfolio-intro" aria-labelledby="portfolio-title">
+        <p class="kicker">آخر أعمالنا</p>
+        <h2 id="portfolio-title">ثلاث صفحات، لكل نشاطها</h2>
+        <p class="lead">تصميم ومحتوى وطريقة طلب، معمولة على طبيعة كل مشروع.</p>
+      </section>
 
-      <article class="card glass t-gold">
-        <p class="kicker">أثاث تفصيلي</p>
-        <h2>خشبان للأثاث</h2>
-        <p class="lead">العميل يشوف القطع والسعر، ويبعت المقاس والمنطقة من نفس الصفحة.</p>
-<div class="chips"><span>سعر لكل قطعة</span><span>طلب بالمقاس والمنطقة</span><span>صفحة واحدة على الهاتف</span></div>
-      </article>
+      <section class="portfolio-grid" aria-label="مشاريعنا">
+        <article class="project-card glass t-gold">
+          <a class="project-shot" href="../demos/khamir/" aria-label="شاهد صفحة خمير، المخبز">
+            <img src="../previews/project-khamir.jpg" alt="لقطة من صفحة خمير للمخبز والحلويات والقهوة" width="900" height="1125" loading="eager" decoding="async">
+            <span class="project-view">شاهد الصفحة <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="project-body">
+            <p class="kicker">مخبز وقهوة</p>
+            <h3>خمير</h3>
+            <p class="lead">منيو واضح وصندوق مخبوزات، مع تفاصيل الدفعات والاستلام.</p>
+            <a class="project-link" href="../demos/khamir/">افتح صفحة المشروع <span aria-hidden="true">←</span></a>
+          </div>
+        </article>
 
-      <article class="card glass t-teal">
-        <p class="kicker">مركز دورات</p>
-        <h2>لوح وقلم</h2>
-        <p class="lead">المواعيد والسعر ظاهرين، فيحجز العميل مقعده بدل ما يسأل.</p>
-<div class="chips"><span>مواعيد واضحة</span><span>حجز مقعد</span><span>سعر مكتوب</span></div>
-      </article>
+        <article class="project-card glass t-teal">
+          <a class="project-shot" href="../demos/tayya/" aria-label="شاهد صفحة طيّة، متجر الملابس">
+            <img src="../previews/project-tayya.jpg" alt="لقطة من صفحة طيّة لمتجر الملابس" width="900" height="1125" loading="eager" decoding="async">
+            <span class="project-view">شاهد الصفحة <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="project-body">
+            <p class="kicker">متجر ملابس</p>
+            <h3>طيّة</h3>
+            <p class="lead">صور قطع ومقاسات وشحن واضح، وملخص طلب قبل التأكيد.</p>
+            <a class="project-link" href="../demos/tayya/">افتح صفحة المشروع <span aria-hidden="true">←</span></a>
+          </div>
+        </article>
 
-      <article class="card glass t-green">
-        <p class="kicker">صيانة بفروع متعددة</p>
-        <h2>مفتاح وموتور</h2>
-        <p class="lead">العميل يختار أقرب فرع، ويطلب زيارة، ويلاقي نفس السعر في كل فرع.</p>
-<div class="chips"><span>صفحة لكل فرع</span><span>طلب زيارة</span><span>رقم واحد للتواصل</span></div>
-      </article>
+        <article class="project-card glass t-deep">
+          <a class="project-shot" href="../demos/nile/" aria-label="شاهد صفحة عيادة النيل لطب الأسنان">
+            <img src="../previews/project-nile.jpg" alt="لقطة من صفحة عيادة النيل لطب الأسنان" width="900" height="1125" loading="eager" decoding="async">
+            <span class="project-view">شاهد الصفحة <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="project-body">
+            <p class="kicker">عيادة أسنان</p>
+            <h3>عيادة النيل</h3>
+            <p class="lead">خدمات وأسعار مكتوبة ونموذج موعد تجريبي واضح.</p>
+            <a class="project-link" href="../demos/nile/">افتح صفحة المشروع <span aria-hidden="true">←</span></a>
+          </div>
+        </article>
+      </section>
 
-      <article class="card glass t-deep">
-        <p class="kicker">حضانة أطفال</p>
-        <h2>زغرودة</h2>
-        <p class="lead">الأب يشوف فترات اليوم والاشتراك، ويحجز زيارة من غير مكالمة.</p>
-<div class="chips"><span>فترات اليوم</span><span>حجز زيارة</span><span>صفحة واحدة على الهاتف</span></div>
-      </article>
-
-      <article class="card glass t-gold">
-        <h3>ما يجمعها كلها</h3>
-<ul class="feat">
-          <li><span class="ft"><b>تعمل على الهاتف أولًا.</b></span></li>
-          <li><span class="ft"><b>شاشة أولى تقول ما تقدمه المنشأة في سطر.</b></span></li>
-          <li><span class="ft"><b>طريقة طلب واحدة واضحة</b> في كل صفحة.</span></li>
-          <li><span class="ft"><b>مراجعة على شاشة ٣٢٠ بكسل</b> والوضع الداكن.</span></li>
-        </ul>
-      </article>
+      <style>
+        .work-wrap{max-width:1180px}
+        .portfolio-intro{display:grid;gap:8px;margin-block:0 16px;padding-block:6px 14px;border-block-end:1px solid var(--line)}
+        .portfolio-intro h2{font:800 clamp(23px,6vw,30px)/1.16 'Tajawal','Segoe UI',sans-serif;letter-spacing:-.35px;color:var(--ink)}
+        .portfolio-intro .lead{margin:0;max-width:45ch}
+        .portfolio-grid{display:grid;gap:14px}
+        .project-card{overflow:hidden;min-width:0}
+        .portfolio-grid .project-card{align-content:start}
+        .cta{max-width:600px;margin-inline:auto}
+        .project-shot{display:block;position:relative;overflow:hidden;background:var(--bg-2);border-block-end:1px solid var(--glass-brd);isolation:isolate}
+        .project-shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top center;transition:transform .35s ease}
+        .project-shot:hover img{transform:scale(1.025)}
+        .project-view{position:absolute;inset-inline-start:10px;inset-block-end:10px;display:flex;gap:7px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(9,25,21,.88);color:#fff;font:600 12px 'Plex','Segoe UI',sans-serif}
+        .project-body{display:grid;gap:5px;padding:14px 16px 17px}
+        .project-body .kicker{margin:0;color:var(--muted)}
+        .project-body h3{font:800 22px/1.15 'Tajawal','Segoe UI',sans-serif;color:var(--ink)}
+        .project-body .lead{margin:0;font-size:14px}
+        .project-link{display:inline-flex;align-items:center;gap:8px;margin-block-start:5px;font-size:13px;font-weight:600;color:var(--green);width:max-content}
+        html[data-theme="dark"] .project-link{color:#A9D8C7}
+        @media(min-width:700px){.portfolio-intro{margin-block-end:20px}.portfolio-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.project-shot img{aspect-ratio:16/9}.project-body{padding:15px 16px 18px}}
+        @media(prefers-reduced-motion:reduce){.project-shot img{transition:none}}
+      </style>
 
       <section class="cta glass t-wa">
         <p class="cta-lead">نشاطك مختلف عن هذه الأنشطة؟ أخبرنا به، ونريك كيف يبدو في صفحة واحدة.</p>
