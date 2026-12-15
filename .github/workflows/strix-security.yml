@@ -1,13 +1,11 @@
 name: Strix Security Scan
 
-# AI pentest of our own site on every PR and on pushes to main.
-# Setup needed once: repository secret LLM_API_KEY (Settings -> Secrets and variables -> Actions).
-# The model id is pinned in env below, so no second secret is required.
+# MANUAL RUNS ONLY until Yousef decides otherwise.
+# There is no push or pull_request trigger, so nothing runs - and nothing is
+# charged - on its own. Start a scan by hand: Actions -> Strix Security Scan -> Run workflow.
+# Setup needed once: repository secret LLM_API_KEY (the model id is pinned below).
 
 on:
-  pull_request:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -19,16 +17,14 @@ concurrency:
 
 jobs:
   strix:
-    name: AI pentest (diff-scoped)
+    name: AI pentest (manual)
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    # Fork PRs never receive repository secrets, so skip them instead of failing red.
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     env:
       STRIX_LLM: openrouter/z-ai/glm-5.3
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
     steps:
-      - name: Checkout (full history for diff scope)
+      - name: Checkout (full history)
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
