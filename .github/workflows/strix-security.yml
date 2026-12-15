@@ -21,11 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      # TEMPORARY: free OpenRouter model, a smoke test of the pipeline only - NOT a real
-      # pentest. Switch back to `openrouter/z-ai/glm-5.3` once the account has purchased
-      # credits (the free tier allows 50 model requests per day and is far too weak for a
-      # real assessment).
-      STRIX_LLM: openrouter/z-ai/glm-5.3:free
+      # Paid model. A free-model smoke test was tried on 15 Dec with
+      # `openrouter/z-ai/glm-5.3:free` and could not run: OpenRouter answered
+      # "temporarily rate-limited upstream", and the free tier allows only 50 model
+      # requests per day - far short of one scan. The paid model below is what runs
+      # as soon as the account has purchased credits.
+      STRIX_LLM: openrouter/z-ai/glm-5.3
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
     steps:
       - name: Checkout (full history)
