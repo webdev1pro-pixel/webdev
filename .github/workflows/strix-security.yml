@@ -21,7 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      STRIX_LLM: openrouter/z-ai/glm-5.3
+      # TEMPORARY: free OpenRouter model, a smoke test of the pipeline only - NOT a real
+      # pentest. Switch back to `openrouter/z-ai/glm-5.3` once the account has purchased
+      # credits (the free tier allows 50 model requests per day and is far too weak for a
+      # real assessment).
+      STRIX_LLM: openrouter/z-ai/glm-5.3:free
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
     steps:
       - name: Checkout (full history)
