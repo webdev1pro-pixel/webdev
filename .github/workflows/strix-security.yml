@@ -1,0 +1,78 @@
+name: Strix Security Scan
+
+# AI pentest of our own site on every PR and on pushes to main.
+# Setup needed once: repository secret LLM_API_KEY (Settings -> Secrets and variables -> Actions).
+# The model id is pinned in env below, so no second secret is required.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: strix-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  strix:
+    name: AI pentest (diff-scoped)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Fork PRs never receive repository secrets, so skip them instead of failing red.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    env:
+      STRIX_LLM: openrouter/z-ai/glm-5.3
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+    steps:
+      - name: Checkout (full history for diff scope)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Installed from PyPI instead of `curl -sSL https://strix.ai/install | bash`,
+      # so nothing pipes a remote script into a shell on the runner.
+      - name: Install Strix
+        run: python -m pip install --upgrade pip strix-agent
+
+      - name: Run Strix
+        run: |
+          strix -n -t ./ \
+            --scan-mode quick \
+            --fail-on critical \
+            --max-budget 5
+
+      # Exit code 0 alone does not prove the scan finished: a run stopped at the
+      # hard budget limit still exits 0 and leaves status "stopped".
+      - name: Fail unless the scan completed
+        if: always()
+        run: |
+          run_json=$(ls -t strix_runs/*/run.json 2>/dev/null | head -1 || true)
+          if [ -z "$run_json" ]; then
+            echo "No strix_runs/*/run.json - the scan never started (check the install step and LLM_API_KEY)." >&2
+            exit 1
+          fi
+          status=$(jq -r .status "$run_json")
+          cost=$(jq -r '.llm_usage.cost // "unknown"' "$run_json")
+          echo "run.json: status=$status cost=$cost"
+          if [ "$status" != "completed" ]; then
+            echo "Scan did not complete (status '$status') - raise --max-budget." >&2
+            exit 1
+          fi
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: strix-report
+          path: strix_runs/
+          retention-days: 14
+          if-no-files-found: warn
