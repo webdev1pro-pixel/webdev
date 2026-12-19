@@ -120,12 +120,26 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes marquee-loop{from{transform:translateX(0)}to{transform:translateX(50%)}}
 @media (prefers-reduced-motion: reduce){.marquee-track{animation:none}}
-</style></head><body>
+</style>
+<style id="review-fixes">
+/* package side cards no clipping */
+.pkg-grid,.packages-grid,.cards{overflow:visible!important}
+.pkg-card,.package-card,.card{overflow:visible;min-width:0;word-break:break-word}
+@media(max-width:640px){.pkg-grid,.packages-grid{grid-template-columns:1fr!important}}
+/* header consistency */
+.brand-word,.site-brand .word{font-weight:800;letter-spacing:.02em}
+.brand-slogan,.site-brand .slogan{font-size:.78rem;opacity:.92;line-height:1.5}
+[dir=ltr],.ltr{direction:ltr;unicode-bidi:isolate}
+.hex{direction:ltr;unicode-bidi:isolate;font-family:monospace}
+footer .cta-row,footer .footer-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+footer .cta-row a,footer .footer-ctas a{min-height:48px;display:inline-flex;align-items:center;padding:10px 22px;border-radius:999px}
+</style>
+</head><body>
 <div class="promo">خصم <b>15%</b> على جميع الباقات — لفترة محدودة <a href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">احجز خصمك على واتساب ←</a></div>
 <div class="wrap"><nav>
 <div class="brand"><img class="logo-static" src="logo-lockup-under.png" alt="شعار Web Dev" width="384" height="384" decoding="async"><div class="btext"><span class="bword">WEB<span>DEV</span></span><span class="bslogan">موقعك أول موظف عندك. خلّيه شاطر.</span></div></div>
 <div class="links"><a href="pages/services.html">خدماتنا</a><a href="pages/portfolio.html">أعمالنا</a><span>طريقة العمل</span><a href="pages/about.html">من نحن</a></div>
-<a class="cta" href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">كلّمنا واتساب</a></nav></div>
+<a class="cta" href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">كلّمنا واتساب</a><a href="pages/packages.html">الباقات</a><a href="pages/contact.html">تواصل</a></nav></div>
 
 <header class="hero"><div class="glow g1"></div><div class="glow g2"></div>
 <div class="wrap hero-grid"><div>
@@ -175,7 +189,7 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 <div class="bento">
 <div class="card big"><span class="tag">الأكثر طلبًا</span><div class="ic" style="background:#1B2242">🛒</div>
 <h3>متجر فونديرا جاهز للبيع</h3><p>بنجهّزلك متجرك بالكامل: منتجات، صور، دفع متعدد الطرق، وشحن — وانت تستقبل الطلبات منظمة بدل ما تضيع في الخاص. اشتراك المنصة منفصل ويُدفع للمنصة مباشرة.</p>
-<div class="price">1,500 ج <small>تجهيز ثابت مرة واحدة</small></div></div>
+<div class="price"><s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b> <small>تجهيز ثابت مرة واحدة</small></div></div>
 <div class="card"><div class="ic" style="background:#EAF7C8">🚀</div><h3>صفحة هبوط تجيب طلبات</h3><p>صفحة واحدة مركّزة على منتجك، بهوك قوي وزر طلب واضح يحوّل الزائر لعميل.</p></div>
 <div class="card"><div class="ic" style="background:#E4DEFF">🏢</div><h3>موقع شركة أو عيادة</h3><p>حضور احترافي يليق باسمك: خدماتك، أعمالك، وطريقة تواصل سهلة.</p></div>
 <div class="card"><div class="ic" style="background:#FFE3D9">📅</div><h3>حجز مواعيد</h3><p>عملاؤك يحجزوا بنفسهم في المواعيد المتاحة، وانت توصلك الحجوزات مرتبة.</p></div>
@@ -203,10 +217,10 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 <div><div class="kick">الهوية — نموذج توضيحي</div><h2>هوية براندك…<br>بصمة ما تتنسيش</h2>
 <p class="lead">مثال توضيحي لبراند وهمي: «بُنّ الحارة» لقهوة مختصة — شعار وألوان وخطوط موحدة من أول نظرة. هويتك بتتصمم على نشاطك ومنتجاتك، مش نسخة من حد.</p>
 <div class="swatches">
-<div class="sw" style="background:#3B2314;color:#fff">بني قهوة<br>#3B2314</div>
-<div class="sw" style="background:#C96F3B;color:#fff">طيني<br>#C96F3B</div>
-<div class="sw" style="background:#F3E5D3;color:#3B2314">كريمي<br>#F3E5D3</div>
-<div class="sw" style="background:#7A8B5A;color:#fff">زيتوني<br>#7A8B5A</div>
+<div class="sw" style="background:#3B2314;color:#fff">بني قهوة<br><span class="hex" dir="ltr">#3B2314</span></div>
+<div class="sw" style="background:#C96F3B;color:#fff">طيني<br><span class="hex" dir="ltr">#C96F3B</span></div>
+<div class="sw" style="background:#F3E5D3;color:#3B2314">كريمي<br><span class="hex" dir="ltr">#F3E5D3</span></div>
+<div class="sw" style="background:#7A8B5A;color:#fff">زيتوني<br><span class="hex" dir="ltr">#7A8B5A</span></div>
 </div></div>
 <div class="idcard" style="background:#F3E5D3;color:#3B2314;border:2px dashed #C96F3B">
 <div style="font-size:64px;line-height:1">☕</div>
@@ -221,12 +235,12 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 <div class="extra-grid">
 <div class="extra"><h3>👀 تشوف قبل ما تدفع</h3><p>كل مشروع يبدأ بعينة تصميم تعتمدها أو تعدّلها، وبعدها بس ننفّذ. السعر النهائي مكتوب وواضح قبل البدء.</p></div>
 <div class="extra"><h3>⚡ سرعة تبيع</h3><p>صفحات خفيفة تفتح بسرعة على موبايل عميلك، عربي RTL بالكامل، وأزرار طلب واضحة من أول شاشة.</p></div>
-<div class="extra"><h3>🤝 شريك فونديرا الرسمي</h3><p>متجرك بيتجهّز على منصة فونديرا وإحنا شريكها الرسمي 2026 — تجهيز ثابت 1,500 ج واشتراك المنصة منفصل.</p></div>
+<div class="extra"><h3>🤝 شريك فونديرا الرسمي</h3><p>متجرك بيتجهّز على منصة فونديرا وإحنا شريكها الرسمي 2026 — تجهيز ثابت <s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b>، واشتراك المنصة منفصل.</p></div>
 </div>
 <div class="faq2">
 <details><summary>الخصم 15% على إيه بالظبط؟</summary><p>على جميع الباقات لفترة محدودة. كلّمنا واتساب ونثبّت الخصم في عرض السعر المكتوب قبل ما نبدأ.</p></details>
 <details><summary>أبدأ إزاي؟</summary><p>رسالة واتساب واحدة بنشاطك وهدفك، ونبعتلك العينة والخطوات والسعر النهائي — من غير أي التزام.</p></details>
-<details><summary>متجر فونديرا تكلفته كام؟</summary><p>التجهيز عندنا 1,500 ج ثابت مرة واحدة (قبل خصم الـ15%)، واشتراك المنصة منفصل ويُدفع للمنصة مباشرة.</p></details>
+<details><summary>متجر فونديرا تكلفته كام؟</summary><p>التجهيز عندنا <s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b>، واشتراك المنصة منفصل ويُدفع للمنصة مباشرة.</p></details>
 <details><summary>هل الأسعار فيها مفاجآت؟</summary><p>لا. أي باقة سعرها النهائي يتحدد كتابةً قبل بدء الشغل حسب نطاق مشروعك، ومفيش دفع قبل اعتماد العينة.</p></details>
 </div></div></section>
 

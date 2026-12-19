@@ -147,7 +147,21 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 .cta{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;background:#C6F135;color:#0B0E1A;font-weight:800;text-decoration:none}
 .mockup-note{margin:14px auto;max-width:760px;padding:12px 18px;border:1px dashed rgba(198,241,53,.55);border-radius:14px;color:#E8EAF6;text-align:center;line-height:1.7}
 @media(max-width:640px){.btn,.cta{width:100%;max-width:340px;margin-inline:auto}}
-</style></head><p class="mockup-note">الأعمال المعروضة هنا <strong>نماذج توضيحية (موك أب)</strong> لعرض الشكل والإمكانيات، وليست متاجر عملاء منشورة — متجرك بيتبني بهوية براندك ومنتجاتك.</p><body>
+</style>
+<style id="review-fixes">
+/* package side cards no clipping */
+.pkg-grid,.packages-grid,.cards{overflow:visible!important}
+.pkg-card,.package-card,.card{overflow:visible;min-width:0;word-break:break-word}
+@media(max-width:640px){.pkg-grid,.packages-grid{grid-template-columns:1fr!important}}
+/* header consistency */
+.brand-word,.site-brand .word{font-weight:800;letter-spacing:.02em}
+.brand-slogan,.site-brand .slogan{font-size:.78rem;opacity:.92;line-height:1.5}
+[dir=ltr],.ltr{direction:ltr;unicode-bidi:isolate}
+.hex{direction:ltr;unicode-bidi:isolate;font-family:monospace}
+footer .cta-row,footer .footer-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+footer .cta-row a,footer .footer-ctas a{min-height:48px;display:inline-flex;align-items:center;padding:10px 22px;border-radius:999px}
+</style>
+</head><p class="mockup-note">الأعمال المعروضة هنا <strong>نماذج توضيحية (موك أب)</strong> لعرض الشكل والإمكانيات، وليست متاجر عملاء منشورة — متجرك بيتبني بهوية براندك ومنتجاتك.</p><body>
 <div class="promo">خصم <b>15%</b> على جميع الباقات — لفترة محدودة <a href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">احجز خصمك على واتساب ←</a></div><div class="wrap"><nav>
 <a class="brand" href="../index.html"><img class="logo-static" src="../logo-lockup-under.png" alt="شعار Web Dev" width="384" height="384" decoding="async"></a>
 <div class="links"><a href="../index.html" class="">الرئيسية</a><a href="services.html" class="">خدماتنا</a><a href="packages.html" class="">الباقات</a><a href="portfolio.html" class="on">أعمالنا</a><a href="about.html" class="">من نحن</a><a href="contact.html" class="">تواصل</a></div>
@@ -176,12 +190,12 @@ footer{border-top:1px solid #1D2447;padding:34px 0;color:var(--mut);font-size:14
 <div class="extra-grid">
 <div class="extra"><h3>👀 تشوف قبل ما تدفع</h3><p>كل مشروع يبدأ بعينة تصميم تعتمدها أو تعدّلها، وبعدها بس ننفّذ. السعر النهائي مكتوب وواضح قبل البدء.</p></div>
 <div class="extra"><h3>⚡ سرعة تبيع</h3><p>صفحات خفيفة تفتح بسرعة على موبايل عميلك، عربي RTL بالكامل، وأزرار طلب واضحة من أول شاشة.</p></div>
-<div class="extra"><h3>🤝 شريك فونديرا الرسمي</h3><p>متجرك بيتجهّز على منصة فونديرا وإحنا شريكها الرسمي 2026 — تجهيز ثابت 1,500 ج واشتراك المنصة منفصل.</p></div>
+<div class="extra"><h3>🤝 شريك فونديرا الرسمي</h3><p>متجرك بيتجهّز على منصة فونديرا وإحنا شريكها الرسمي 2026 — تجهيز ثابت <s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b>، واشتراك المنصة منفصل.</p></div>
 </div>
 <div class="faq2">
 <details><summary>الخصم 15% على إيه بالظبط؟</summary><p>على جميع الباقات لفترة محدودة. كلّمنا واتساب ونثبّت الخصم في عرض السعر المكتوب قبل ما نبدأ.</p></details>
 <details><summary>أبدأ إزاي؟</summary><p>رسالة واتساب واحدة بنشاطك وهدفك، ونبعتلك العينة والخطوات والسعر النهائي — من غير أي التزام.</p></details>
-<details><summary>متجر فونديرا تكلفته كام؟</summary><p>التجهيز عندنا 1,500 ج ثابت مرة واحدة (قبل خصم الـ15%)، واشتراك المنصة منفصل ويُدفع للمنصة مباشرة.</p></details>
+<details><summary>متجر فونديرا تكلفته كام؟</summary><p>التجهيز عندنا <s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b>، واشتراك المنصة منفصل ويُدفع للمنصة مباشرة.</p></details>
 <details><summary>هل الأسعار فيها مفاجآت؟</summary><p>لا. أي باقة سعرها النهائي يتحدد كتابةً قبل بدء الشغل حسب نطاق مشروعك، ومفيش دفع قبل اعتماد العينة.</p></details>
 </div></div></section>
 <section class="final"><div class="wrap">
