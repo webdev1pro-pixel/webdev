@@ -16,8 +16,8 @@ h1,h2,h3,.alex{font-family:'Alexandria',sans-serif}
 nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;position:relative;z-index:3}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
 .brand svg{width:52px;height:52px}
-img.logo-static{width:100%;height:100%;display:block;object-fit:contain;filter:drop-shadow(-5px -3px 24px rgba(220,252,231,.20)) drop-shadow(7px 6px 44px rgba(153,246,228,.16)) drop-shadow(0 0 72px rgba(196,181,253,.12));animation:logoGlow 7s ease-in-out infinite alternate}
-@keyframes logoGlow{0%{filter:drop-shadow(-7px -4px 22px rgba(220,252,231,.16)) drop-shadow(8px 7px 42px rgba(153,246,228,.13)) drop-shadow(0 0 68px rgba(196,181,253,.10))}50%{filter:drop-shadow(6px -6px 30px rgba(220,252,231,.23)) drop-shadow(-8px 8px 54px rgba(153,246,228,.18)) drop-shadow(0 0 86px rgba(196,181,253,.15))}100%{filter:drop-shadow(0 7px 26px rgba(220,252,231,.18)) drop-shadow(-6px -7px 48px rgba(153,246,228,.15)) drop-shadow(0 0 76px rgba(196,181,253,.12))}}
+img.logo-static{width:100%;height:100%;display:block;object-fit:contain;filter:drop-shadow(-10px -6px 42px rgba(153,246,228,.045)) drop-shadow(12px 10px 78px rgba(124,92,255,.035));animation:logoGlow 11s ease-in-out infinite alternate}
+@keyframes logoGlow{0%{filter:drop-shadow(-12px -7px 46px rgba(153,246,228,.038)) drop-shadow(14px 11px 84px rgba(124,92,255,.030))}50%{filter:drop-shadow(11px -9px 58px rgba(153,246,228,.052)) drop-shadow(-13px 12px 96px rgba(124,92,255,.040))}100%{filter:drop-shadow(3px 12px 50px rgba(153,246,228,.042)) drop-shadow(-9px -12px 88px rgba(124,92,255,.034))}}
 @media(prefers-reduced-motion:reduce){img.logo-static{animation:none}}
 
 .brand img.logo-static{width:72px;height:72px;display:block;object-fit:contain}
@@ -29,7 +29,7 @@ img.logo-static{width:100%;height:100%;display:block;object-fit:contain;filter:d
 .links a.on{color:var(--lime);border-bottom:3px solid var(--lime);padding-bottom:4px}
 .cta{background:var(--lime);color:var(--ink);font-weight:700;padding:12px 22px;border-radius:99px;text-decoration:none;font-size:15px}
 .phero{position:relative;padding:64px 0 84px;overflow:hidden}
-.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.glow{position:absolute;border-radius:50%;filter:blur(160px);opacity:.24;pointer-events:none}
 .kick{font-weight:700;letter-spacing:1px;font-size:14px;color:var(--lime)}
 h1{font-size:52px;font-weight:800;line-height:1.22;margin:16px 0 16px}
 h1 .hl{color:var(--lime)} h1 .vt{color:var(--violet)} h1 .tl{color:var(--teal)}
