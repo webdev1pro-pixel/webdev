@@ -1,6 +1,0 @@
-<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Web Dev logo D">
-<defs><linearGradient id="gd" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#C6F135"/><stop offset="1" stop-color="#37E0C8"/></linearGradient></defs>
-<rect x="4" y="4" width="112" height="112" rx="34" fill="#0B0E1A"/>
-<ellipse cx="60" cy="60" rx="42" ry="17" fill="none" stroke="#7C5CFF" stroke-width="5" transform="rotate(-24 60 60)"/>
-<path d="M34 42 L47 80 L60 52 L73 80 L86 42" fill="none" stroke="url(#gd)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="96" cy="38" r="7" fill="#C6F135"/></svg>
