@@ -452,10 +452,10 @@ img,svg{display:block}
               </select>
             </label>
             <button class="btn btn--lime" type="submit">أكّد الحجز</button>
-            <p class="form-note">بنستخدم رقمك لتأكيد الحجز بس.</p>
+            <p class="form-note">نموذج توضيحي — مفيش حجز بيتبعت ومفيش بيانات بتتسجل.</p>
           </form>
           <div class="done" id="done" role="status" aria-live="polite">
-            <b>تم استلام طلبك</b>
+            <b>تجربة توضيحية — مفيش حجز اتعمل</b>
             <span id="done-txt"></span>
           </div>
         </div>
@@ -552,7 +552,7 @@ img,svg{display:block}
     if(!n||!p||!c||!d){form.reportValidity&&form.reportValidity();
       var miss=!n?document.getElementById("f-name"):!p?document.getElementById("f-phone"):!c?document.getElementById("f-class"):document.getElementById("f-day");
       miss.focus();return;}
-    doneTxt.textContent=n+"، حجزك: "+c+" — "+d+". هنكلمك على "+p+" لتأكيد الميعاد.";
+    doneTxt.textContent=n+"، اختيارك: "+c+" — "+d+". دي تجربة على نموذج توضيحي: البيانات ("+p+") مش متسجلة ومش هتتبعت، ومفيش حجز حقيقي اتعمل.";
     form.style.display="none"; done.style.display="block";
   });
 })();

@@ -267,6 +267,7 @@ td.n,th.n{text-align:end;font-variant-numeric:tabular-nums}
       <div class="r-foot">
         <button class="btn btn-p" type="button" id="confirm">أكمل الطلب</button>
         <p class="r-fine">السعر شامل الضريبة · استبدال ١٤ يوم</p>
+          <p class="r-fine" style="margin-top:6px"><b>نموذج توضيحي — مفيش طلب بيتبعت ومفيش بيانات بتتسجل.</b></p>
       </div>
     </aside>
   </div>
@@ -452,7 +453,7 @@ td.n,th.n{text-align:end;font-variant-numeric:tabular-nums}
   });
   $('#confirm').addEventListener('click',function(){
     var fine=document.querySelector('.r-fine');
-    fine.textContent='ملخص طلبك: '+items[cur].name+' — مقاس '+size+' — '+fmt(price()+ship())+' ج.م، يوصلك في '+days()+' أيام عمل. الخطوة الجاية: تأكيد العنوان ورقم التواصل.';
+    fine.textContent='ملخص الطلب (نموذج توضيحي): '+items[cur].name+' — مقاس '+size+' — '+fmt(price()+ship())+' ج.م. مفيش طلب اتبعت ولا هيتبعت، ومفيش بيانات اتسجلت.';
     fine.style.color='var(--ink2)';
     this.textContent='راجع الطلب مرة أخرى';
   });

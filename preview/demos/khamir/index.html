@@ -361,10 +361,10 @@ section{position:relative}
             <input id="f-contact" name="contact" type="text" autocomplete="tel" dir="ltr" required>
           </div>
           <button class="btn btn--solid" id="send" type="submit" disabled>أرسل الطلب</button>
-          <p class="receipt__hint">نؤكد موعد الاستلام بعد الإرسال.</p>
+          <p class="receipt__hint">نموذج توضيحي — مفيش طلب بيتبعت ومفيش بيانات بتتسجل.</p>
         </form>
         <div class="done" id="done" hidden aria-live="polite">
-          <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 12.5 10.5 15.5 16.5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>وصلنا طلبك.</b>
+          <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v.1M12 11.5V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>تجربة توضيحية — مفيش طلب اتبعت.</b>
           <p id="done-msg"></p>
         </div>
       </div>
@@ -472,9 +472,9 @@ section{position:relative}
     sp.setAttribute('dir','ltr');
     sp.style.unicodeBidi='isolate';
     sp.textContent=c;
-    doneMsg.textContent='سنتواصل معك على ';
+    doneMsg.textContent='دي تجربة على نموذج توضيحي — بياناتك (';
     doneMsg.appendChild(sp);
-    doneMsg.appendChild(document.createTextNode(' لتأكيد موعد الاستلام.'));
+    doneMsg.appendChild(document.createTextNode(') مش متسجلة ومش هتتبعت، ومفيش طلب حقيقي اتعمل.'));
     form.hidden=true;
     done.hidden=false;
   });
