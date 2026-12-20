@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تجريبي | DropHub — دروب هَب | منتجات مختارة بعناية، توصلك لحد باب البيت</title>
+<meta name="description" content="DropHub متجر مصري أونلاين: منتجات مختارة من موردين مصريين، طلب واتساب منظم، ودفع عند الاستلام.">
+<link rel="icon" href="assets/logo.png">
+<style>
+@font-face{font-family:Cairo;src:url('assets/Cairo-700.ttf');font-weight:700;font-display:swap}
+*{margin:0;box-sizing:border-box;font-family:Cairo,sans-serif;font-weight:700}
+body{background:#F4F7FA;color:#0A1F44;line-height:1.8;padding-bottom:76px}
+.wrap{max-width:1060px;margin:auto;padding:0 18px}
+header{background:#0A1F44;color:#fff;padding:12px 0;position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px}
+.brand img{width:44px;height:44px;border-radius:10px;object-fit:cover}
+nav a{color:#DCE9F5;text-decoration:none;margin-inline-start:16px;font-size:15px}
+.hero{background:linear-gradient(160deg,#0A1F44 55%,#0E3A5C);color:#fff;padding:42px 0 36px}
+.hero h1{font-size:34px;line-height:1.5}
+.hero h1 span{color:#00C2A8}
+.btn{display:inline-block;background:#00C2A8;color:#04263B;text-decoration:none;padding:12px 26px;border-radius:12px;font-size:17px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #00C2A8;margin-inline-start:8px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badges span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:5px 14px;border-radius:99px;font-size:14px}
+section{padding:36px 0}
+h2{font-size:26px;margin-bottom:6px}
+.sub{color:#4A6076;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(10,31,68,.08);display:flex;flex-direction:column}
+.card img{width:100%;height:140px;object-fit:cover;display:block}
+.card .t{padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:2px}
+.card .t b{font-size:17px}
+.card .cat{color:#7A8CA0;font-size:13px}
+.card .price{color:#00806E;font-size:19px;margin-top:auto}
+.card .ex{font-size:12px;color:#B7791F;background:#FFF4D6;border-radius:8px;padding:2px 8px;align-self:flex-start}
+.add{background:#00C2A8;color:#04263B;border:0;border-radius:10px;padding:10px;font-size:16px;cursor:pointer;margin-top:8px}
+.note{font-size:13px;color:#7A8CA0;margin-top:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.step{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(10,31,68,.08)}
+.step .n{width:38px;height:38px;border-radius:50%;background:#00C2A8;color:#04263B;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:10px}
+.why{background:#0A1F44;color:#fff}
+.why .sub{color:#A9C2D8}
+.why .step{background:rgba(255,255,255,.06);box-shadow:none}
+.why .step p{color:#C9DCEC;font-size:15px}
+details{background:#fff;border-radius:14px;padding:14px 18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(10,31,68,.06)}
+summary{cursor:pointer;font-size:17px}
+details p{color:#4A6076;margin-top:8px}
+.draft{font-size:12px;color:#B7791F;background:#FFF4D6;border-radius:8px;padding:2px 8px}
+.checkout{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 12px rgba(10,31,68,.1)}
+.cartline{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #E3ECF4}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:32px;height:32px;border-radius:9px;border:2px solid #00C2A8;background:#fff;color:#00806E;font-size:18px;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-size:19px;padding:14px 0}
+label{display:block;margin:12px 0 4px;font-size:15px}
+input,textarea{width:100%;padding:12px;border:2px solid #D7E4F0;border-radius:12px;font-size:16px;background:#FBFDFF}
+.orderbtn{width:100%;background:#25D366;color:#06351B;border:0;border-radius:14px;padding:15px;font-size:19px;cursor:pointer;margin-top:16px}
+.err{color:#C0392B;font-size:14px;min-height:22px;margin-top:8px}
+.contact{background:#E6F6F2;text-align:center}
+.contact p{color:#33506B;margin-bottom:18px}
+footer{background:#071633;color:#8FA9C2;padding:24px 0;font-size:14px;text-align:center}
+footer a{color:#9FD8CF;text-decoration:none}
+.cartbar{position:fixed;bottom:0;left:0;right:0;background:#0A1F44;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;z-index:30}
+.cartbar a{background:#00C2A8;color:#04263B;text-decoration:none;padding:10px 22px;border-radius:12px}
+@media(max-width:560px){nav{display:none}.hero h1{font-size:28px}}
+</style></head><body><div style="background:#FFD166;color:#0A1F44;text-align:center;font-weight:800;padding:10px 14px;font-size:15px">متجر تجريبي — الإطلاق الرسمي قريبًا، والمنتجات والأسعار المعروضة أمثلة للعرض</div>
+<header><div class="wrap">
+<div class="brand"><img src="assets/logo.png" alt="DropHub"><div>DropHub</div></div>
+<nav><a href="#shop">المنتجات</a><a href="#how">إزاي بنشتغل</a><a href="#faq">الأسئلة الشائعة</a><a href="#policies">السياسات</a><a href="#contact">تواصل</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<h1>منتجات مختارة بعناية،<br><span>توصلك لحد باب البيت</span></h1>
+<div class="badges"><span>الدفع عند الاستلام</span><span>توريد من موردين مصريين</span><span>طلب واتساب منظم</span></div>
+<p style="margin-top:22px"><a class="btn" href="#shop">تصفح المنتجات</a><a class="btn ghost" href="#how">إزاي بنشتغل؟</a></p>
+</div></div>
+
+<section id="shop"><div class="wrap">
+<h2>المنتجات</h2><p class="sub">اختار منتجك وضيفه لطلبك، وادفع عند الاستلام.</p>
+<div class="grid" id="products"></div>
+<p class="note">المنتجات والأسعار المعروضة حاليًا أمثلة للعرض، والمنتجات والأسعار النهائية تُعرض عند الإطلاق الرسمي.</p>
+</div></section>
+
+<section id="checkout"><div class="wrap">
+<h2>إتمام الطلب</h2><p class="sub">راجع طلبك واملأ بياناتك، وهنبعتلك رسالة واتساب منظمة بكل التفاصيل.</p>
+<div class="checkout">
+<div id="cart"></div>
+<div class="total"><span>الإجمالي (من غير الشحن)</span><span id="total">0 جنيه</span></div>
+<p class="note">مصاريف الشحن تُحسب حسب المحافظة وتُؤكد معاك قبل الشحن، والدفع عند الاستلام.</p>
+<label for="name">الاسم بالكامل</label><input id="name" autocomplete="name" placeholder="اسمك">
+<label for="phone">رقم الموبايل</label><input id="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+<label for="address">العنوان بالتفصيل</label><textarea id="address" rows="2" placeholder="المحافظة، المنطقة، الشارع، علامة مميزة"></textarea>
+<div class="err" id="err"></div>
+<button class="orderbtn" id="order">اطلب على واتساب</button>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2>إزاي بنشتغل</h2><p class="sub">من اختيار المنتج لحد ما يوصلك، كل خطوة محسوبة.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><b>بندرس السوق</b><p>بنتابع المنتجات اللي عليها طلب فعلي في مصر ومواسمها، وبنختار اللي يستاهل.</p></div>
+<div class="step"><div class="n">2</div><b>بنتعامل مع موردين مصريين</b><p>بنطلب عروض أسعار مكتوبة وبنراجع عينات وجودة قبل ما نعرض أي منتج للبيع.</p></div>
+<div class="step"><div class="n">3</div><b>بنعرض بسعر واضح</b><p>السعر ومصاريف الشحن بيظهروا وبيتأكدوا قبل الشحن، من غير مفاجآت.</p></div>
+<div class="step"><div class="n">4</div><b>بنوصّل ونتابع</b><p>طلبك بيتحضر ويتشحن، وبنتابع معاك لحد الاستلام والدفع.</p></div>
+</div></div></section>
+
+<section class="why"><div class="wrap">
+<h2>ليه DropHub؟</h2><p class="sub">متجر مصري يبدأ صح: منتج مضمون، سعر واضح، ودفع عند الاستلام.</p>
+<div class="steps">
+<div class="step"><b>الدفع عند الاستلام</b><p>ما تدفعش غير لما طلبك يوصلك وتستلمه.</p></div>
+<div class="step"><b>توريد محلي</b><p>منتجاتنا من موردين مصريين، وده معناه شحن أسرع ومتابعة أسهل.</p></div>
+<div class="step"><b>اختيار مدروس</b><p>مش بنعرض أي منتج؛ بنراجع الطلب والجودة والسعر الأول.</p></div>
+<div class="step"><b>طلب منظم</b><p>طلبك يوصلنا واتساب بكل التفاصيل، ونأكده معاك قبل الشحن.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<h2>الأسئلة الشائعة</h2><p class="sub">أهم الأسئلة قبل ما تطلب.</p>
+<details><summary>الدفع بيكون إزاي؟</summary><p>الدفع عند الاستلام كاش، بعد ما طلبك يوصلك وتستلمه.</p></details>
+<details><summary>أطلب إزاي؟</summary><p>اختار منتجاتك من الصفحة دي واضغط «اطلب على واتساب»، هتتفتح رسالة جاهزة بطلبك وبياناتك، ابعتها وهنأكد الطلب معاك قبل الشحن.</p></details>
+<details><summary>المنتجات دي منين؟</summary><p>بنورّد من موردين مصريين وبنراجع عينات وجودة المنتجات قبل عرضها.</p></details>
+<details><summary>مصاريف الشحن كام؟</summary><p>بتتحسب حسب المحافظة وبتتأكد معاك قبل الشحن، ومفيش أي مبلغ إضافي بعد التأكيد.</p></details>
+<details><summary>أقدر أستبدل أو أسترجع؟</summary><p>لو المنتج وصلك فيه عيب تصنيع، كلمنا في أقرب وقت وهنرتب الاستبدال أو الاسترجاع حسب السياسة تحت.</p></details>
+</div></section>
+
+<section id="policies"><div class="wrap">
+<h2>السياسات <span class="draft">مسودة للاعتماد قبل الإطلاق</span></h2><p class="sub">شروط واضحة من أول طلب.</p>
+<details><summary>سياسة الشحن والتوصيل</summary><p>الشحن داخل مصر، ومصاريفه حسب المحافظة وتُؤكد مع العميل قبل الشحن. مدة التوصيل تُعلن عند تأكيد الطلب. الدفع عند الاستلام.</p></details>
+<details><summary>سياسة الاستبدال والاسترجاع</summary><p>الاستبدال أو الاسترجاع في حالة عيب تصنيع أو منتج مختلف عن المطلوب، بشرط الإبلاغ خلال 48 ساعة من الاستلام والحفاظ على المنتج بحالته. تُراجع كل حالة ويُتفق على الحل مع العميل.</p></details>
+<details><summary>رفض الاستلام</summary><p>بنأكد كل طلب تليفونيًا قبل الشحن لتقليل الرفض. لو العميل رفض الاستلام من غير سبب متعلق بالمنتج، ممكن نطلب تأكيدًا إضافيًا أو دفع مصاريف الشحن مقدمًا في الطلبات الجاية.</p></details>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>تواصل معانا</h2>
+<p>عندك سؤال عن منتج أو طلب؟ ابعتلنا وهنرد عليك.</p>
+<a class="btn" href="mailto:drophub.eg@gmail.com">drophub.eg@gmail.com</a>
+</div></section>
+
+<footer><div class="wrap">DropHub — دروب هَب © 2026 · الدفع عند الاستلام · <a href="#policies">السياسات</a> · <a href="mailto:drophub.eg@gmail.com">تواصل</a></div></footer>
+
+<div class="cartbar"><span id="cartinfo">طلبك فاضي</span><a href="#checkout">إتمام الطلب</a></div>
+
+<script src="config.js"></script>
+<script>
+var CFG = window.DROPHUB_CONFIG, cart = {};
+function money(n){ return n.toLocaleString('ar-EG') + ' جنيه'; }
+function renderProducts(){
+  document.getElementById('products').innerHTML = CFG.products.map(function(p){
+    return '<div class="card"><img src="'+p.img+'" alt="'+p.name+'"><div class="t">'
+      + (p.example ? '<span class="ex">مثال للعرض</span>' : '')
+      + '<b>'+p.name+'</b><span class="cat">'+p.category+'</span>'
+      + '<span class="price">'+money(p.price)+'</span>'
+      + '<button class="add" onclick="addToCart(\''+p.id+'\')">أضف للطلب</button></div></div>';
+  }).join('');
+}
+function cartItems(){
+  return CFG.products.filter(function(p){ return cart[p.id] > 0; })
+    .map(function(p){ return {p:p, qty:cart[p.id], line:p.price*cart[p.id]}; });
+}
+function cartTotal(){ return cartItems().reduce(function(s,i){ return s+i.line; },0); }
+function renderCart(){
+  var items = cartItems();
+  document.getElementById('cart').innerHTML = items.length ? items.map(function(i){
+    return '<div class="cartline"><span>'+i.p.name+'<br><small>'+money(i.p.price)+'</small></span>'
+      + '<span class="qty"><button onclick="changeQty(\''+i.p.id+'\',-1)">−</button><b>'+i.qty+'</b>'
+      + '<button onclick="changeQty(\''+i.p.id+'\',1)">+</button></span>'
+      + '<b>'+money(i.line)+'</b></div>';
+  }).join('') : '<p class="note">لسه ما ضفتش منتجات. اختار من المنتجات فوق.</p>';
+  document.getElementById('total').textContent = money(cartTotal());
+  var count = items.reduce(function(s,i){ return s+i.qty; },0);
+  document.getElementById('cartinfo').textContent = count
+    ? 'طلبك: ' + count + ' منتج · ' + money(cartTotal()) : 'طلبك فاضي';
+}
+function addToCart(id){ cart[id] = (cart[id]||0)+1; renderCart(); }
+function changeQty(id,d){ cart[id] = Math.max(0,(cart[id]||0)+d); renderCart(); }
+function buildOrderMessage(name, phone, address){
+  var lines = ['طلب جديد من متجر DropHub', ''];
+  cartItems().forEach(function(i){
+    lines.push('- ' + i.p.name + ' × ' + i.qty + ' = ' + money(i.line));
+  });
+  lines.push('', 'الإجمالي (من غير الشحن): ' + money(cartTotal()));
+  lines.push('مصاريف الشحن: تُحسب حسب المحافظة وتُؤكد قبل الشحن');
+  lines.push('الدفع: عند الاستلام', '', 'الاسم: ' + name, 'الموبايل: ' + phone, 'العنوان: ' + address);
+  return lines.join('\n');
+}
+document.getElementById('order').addEventListener('click', function(){
+  var name = document.getElementById('name').value.trim();
+  var phone = document.getElementById('phone').value.trim();
+  var address = document.getElementById('address').value.trim();
+  var err = document.getElementById('err');
+  if(!cartItems().length){ err.textContent = 'ضيف منتج واحد على الأقل لطلبك.'; return; }
+  if(name.length < 3){ err.textContent = 'اكتب اسمك بالكامل.'; return; }
+  if(!/^01[0-9]{9}$/.test(phone.replace(/\s/g,''))){ err.textContent = 'اكتب رقم موبايل مصري صحيح من 11 رقم يبدأ بـ01.'; return; }
+  if(address.length < 10){ err.textContent = 'اكتب عنوانك بالتفصيل (المحافظة والمنطقة والشارع).'; return; }
+  err.textContent = '';
+  var url = 'https://wa.me/' + CFG.whatsappNumber + '?text='
+    + encodeURIComponent(buildOrderMessage(name, phone, address));
+  window.open(url, '_blank');
+});
+renderProducts(); renderCart();
+</script>
+</body></html>
