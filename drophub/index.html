@@ -165,9 +165,11 @@ function visibleProducts(){
 function renderProducts(){
   var list = visibleProducts();
   document.getElementById('products').innerHTML = list.length ? list.map(function(p){
-    return '<div class="card"><img src="'+p.img+'" alt="'+p.name+'"><div class="t">'
+    return '<div class="card"><img src="'+p.img+'" alt="'+p.name+'" onclick="openProduct(\''+p.id+'\')" style="cursor:pointer"><div class="t">'
       + (p.example ? '<span class="ex">مثال للعرض</span>' : '')
-      + '<b>'+p.name+'</b><span class="cat">'+p.category+'</span>'
+      + '<b onclick="openProduct(\''+p.id+'\')" style="cursor:pointer">'+p.name+'</b><span class="cat">'+p.category+'</span>'
+      + '<span style="color:#5A6B80;font-size:13px;line-height:1.6">'+(p.desc||'')+'</span>'
+      + '<span style="color:#B7791F;font-size:13px">'+(p.rating ? '★ '+p.rating+' ('+p.reviews+' تقييم مؤكد)' : '☆ لا تقييمات بعد — التقييم بعد طلب مؤكد')+'</span>'
       + '<span class="price">'+money(p.price)+'</span>'
       + '<button class="add" onclick="addToCart(\''+p.id+'\')">أضف للطلب</button></div></div>';
   }).join('') : '<p class="note">مفيش منتجات مطابقة لبحثك. جرّب كلمة تانية أو فئة تانية.</p>';
@@ -227,5 +229,34 @@ document.getElementById('order').addEventListener('click', function(){
   });
 })();
 renderProducts(); renderCart();
+</script>
+
+<div id="pmodal" style="display:none;position:fixed;inset:0;background:rgba(10,31,68,.72);z-index:60;overflow:auto;padding:14px">
+<div style="background:#fff;border-radius:18px;max-width:520px;margin:24px auto;padding:16px">
+<button onclick="closeProduct()" style="float:left;border:0;background:#EEF3F8;border-radius:10px;padding:8px 14px;font:inherit;font-weight:800">إغلاق ✕</button>
+<div id="pslider" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;clear:both"></div>
+<div id="pthumbs" style="display:flex;gap:8px;margin-top:8px"></div>
+<div id="pdetail" style="margin-top:12px"></div>
+</div></div>
+<script>
+function openProduct(id){
+  var p = CFG.products.filter(function(x){return x.id===id;})[0]; if(!p) return;
+  var imgs = p.images && p.images.length ? p.images : [p.img];
+  document.getElementById('pslider').innerHTML = imgs.map(function(src){
+    return '<img src="'+src+'" style="width:100%;flex:0 0 100%;scroll-snap-align:start;height:300px;object-fit:cover">';
+  }).join('');
+  document.getElementById('pthumbs').innerHTML = imgs.map(function(src,i){
+    return '<img src="'+src+'" onclick="document.getElementById(\'pslider\').scrollTo({left:'+(i*-100)+'%',behavior:\'smooth\'})" style="width:58px;height:58px;object-fit:cover;border-radius:10px;cursor:pointer;border:2px solid #00C2A8">';
+  }).join('');
+  document.getElementById('pdetail').innerHTML =
+    '<b style="font-size:21px">'+p.name+'</b><div style="color:#7A8CA0">'+p.category+'</div>'
+    + '<p style="line-height:1.9;color:#33475F">'+(p.desc||'')+'</p>'
+    + '<p style="color:#B7791F">'+(p.rating ? '★ '+p.rating+' من '+p.reviews+' تقييم عميل مؤكد' : '☆ لا تقييمات بعد — تقييم العملاء يظهر بعد طلبات مؤكدة ومستلمة')+'</p>'
+    + '<p style="color:#00806E;font-size:22px;font-weight:800">'+money(p.price)+'</p>'
+    + '<p style="color:#5A6B80">الدفع عند الاستلام · مصاريف الشحن تُؤكد قبل الشحن</p>'
+    + '<button class="add" style="width:100%" onclick="addToCart(\''+p.id+'\');closeProduct()">أضف للطلب</button>';
+  document.getElementById('pmodal').style.display='block';
+}
+function closeProduct(){ document.getElementById('pmodal').style.display='none'; }
 </script>
 </body></html>
