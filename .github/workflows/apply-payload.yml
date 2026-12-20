@@ -1,7 +1,7 @@
 name: Apply payload
 
-# Manual only. Applies a payload.tar.gz uploaded at the repo root, commits the
-# result on main, and removes the payload file. Used for multi-file site updates.
+# Manual only. Applies a payload*.tar.gz uploaded at the repo root, commits the
+# result on main, and removes the archive. Used for multi-file site updates.
 on:
   workflow_dispatch:
 
@@ -16,9 +16,11 @@ jobs:
       - name: Unpack payload
         run: |
           set -euo pipefail
-          test -f payload.tar.gz || { echo "payload.tar.gz missing"; exit 1; }
-          tar -xzf payload.tar.gz -C .
-          rm -f payload.tar.gz
+          f=$(ls -1 payload*.tar.gz 2>/dev/null | head -1 || true)
+          test -n "$f" || { echo "no payload archive at repo root"; exit 1; }
+          echo "using $f"
+          tar -xzf "$f" -C .
+          rm -f payload*.tar.gz
       - name: Commit
         run: |
           set -euo pipefail
