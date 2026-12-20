@@ -1,0 +1,37 @@
+name: Apply payloads
+
+# Manual only. Applies every payload*.tar.gz at the repo root, commits the
+# result on main, and removes the archives and stray upload copies.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack payloads
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(payload*.tar.gz)
+          if [ ${#files[@]} -eq 0 ]; then echo "no payload archives"; exit 1; fi
+          for f in "${files[@]}"; do echo "unpacking $f"; tar -xzf "$f" -C .; done
+      - name: Clean up
+        run: |
+          set -euo pipefail
+          find . -maxdepth 1 -name 'payload*' -delete
+          find demos preview/demos -name 'index (*).html' -delete
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "webdev-site-bot"
+          git config user.email "webdev1pro@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Apply site payload"
+          git push
