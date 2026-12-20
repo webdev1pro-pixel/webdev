@@ -8,11 +8,11 @@ window.DROPHUB_CONFIG = {
   // مصاريف الشحن التقديرية للعرض في رسالة الطلب — تُعتمد نهائيًا مع سياسة الشحن
   shippingFee: null, // null = تُحسب وتُؤكد مع العميل قبل الشحن
   products: [
-    { id: "p1", name: "منظم مطبخ دوّار", category: "المطبخ", price: 249, img: "assets/kitchen.jpg", example: true },
-    { id: "p2", name: "منظم أدراج شفاف", category: "البيت والتنظيم", price: 179, img: "assets/home.jpg", example: true },
-    { id: "p3", name: "منتج عناية يومي", category: "العناية والجمال", price: 129, img: "assets/beauty.jpg", example: true },
-    { id: "p4", name: "هودي أساسي", category: "الملابس", price: 399, img: "assets/fashion.jpg", example: true },
-    { id: "p5", name: "شريط إضاءة LED", category: "الإضاءة والإلكترونيات", price: 199, img: "assets/gadgets.jpg", example: true },
-    { id: "p6", name: "سجادة تمرين منزلي", category: "الرياضة واللياقة", price: 299, img: "assets/sport.jpg", example: true }
+    { id: "p1", popularity: 90, name: "منظم مطبخ دوّار", category: "المطبخ", price: 249, img: "assets/kitchen.jpg", example: true },
+    { id: "p2", popularity: 95, name: "منظم أدراج شفاف", category: "البيت والتنظيم", price: 179, img: "assets/home.jpg", example: true },
+    { id: "p3", popularity: 70, name: "منتج عناية يومي", category: "العناية والجمال", price: 129, img: "assets/beauty.jpg", example: true },
+    { id: "p4", popularity: 60, name: "هودي أساسي", category: "الملابس", price: 399, img: "assets/fashion.jpg", example: true },
+    { id: "p5", popularity: 85, name: "شريط إضاءة LED", category: "الإضاءة والإلكترونيات", price: 199, img: "assets/gadgets.jpg", example: true },
+    { id: "p6", popularity: 75, name: "سجادة تمرين منزلي", category: "الرياضة واللياقة", price: 299, img: "assets/sport.jpg", example: true }
   ]
 };

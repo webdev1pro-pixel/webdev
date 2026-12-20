@@ -74,6 +74,16 @@ footer a{color:#9FD8CF;text-decoration:none}
 
 <section id="shop"><div class="wrap">
 <h2>المنتجات</h2><p class="sub">اختار منتجك وضيفه لطلبك، وادفع عند الاستلام.</p>
+<div class="tools" style="display:grid;gap:10px;margin:14px 0">
+<input id="search" type="search" placeholder="دوّر على منتج…" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid #d7dee9;font:inherit">
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<select id="catfilter" style="flex:1;min-width:150px;padding:12px;border-radius:12px;border:1px solid #d7dee9;font:inherit"><option value="">كل الفئات</option></select>
+<select id="sortby" style="flex:1;min-width:150px;padding:12px;border-radius:12px;border:1px solid #d7dee9;font:inherit">
+<option value="popular">الأكثر تفضيلًا عند العملاء</option>
+<option value="price-asc">السعر: من الأقل للأعلى</option>
+<option value="price-desc">السعر: من الأعلى للأقل</option>
+<option value="name">الاسم أبجديًا</option>
+</select></div></div>
 <div class="grid" id="products"></div>
 <p class="note">المنتجات والأسعار المعروضة حاليًا أمثلة للعرض، والمنتجات والأسعار النهائية تُعرض عند الإطلاق الرسمي.</p>
 </div></section>
@@ -139,14 +149,28 @@ footer a{color:#9FD8CF;text-decoration:none}
 <script>
 var CFG = window.DROPHUB_CONFIG, cart = {};
 function money(n){ return n.toLocaleString('ar-EG') + ' جنيه'; }
+function visibleProducts(){
+  var q = (document.getElementById('search').value||'').trim();
+  var cat = document.getElementById('catfilter').value;
+  var sort = document.getElementById('sortby').value;
+  var list = CFG.products.filter(function(p){
+    return (!cat || p.category===cat) && (!q || (p.name+' '+p.category).indexOf(q)>-1);
+  });
+  if(sort==='price-asc') list.sort(function(a,b){return a.price-b.price;});
+  else if(sort==='price-desc') list.sort(function(a,b){return b.price-a.price;});
+  else if(sort==='name') list.sort(function(a,b){return a.name.localeCompare(b.name,'ar');});
+  else list.sort(function(a,b){return (b.popularity||0)-(a.popularity||0);});
+  return list;
+}
 function renderProducts(){
-  document.getElementById('products').innerHTML = CFG.products.map(function(p){
+  var list = visibleProducts();
+  document.getElementById('products').innerHTML = list.length ? list.map(function(p){
     return '<div class="card"><img src="'+p.img+'" alt="'+p.name+'"><div class="t">'
       + (p.example ? '<span class="ex">مثال للعرض</span>' : '')
       + '<b>'+p.name+'</b><span class="cat">'+p.category+'</span>'
       + '<span class="price">'+money(p.price)+'</span>'
       + '<button class="add" onclick="addToCart(\''+p.id+'\')">أضف للطلب</button></div></div>';
-  }).join('');
+  }).join('') : '<p class="note">مفيش منتجات مطابقة لبحثك. جرّب كلمة تانية أو فئة تانية.</p>';
 }
 function cartItems(){
   return CFG.products.filter(function(p){ return cart[p.id] > 0; })
@@ -192,6 +216,16 @@ document.getElementById('order').addEventListener('click', function(){
     + encodeURIComponent(buildOrderMessage(name, phone, address));
   window.open(url, '_blank');
 });
+(function(){
+  var cats = [];
+  CFG.products.forEach(function(p){ if(cats.indexOf(p.category)<0) cats.push(p.category); });
+  var sel = document.getElementById('catfilter');
+  cats.forEach(function(c){ var o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
+  ['search','catfilter','sortby'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', renderProducts);
+    document.getElementById(id).addEventListener('change', renderProducts);
+  });
+})();
 renderProducts(); renderCart();
 </script>
 </body></html>
