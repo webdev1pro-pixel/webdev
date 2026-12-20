@@ -1,0 +1,30 @@
+name: Apply payload
+
+# Manual only. Applies a payload.tar.gz uploaded at the repo root, commits the
+# result on main, and removes the payload file. Used for multi-file site updates.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack payload
+        run: |
+          set -euo pipefail
+          test -f payload.tar.gz || { echo "payload.tar.gz missing"; exit 1; }
+          tar -xzf payload.tar.gz -C .
+          rm -f payload.tar.gz
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "webdev-site-bot"
+          git config user.email "webdev1pro@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Apply site payload"
+          git push
