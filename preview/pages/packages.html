@@ -205,6 +205,39 @@ html{scroll-padding-top:96px}
 .wfilters button:hover{border-color:var(--lime)}
 .wempty{margin-top:22px;color:var(--mut);font-size:15.5px}
 .demonote{background:rgba(124,92,255,.12);border:1px solid #3B2E8F;border-radius:16px;padding:14px 18px;font-size:14.5px;line-height:1.8;color:#D8DCEC;margin-top:22px}
+/* ===== price lines: no overlap, small line on its own row ===== */
+.price{line-height:1.45}
+.price .pr-line{display:block}
+.price .pr-old{font-size:.52em;opacity:.85;font-weight:800}
+.price .pr-num{font-size:1em}
+.price .pr-note{font-size:.5em;font-weight:700;margin-top:6px}
+.price small{display:block;margin-top:8px;line-height:1.6}
+@media(max-width:900px){
+ .price{font-size:22px!important;line-height:1.6!important}
+ .pack .price{font-size:22px!important}
+ .price small{font-size:13px!important;margin-top:10px}
+}
+/* ===== company-site mock (built, not a photo) ===== */
+.mock-company .csite{background:#fff;color:var(--ink)}
+.mock-company .cnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 18px;border-bottom:1px solid #EEE}
+.mock-company .clogo{display:flex;align-items:center;gap:7px;font-family:'Alexandria';font-weight:800;font-size:13px;color:var(--ink)}
+.mock-company .cdot{width:16px;height:16px;border-radius:6px;background:linear-gradient(135deg,#C6F135,#37E0C8);display:inline-block}
+.mock-company .clinks{display:flex;gap:12px;font-size:11px;color:#5A5F73;font-weight:700}
+.mock-company .ccta{background:var(--ink);color:#fff;font-size:11px;font-weight:700;padding:7px 12px;border-radius:99px}
+.mock-company .chero{padding:22px 18px 20px;background:linear-gradient(180deg,#F7F8F3,#fff)}
+.mock-company .ckick{font-size:11px;font-weight:700;color:#5B8C00}
+.mock-company .ctitle{font-family:'Alexandria';font-weight:800;font-size:22px;line-height:1.4;margin:8px 0}
+.mock-company .csub{font-size:12.5px;color:#5A5F73;line-height:1.8;max-width:430px}
+.mock-company .cbtns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.mock-company .cbtn{background:var(--lime);color:var(--ink);font-weight:700;font-size:12px;padding:9px 14px;border-radius:99px}
+.mock-company .cbtn.ghost{background:transparent;border:1.5px solid #D8DCEC;color:var(--ink)}
+.mock-company .cblocks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:16px 18px 18px}
+.mock-company .cblock{background:#F7F8F3;border:1px solid #EAECE3;border-radius:14px;padding:12px}
+.mock-company .cblock b{display:block;font-size:12px;margin-bottom:6px;color:var(--ink)}
+.mock-company .cic{width:22px;height:22px;border-radius:8px;background:#E4DEFF;display:block;margin-bottom:8px}
+.mock-company .cblock p{font-size:11.5px;color:#5A5F73;line-height:1.7;margin:0}
+.mock-company .cfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;background:var(--ink);font-size:10.5px;color:rgba(255,255,255,.72);font-weight:700}
+@media(max-width:640px){.mock-company .clinks{display:none}.mock-company .ctitle{font-size:19px}.mock-company .cblocks{grid-template-columns:1fr}}
 @media(max-width:900px){.pgrid{grid-template-columns:1fr}}
 @media(min-width:640px) and (max-width:900px){.pgrid{grid-template-columns:1fr 1fr}}
 </style></head><body>
@@ -217,20 +250,20 @@ html{scroll-padding-top:96px}
 <div class="packs">
 <div class="pack"><h3>باقة الانطلاق</h3>
 <p class="for">للي بيبدأ أونلاين وعايز أول طلبات بسرعة ومن غير تعقيد.</p>
-<div class="price">حسب نطاقك <small>· عرض سعر واضح قبل البدء</small></div>
+<div class="price"><span class="pr-line">حسب نطاقك</span><small>عرض سعر واضح قبل البدء</small></div>
 <ul><li>صفحة هبوط بهوك قوي</li><li>زر طلب واتساب مباشر</li><li>هوية ألوان وخطوط أساسية</li><li>عينة للاعتماد قبل التنفيذ</li></ul>
 <a class="btn btn-dark" href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">اطلب عرض سعر</a></div>
 
 <div class="pack hot"><span class="ptag">الأكثر طلبًا · شريك فونديرا الرسمي</span>
 <h3>باقة المتجر الجاهز</h3>
 <p class="for">متجر فونديرا مجهّز بالكامل وجاهز يستقبل طلبات من أول يوم.</p>
-<div class="price"><s>1500 جنيه</s> وبخصم 15% يبقى <b>1275 جنيه تدفع مرة واحدة للإطلاق</b> <small>تجهيز ثابت مرة واحدة</small></div>
+<div class="price"><span class="pr-line pr-old"><s>1500 جنيه</s> وبخصم 15%</span><span class="pr-line pr-num"><b>1275 جنيه</b></span><span class="pr-line pr-note">تدفع مرة واحدة للإطلاق</span><small>تجهيز ثابت مرة واحدة</small></div>
 <ul><li>تجهيز المتجر بالمنتجات والصور</li><li>دفع متعدد الطرق وشحن</li><li>طلبات منظمة في مكان واحد</li><li>اشتراك المنصة منفصل ويُدفع لها مباشرة</li></ul>
 <a class="btn btn-lime" href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">ابدأ متجرك دلوقتي</a></div>
 
 <div class="pack"><h3>باقة الحضور الكامل</h3>
 <p class="for">لشركة أو عيادة عايزة موقع وهوية وحجز في منظومة واحدة.</p>
-<div class="price">حسب نطاقك <small>· عرض سعر واضح قبل البدء</small></div>
+<div class="price"><span class="pr-line">حسب نطاقك</span><small>عرض سعر واضح قبل البدء</small></div>
 <ul><li>موقع شركة بصفحات كاملة</li><li>حجز مواعيد أونلاين</li><li>هوية بصرية مصغّرة موحدة</li><li>قوالب سوشيال بنفس الهوية</li></ul>
 <a class="btn btn-dark" href="https://wa.me/201552316270?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20Web%20Dev%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%A8%D9%8A%D8%B9%20%D8%A8%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%201275%20%D8%AC%D9%86%D9%8A%D9%87">اطلب عرض سعر</a></div>
 </div>
