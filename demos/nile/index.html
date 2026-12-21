@@ -211,6 +211,11 @@ h2{font-size:clamp(23px,3.2vw,32px)}
   *{transition-duration:.001ms!important;animation-duration:.001ms!important}
 }
 </style>
+<style id="mobile-fit-fix">
+/* Mobile fit: never let an off-canvas or wide element shrink the page on phones */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video,canvas,iframe{max-width:100%}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>

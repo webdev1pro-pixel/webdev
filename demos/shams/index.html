@@ -183,6 +183,11 @@ footer .flogo svg{width:64px;height:64px}
   .grid{grid-template-columns:1fr 1fr}
 }
 </style>
+<style id="mobile-fit-fix">
+/* Mobile fit: never let an off-canvas or wide element shrink the page on phones */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video,canvas,iframe{max-width:100%}
+</style>
 </head>
 <body>
 

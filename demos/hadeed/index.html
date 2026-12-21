@@ -205,6 +205,11 @@ img,svg{display:block}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style>
+<style id="mobile-fit-fix">
+/* Mobile fit: never let an off-canvas or wide element shrink the page on phones */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video,canvas,iframe{max-width:100%}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
