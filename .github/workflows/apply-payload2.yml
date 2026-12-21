@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           find . -maxdepth 1 -name 'payload*' -delete
-          find demos preview/demos -name 'index (*).html' -delete
+          find demos -name 'index (*).html' -delete
       - name: Commit
         run: |
           set -euo pipefail
