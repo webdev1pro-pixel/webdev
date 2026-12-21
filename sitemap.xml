@@ -84,4 +84,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/pages/services.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/pages/portfolio.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/pages/packages.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/pages/contact.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/pages/about.html</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://webdev1pro-pixel.github.io/webdev/links/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
