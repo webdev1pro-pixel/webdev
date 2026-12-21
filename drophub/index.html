@@ -1,262 +1,344 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>تجريبي | DropHub — دروب هَب | منتجات مختارة بعناية، توصلك لحد باب البيت</title>
-<meta name="description" content="DropHub متجر مصري أونلاين: منتجات مختارة من موردين مصريين، طلب واتساب منظم، ودفع عند الاستلام.">
-<link rel="icon" href="assets/logo.png">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DropHub — متجر تجريبي</title>
 <style>
-@font-face{font-family:Cairo;src:url('assets/Cairo-700.ttf');font-weight:700;font-display:swap}
-*{margin:0;box-sizing:border-box;font-family:Cairo,sans-serif;font-weight:700}
-body{background:#F4F7FA;color:#0A1F44;line-height:1.8;padding-bottom:76px}
-.wrap{max-width:1060px;margin:auto;padding:0 18px}
-header{background:#0A1F44;color:#fff;padding:12px 0;position:sticky;top:0;z-index:20}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;font-size:22px}
-.brand img{width:44px;height:44px;border-radius:10px;object-fit:cover}
-nav a{color:#DCE9F5;text-decoration:none;margin-inline-start:16px;font-size:15px}
-.hero{background:linear-gradient(160deg,#0A1F44 55%,#0E3A5C);color:#fff;padding:42px 0 36px}
-.hero h1{font-size:34px;line-height:1.5}
-.hero h1 span{color:#00C2A8}
-.btn{display:inline-block;background:#00C2A8;color:#04263B;text-decoration:none;padding:12px 26px;border-radius:12px;font-size:17px;border:0;cursor:pointer}
-.btn.ghost{background:transparent;color:#fff;border:2px solid #00C2A8;margin-inline-start:8px}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.badges span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:5px 14px;border-radius:99px;font-size:14px}
-section{padding:36px 0}
-h2{font-size:26px;margin-bottom:6px}
-.sub{color:#4A6076;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(10,31,68,.08);display:flex;flex-direction:column}
-.card img{width:100%;height:140px;object-fit:cover;display:block}
-.card .t{padding:12px 14px;flex:1;display:flex;flex-direction:column;gap:2px}
-.card .t b{font-size:17px}
-.card .cat{color:#7A8CA0;font-size:13px}
-.card .price{color:#00806E;font-size:19px;margin-top:auto}
-.card .ex{font-size:12px;color:#B7791F;background:#FFF4D6;border-radius:8px;padding:2px 8px;align-self:flex-start}
-.add{background:#00C2A8;color:#04263B;border:0;border-radius:10px;padding:10px;font-size:16px;cursor:pointer;margin-top:8px}
-.note{font-size:13px;color:#7A8CA0;margin-top:12px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.step{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(10,31,68,.08)}
-.step .n{width:38px;height:38px;border-radius:50%;background:#00C2A8;color:#04263B;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:10px}
-.why{background:#0A1F44;color:#fff}
-.why .sub{color:#A9C2D8}
-.why .step{background:rgba(255,255,255,.06);box-shadow:none}
-.why .step p{color:#C9DCEC;font-size:15px}
-details{background:#fff;border-radius:14px;padding:14px 18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(10,31,68,.06)}
-summary{cursor:pointer;font-size:17px}
-details p{color:#4A6076;margin-top:8px}
-.draft{font-size:12px;color:#B7791F;background:#FFF4D6;border-radius:8px;padding:2px 8px}
-.checkout{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 12px rgba(10,31,68,.1)}
-.cartline{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #E3ECF4}
-.qty{display:flex;align-items:center;gap:8px}
-.qty button{width:32px;height:32px;border-radius:9px;border:2px solid #00C2A8;background:#fff;color:#00806E;font-size:18px;cursor:pointer}
-.total{display:flex;justify-content:space-between;font-size:19px;padding:14px 0}
-label{display:block;margin:12px 0 4px;font-size:15px}
-input,textarea{width:100%;padding:12px;border:2px solid #D7E4F0;border-radius:12px;font-size:16px;background:#FBFDFF}
-.orderbtn{width:100%;background:#25D366;color:#06351B;border:0;border-radius:14px;padding:15px;font-size:19px;cursor:pointer;margin-top:16px}
-.err{color:#C0392B;font-size:14px;min-height:22px;margin-top:8px}
-.contact{background:#E6F6F2;text-align:center}
-.contact p{color:#33506B;margin-bottom:18px}
-footer{background:#071633;color:#8FA9C2;padding:24px 0;font-size:14px;text-align:center}
-footer a{color:#9FD8CF;text-decoration:none}
-.cartbar{position:fixed;bottom:0;left:0;right:0;background:#0A1F44;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;z-index:30}
-.cartbar a{background:#00C2A8;color:#04263B;text-decoration:none;padding:10px 22px;border-radius:12px}
-@media(max-width:560px){nav{display:none}.hero h1{font-size:28px}}
-</style></head><body><div style="background:#FFD166;color:#0A1F44;text-align:center;font-weight:800;padding:10px 14px;font-size:15px">متجر تجريبي — الإطلاق الرسمي قريبًا، والمنتجات والأسعار المعروضة أمثلة للعرض</div>
-<header><div class="wrap">
-<div class="brand"><img src="assets/logo.png" alt="DropHub"><div>DropHub</div></div>
-<nav><a href="#shop">المنتجات</a><a href="#how">إزاي بنشتغل</a><a href="#faq">الأسئلة الشائعة</a><a href="#policies">السياسات</a><a href="#contact">تواصل</a></nav>
-</div></header>
+@font-face{font-family:Cairo;src:url(assets/Cairo-700.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#FBF7EF;--ink:#1C1C1C;--card:#fff;--lime:#BFE36B;--coral:#E86A52;--yellow:#F2C94C;--violet:#8B7BC7;--shadow:rgba(28,28,28,.85)}
+[data-theme=dark]{--bg:#161616;--ink:#F5EFE3;--card:#212121;--shadow:rgba(0,0,0,.9)}
+body{font-family:Cairo,sans-serif;background:var(--bg);color:var(--ink);transition:background .25s,color .25s;overflow-x:hidden}
+button,input,select{font-family:inherit}
+.trial{background:var(--coral);color:#fff;text-align:center;padding:5px 10px;font-size:13px;border-bottom:2px solid var(--ink)}
+header{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--bg);z-index:20}
+.brand{display:flex;align-items:center;gap:8px;font-size:22px}
+.brand img{width:36px;height:36px;border:2px solid var(--ink);border-radius:10px;box-shadow:2px 2px 0 var(--shadow)}
+.themeBtn{background:var(--yellow);color:#111;border:2px solid var(--ink);border-radius:50%;width:42px;height:42px;flex:0 0 42px;padding:0;cursor:pointer;box-shadow:3px 3px 0 var(--shadow);display:grid;place-items:center}
+.themeBtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shadow)}.themeBtn svg{width:24px;height:24px;display:block}
+.hero{padding:12px 18px 10px;position:relative}
+.hero .kicker{display:inline-block;background:var(--violet);color:#fff;border:2px solid var(--ink);padding:4px 14px;transform:rotate(-1deg);box-shadow:2px 2px 0 var(--shadow);font-size:15px}
+.hero h1{font-size:clamp(26px,7.5vw,48px);line-height:1.15;margin:0 0 8px}
+.hero h1 .hl{background:var(--lime);color:#111;padding:0 14px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--shadow);display:inline-block;transform:rotate(-1deg)}
+.hero p{font-size:14px;max-width:560px;margin:0 0 10px;opacity:.85}
+.ctaRow{display:flex;gap:14px;flex-wrap:wrap}
+.cta{background:var(--coral);color:#fff;border:2px solid var(--ink);padding:10px 24px;font-size:17px;cursor:pointer;box-shadow:3px 3px 0 var(--shadow);min-height:46px}
+.cta.alt{background:var(--card);color:var(--ink)}
+.cta:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--shadow)}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badges span{border:2px solid var(--ink);background:var(--card);padding:6px 14px;font-size:15px;box-shadow:2px 2px 0 var(--shadow)}
+.badges span:nth-child(odd){transform:rotate(-.5deg)}
+.badges span:nth-child(even){transform:rotate(.5deg)}
+.marquee{background:var(--ink);color:var(--lime);overflow:hidden;border-block:2px solid var(--ink);padding:10px 0;font-size:18px;white-space:nowrap}
+[data-theme=dark] .marquee{background:var(--lime);color:#111}
+.marquee div{display:inline-block;animation:scroll 18s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero>*{animation:rise .5s both}
+.hero>*:nth-child(2){animation-delay:.08s}.hero>*:nth-child(3){animation-delay:.16s}.hero>*:nth-child(4){animation-delay:.24s}.hero>*:nth-child(5){animation-delay:.32s}
+main{padding:10px 18px 110px;max-width:1200px;margin:auto}
+h2{font-size:clamp(24px,6vw,38px);margin-bottom:4px}
+.sub{font-size:15px;margin-bottom:12px}
+.tools{display:grid;grid-template-columns:1fr 1.2fr;gap:8px;margin-bottom:8px}
+.tools select{font-size:14px;padding-inline:10px}
+.tools input,.tools select{border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:9px 12px;font-size:15px;box-shadow:2px 2px 0 var(--shadow);min-height:44px;width:100%}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.cats button{flex:0 0 auto;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:7px 16px;font-size:15px;cursor:pointer;box-shadow:2px 2px 0 var(--shadow);min-height:42px;border-radius:999px}
+.cats button.on{background:var(--lime);color:#111;transform:rotate(-.5deg)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s;animation:rise .45s both}
+.card:hover,.card:active{transform:translate(-3px,-3px) rotate(-.3deg);box-shadow:5px 5px 0 var(--shadow)}
+.card .ph{position:relative}
+.card img{width:100%;height:128px;object-fit:cover;display:block;border-bottom:2px solid var(--ink)}
+.ex{position:absolute;top:10px;inset-inline-start:10px;background:var(--yellow);color:#111;border:2px solid var(--ink);padding:2px 10px;font-size:13px;transform:rotate(-1deg)}
+.price{position:absolute;bottom:10px;inset-inline-end:10px;background:var(--coral);color:#fff;border:2px solid var(--ink);padding:4px 12px;font-size:19px;transform:rotate(1deg);box-shadow:2px 2px 0 var(--shadow)}
+.card .bd{padding:10px 12px 12px}
+.card h3{font-size:18px;line-height:1.3;margin-bottom:8px;min-height:24px}
+.cat{font-size:14px;opacity:.75}
+.desc{font-size:15px;margin:6px 0}
+.rate{font-size:13px;background:var(--bg);border:2px dashed var(--ink);padding:4px 8px;display:inline-block;margin:4px 0 8px}
+.add{width:100%;background:var(--lime);color:#111;border:2px solid var(--ink);padding:12px;font-size:18px;cursor:pointer;box-shadow:2px 2px 0 var(--shadow);min-height:50px}
+.add:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--shadow)}
+.detailsBtn{width:100%;background:transparent;color:var(--ink);border:none;padding:8px 0 2px;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.hiddenPart{display:none;border-top:2px dashed var(--ink);margin-top:6px;padding-top:8px}
+.card.open .hiddenPart{display:block;animation:rise .25s both}
+.previewBtn{width:100%;background:var(--card);color:var(--ink);border:2px solid var(--ink);padding:9px;font-size:15px;cursor:pointer;box-shadow:3px 3px 0 var(--shadow);min-height:44px;border-radius:8px;margin-top:4px}
+.empty{border:3px dashed var(--ink);padding:36px;text-align:center;font-size:19px;grid-column:1/-1}
+.cartbar{position:fixed;bottom:0;inset-inline:0;background:var(--ink);color:#FFF6E5;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-top:2px solid var(--ink);z-index:30;font-size:18px}
+[data-theme=dark] .cartbar{background:var(--lime);color:#111}
+.cartbar button{background:var(--coral);color:#fff;border:2px solid #FFF6E5;padding:12px 26px;font-size:18px;cursor:pointer;min-height:50px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:flex-end;z-index:40}
+.modal.open{display:flex}
+.sheet{background:var(--bg);color:var(--ink);width:100%;max-height:92vh;overflow:auto;border-top:2px solid var(--ink);padding:20px;animation:rise .3s both}
+.sheet img.main{width:100%;height:300px;object-fit:cover;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--shadow)}
+.thumbs{display:flex;gap:10px;margin:12px 0}
+.thumbs img{width:64px;height:64px;object-fit:cover;border:2px solid var(--ink);cursor:pointer}
+.thumbs img.on{outline:4px solid var(--coral)}
+.close{float:left;background:var(--yellow);color:#111;border:2px solid var(--ink);width:48px;height:48px;font-size:22px;cursor:pointer;box-shadow:2px 2px 0 var(--shadow)}
+@media(min-width:760px){.tools{grid-template-columns:2fr 1fr}.grid{grid-template-columns:repeat(3,1fr);gap:24px}.card img{height:190px}.hero{padding:28px 40px 20px}main{padding-inline:40px}.sheet{max-width:640px;margin:auto;border:2px solid var(--ink)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* تعديلات يوسف 2026-12-21: سعر تحت الصورة، اسم أصغر، مقاسات وكمية وسلة */
+.card img{height:96px}
+.card h3{font-size:15px;line-height:1.25;margin-bottom:1px;min-height:19px}
+.price{position:static;display:block;background:transparent;color:var(--ink);border:none;box-shadow:none;transform:none;padding:0;font-size:16px;margin:1px 0 7px}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 7px;align-items:center}
+.sizes .lbl{display:none}
+.sizes button{min-width:0;min-height:32px;padding:3px 2px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;font-size:14px;border-radius:8px}
+.sizes button.on{background:var(--ink);color:var(--bg)}
+.buyRow{display:flex;gap:7px;align-items:stretch}
+.buyRow .add{flex:1;padding:8px 4px;font-size:15px;min-height:44px;height:44px}
+.qty{display:flex;align-items:center;gap:0;height:44px;flex:0 0 auto;border:2px solid var(--ink);background:var(--card);border-radius:8px;padding:2px}
+.qty button{width:26px;height:40px;border:none;background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.qty .qv{min-width:20px;text-align:center;font-size:15px}
+.cartItem{display:flex;gap:10px;align-items:center;border:2px solid var(--ink);background:var(--card);padding:9px;margin-bottom:9px;border-radius:12px}
+.cartItem img{width:54px;height:54px;object-fit:cover;border-radius:8px}
+.cartItem .ci{flex:1}
+.cartItem .ci b{font-size:15px;display:block;line-height:1.3}
+.cartItem .ci span{font-size:13px;opacity:.85;display:block}
+.cartItem .rm{background:transparent;border:none;color:#C0392B;font-size:14px;cursor:pointer;text-decoration:underline;padding:6px}
+.cartTotal{font-size:19px;margin:12px 0;text-align:left}
+.sheet .sizes button{min-width:42px;min-height:40px}
+@media(min-width:760px){.card img{height:170px}}
+</style>
 
-<div class="hero"><div class="wrap">
-<h1>منتجات مختارة بعناية،<br><span>توصلك لحد باب البيت</span></h1>
-<div class="badges"><span>الدفع عند الاستلام</span><span>توريد من موردين مصريين</span><span>طلب واتساب منظم</span></div>
-<p style="margin-top:22px"><a class="btn" href="#shop">تصفح المنتجات</a><a class="btn ghost" href="#how">إزاي بنشتغل؟</a></p>
-</div></div>
+<style>
+/* ظل واضح 2026-12-21: صلب خفيف */
+.grid{gap:20px;padding:4px 8px 14px 2px}
+.card{box-shadow:7px 7px 0 rgba(28,28,28,.92)}
+.card:hover,.card:active{box-shadow:9px 9px 0 rgba(28,28,28,.92)}
+.cta,.add,.cartbar button{box-shadow:5px 5px 0 rgba(28,28,28,.92)}
+.themeBtn,.brand img,.cats button,.tools input,.tools select,.sizes button,.qty,.previewBtn,.close{box-shadow:3px 3px 0 rgba(28,28,28,.9)}
+.hero h1 .hl{box-shadow:4px 4px 0 rgba(28,28,28,.92)}
+[data-theme=dark] .card{box-shadow:7px 7px 0 rgba(191,227,107,.85)}
+[data-theme=dark] .cta,[data-theme=dark] .add,[data-theme=dark] .cartbar button{box-shadow:5px 5px 0 rgba(0,0,0,.95)}
+[data-theme=dark] .themeBtn,[data-theme=dark] .cats button,[data-theme=dark] .tools input,[data-theme=dark] .tools select,[data-theme=dark] .sizes button,[data-theme=dark] .qty{box-shadow:3px 3px 0 rgba(0,0,0,.95)}
+.cats{padding:6px 6px 14px 2px}
+</style>
 
-<section id="shop"><div class="wrap">
-<h2>المنتجات</h2><p class="sub">اختار منتجك وضيفه لطلبك، وادفع عند الاستلام.</p>
-<div class="tools" style="display:grid;gap:10px;margin:14px 0">
-<input id="search" type="search" placeholder="دوّر على منتج…" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid #d7dee9;font:inherit">
-<div style="display:flex;gap:10px;flex-wrap:wrap">
-<select id="catfilter" style="flex:1;min-width:150px;padding:12px;border-radius:12px;border:1px solid #d7dee9;font:inherit"><option value="">كل الفئات</option></select>
-<select id="sortby" style="flex:1;min-width:150px;padding:12px;border-radius:12px;border:1px solid #d7dee9;font:inherit">
-<option value="popular">الأكثر تفضيلًا عند العملاء</option>
-<option value="price-asc">السعر: من الأقل للأعلى</option>
-<option value="price-desc">السعر: من الأعلى للأقل</option>
-<option value="name">الاسم أبجديًا</option>
-</select></div></div>
-<div class="grid" id="products"></div>
-<p class="note">المنتجات والأسعار المعروضة حاليًا أمثلة للعرض، والمنتجات والأسعار النهائية تُعرض عند الإطلاق الرسمي.</p>
-</div></section>
+<style>
+/* ملابس متعلقة وتتقرب عند التأشير/اللمس 2026-12-21 */
+.card.clothes .ph{overflow:visible;z-index:2}
+.card.clothes .rail{position:absolute;top:7px;inset-inline:8px;height:6px;border-radius:99px;background:#1C1C1C;opacity:.85;z-index:3;box-shadow:0 0 0 1.5px rgba(255,255,255,.75),0 2px 5px rgba(0,0,0,.4)}
+.card.clothes .hanger{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:44px;height:30px;z-index:4;color:#1C1C1C;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35));pointer-events:none}
+.card.clothes .hangWrap{transform-origin:50% 0;animation:hangSway 3.4s ease-in-out infinite alternate;will-change:transform}
+@keyframes hangSway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
+.card.clothes .hangWrap img{transform-origin:50% 0;transition:transform .38s cubic-bezier(.2,.9,.25,1.2),filter .38s ease;will-change:transform}
+.card.clothes:hover,.card.clothes:active,.card.clothes.grabbed{z-index:5;position:relative}
+.card.clothes:hover .hangWrap,.card.clothes:active .hangWrap,.card.clothes.grabbed .hangWrap{animation-play-state:paused}
+.card.clothes:hover .hangWrap img,.card.clothes:active .hangWrap img,.card.clothes.grabbed .hangWrap img{transform:translateY(-10px) scale(1.16) rotate(-2deg);filter:drop-shadow(0 18px 16px rgba(0,0,0,.45))}
+.card.clothes:hover .hanger,.card.clothes:active .hanger,.card.clothes.grabbed .hanger{transform:translateX(-50%) translateY(-4px) rotate(-3deg);transition:transform .38s ease}
+@media(prefers-reduced-motion:reduce){.card.clothes .hangWrap{animation:none}.card.clothes:hover .hangWrap img,.card.clothes:active .hangWrap img,.card.clothes.grabbed .hangWrap img{transform:none}}
+</style>
 
-<section id="checkout"><div class="wrap">
-<h2>إتمام الطلب</h2><p class="sub">راجع طلبك واملأ بياناتك، وهنبعتلك رسالة واتساب منظمة بكل التفاصيل.</p>
-<div class="checkout">
-<div id="cart"></div>
-<div class="total"><span>الإجمالي (من غير الشحن)</span><span id="total">0 جنيه</span></div>
-<p class="note">مصاريف الشحن تُحسب حسب المحافظة وتُؤكد معاك قبل الشحن، والدفع عند الاستلام.</p>
-<label for="name">الاسم بالكامل</label><input id="name" autocomplete="name" placeholder="اسمك">
-<label for="phone">رقم الموبايل</label><input id="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
-<label for="address">العنوان بالتفصيل</label><textarea id="address" rows="2" placeholder="المحافظة، المنطقة، الشارع، علامة مميزة"></textarea>
-<div class="err" id="err"></div>
-<button class="orderbtn" id="order">اطلب على واتساب</button>
-</div></div></section>
-
-<section id="how"><div class="wrap">
-<h2>إزاي بنشتغل</h2><p class="sub">من اختيار المنتج لحد ما يوصلك، كل خطوة محسوبة.</p>
-<div class="steps">
-<div class="step"><div class="n">1</div><b>بندرس السوق</b><p>بنتابع المنتجات اللي عليها طلب فعلي في مصر ومواسمها، وبنختار اللي يستاهل.</p></div>
-<div class="step"><div class="n">2</div><b>بنتعامل مع موردين مصريين</b><p>بنطلب عروض أسعار مكتوبة وبنراجع عينات وجودة قبل ما نعرض أي منتج للبيع.</p></div>
-<div class="step"><div class="n">3</div><b>بنعرض بسعر واضح</b><p>السعر ومصاريف الشحن بيظهروا وبيتأكدوا قبل الشحن، من غير مفاجآت.</p></div>
-<div class="step"><div class="n">4</div><b>بنوصّل ونتابع</b><p>طلبك بيتحضر ويتشحن، وبنتابع معاك لحد الاستلام والدفع.</p></div>
-</div></div></section>
-
-<section class="why"><div class="wrap">
-<h2>ليه DropHub؟</h2><p class="sub">متجر مصري يبدأ صح: منتج مضمون، سعر واضح، ودفع عند الاستلام.</p>
-<div class="steps">
-<div class="step"><b>الدفع عند الاستلام</b><p>ما تدفعش غير لما طلبك يوصلك وتستلمه.</p></div>
-<div class="step"><b>توريد محلي</b><p>منتجاتنا من موردين مصريين، وده معناه شحن أسرع ومتابعة أسهل.</p></div>
-<div class="step"><b>اختيار مدروس</b><p>مش بنعرض أي منتج؛ بنراجع الطلب والجودة والسعر الأول.</p></div>
-<div class="step"><b>طلب منظم</b><p>طلبك يوصلنا واتساب بكل التفاصيل، ونأكده معاك قبل الشحن.</p></div>
-</div></div></section>
-
-<section id="faq"><div class="wrap">
-<h2>الأسئلة الشائعة</h2><p class="sub">أهم الأسئلة قبل ما تطلب.</p>
-<details><summary>الدفع بيكون إزاي؟</summary><p>الدفع عند الاستلام كاش، بعد ما طلبك يوصلك وتستلمه.</p></details>
-<details><summary>أطلب إزاي؟</summary><p>اختار منتجاتك من الصفحة دي واضغط «اطلب على واتساب»، هتتفتح رسالة جاهزة بطلبك وبياناتك، ابعتها وهنأكد الطلب معاك قبل الشحن.</p></details>
-<details><summary>المنتجات دي منين؟</summary><p>بنورّد من موردين مصريين وبنراجع عينات وجودة المنتجات قبل عرضها.</p></details>
-<details><summary>مصاريف الشحن كام؟</summary><p>بتتحسب حسب المحافظة وبتتأكد معاك قبل الشحن، ومفيش أي مبلغ إضافي بعد التأكيد.</p></details>
-<details><summary>أقدر أستبدل أو أسترجع؟</summary><p>لو المنتج وصلك فيه عيب تصنيع، كلمنا في أقرب وقت وهنرتب الاستبدال أو الاسترجاع حسب السياسة تحت.</p></details>
-</div></section>
-
-<section id="policies"><div class="wrap">
-<h2>السياسات <span class="draft">مسودة للاعتماد قبل الإطلاق</span></h2><p class="sub">شروط واضحة من أول طلب.</p>
-<details><summary>سياسة الشحن والتوصيل</summary><p>الشحن داخل مصر، ومصاريفه حسب المحافظة وتُؤكد مع العميل قبل الشحن. مدة التوصيل تُعلن عند تأكيد الطلب. الدفع عند الاستلام.</p></details>
-<details><summary>سياسة الاستبدال والاسترجاع</summary><p>الاستبدال أو الاسترجاع في حالة عيب تصنيع أو منتج مختلف عن المطلوب، بشرط الإبلاغ خلال 48 ساعة من الاستلام والحفاظ على المنتج بحالته. تُراجع كل حالة ويُتفق على الحل مع العميل.</p></details>
-<details><summary>رفض الاستلام</summary><p>بنأكد كل طلب تليفونيًا قبل الشحن لتقليل الرفض. لو العميل رفض الاستلام من غير سبب متعلق بالمنتج، ممكن نطلب تأكيدًا إضافيًا أو دفع مصاريف الشحن مقدمًا في الطلبات الجاية.</p></details>
-</div></section>
-
-<section class="contact" id="contact"><div class="wrap">
-<h2>تواصل معانا</h2>
-<p>عندك سؤال عن منتج أو طلب؟ ابعتلنا وهنرد عليك.</p>
-<a class="btn" href="mailto:drophub.eg@gmail.com">drophub.eg@gmail.com</a>
-</div></section>
-
-<footer><div class="wrap">DropHub — دروب هَب © 2026 · الدفع عند الاستلام · <a href="#policies">السياسات</a> · <a href="mailto:drophub.eg@gmail.com">تواصل</a></div></footer>
-
-<div class="cartbar"><span id="cartinfo">طلبك فاضي</span><a href="#checkout">إتمام الطلب</a></div>
-
+<style>
+/* هوديات متعلقة حرفيًا من غير إطار 2026-12-21 */
+.hangCard{grid-column:1/-1;background:transparent;border:none;box-shadow:none;overflow:visible;cursor:default;padding:6px 2px 2px}
+.hangCard:hover,.hangCard:active{transform:none;box-shadow:none}
+.hangRail{position:relative;display:flex;justify-content:center;align-items:flex-start;gap:2%;padding-top:14px}
+.hangRail::before{content:"";position:absolute;top:10px;inset-inline:1%;height:7px;border-radius:99px;background:linear-gradient(180deg,#8a8f98,#3c4048 55%,#15171c);box-shadow:0 3px 6px rgba(0,0,0,.35)}
+.hangRail::after{content:"";position:absolute;top:4px;inset-inline:1%;height:3px;border-radius:99px;background:rgba(255,255,255,.55)}
+.hangItem{flex:1 1 0;max-width:210px;background:none;border:none;cursor:pointer;padding:0;text-align:center;-webkit-tap-highlight-color:transparent}
+.hangItem .sway{display:block;transform-origin:50% 0;animation:hangSway2 3.6s ease-in-out infinite alternate}
+.hangItem:nth-child(2) .sway{animation-delay:-1.2s}.hangItem:nth-child(3) .sway{animation-delay:-2.4s}
+@keyframes hangSway2{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}
+.hangItem img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 12px rgba(0,0,0,.30));transition:transform .38s cubic-bezier(.2,.9,.25,1.15),filter .38s ease;transform-origin:50% 0}
+.hangItem .cname{display:inline-block;margin-top:2px;font-size:13px;padding:1px 12px;border-radius:999px;color:var(--ink);opacity:.75}
+.hangItem.sel .cname{background:var(--lime);color:#111;opacity:1;font-weight:700;box-shadow:2px 2px 0 rgba(0,0,0,.35)}
+.hangItem.sel img{transform:translateY(4px) scale(1.04)}
+.hangItem:hover .sway,.hangItem:active .sway,.hangItem.grabbed .sway{animation-play-state:paused}
+.hangItem:hover img,.hangItem:active img,.hangItem.grabbed img{transform:translateY(-14px) scale(1.17) rotate(-2.5deg);filter:drop-shadow(0 30px 22px rgba(0,0,0,.48))}
+.hangCtl{max-width:460px;margin:8px auto 0;text-align:center}
+.hangCtl h3{font-size:15px;margin-bottom:1px}
+.hangCtl .price{margin-bottom:7px}
+.hangCtl .sizes{max-width:300px;margin-inline:auto}
+.hangCtl .buyRow{max-width:340px;margin-inline:auto}
+.hangCtl .detailsBtn{max-width:340px}
+.hangCtl .hiddenPart{text-align:right}
+@media(min-width:760px){
+ .hangCard{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:10px}
+ .hangItem{max-width:250px}
+ .hangCtl{margin:0;text-align:right}
+ .hangCtl .sizes,.hangCtl .buyRow{margin-inline:0}
+}
+@media(prefers-reduced-motion:reduce){.hangItem .sway{animation:none}.hangItem:hover img,.hangItem:active img,.hangItem.grabbed img{transform:none}}
+</style>
+</head>
+<body>
+<div class="trial">متجر تجريبي — منتجات وأسعار للعرض</div>
+<header>
+  <div class="brand"><img src="assets/logo.png" alt="DropHub"><span>DropHub</span></div>
+  <button class="themeBtn" id="themeBtn" aria-label="الوضع الداكن" title="الوضع الداكن"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</header>
+<section class="hero">
+  <h1>منتجات مختارة <span class="hl">بعناية</span> توصلك لحد باب البيت</h1>
+  <p>الدفع عند الاستلام · طلب واتساب منظم</p>
+  <button class="cta" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">تصفح المنتجات ↓</button>
+</section>
+<main id="shop">
+  <h2>المنتجات</h2>
+  <div class="tools">
+    <input id="q" type="search" placeholder="ابحث عن منتج...">
+    <select id="sort">
+      <option value="pop" selected>الترتيب</option>
+      <option value="pop">الأكثر تفضيلًا</option>
+      <option value="priceAsc">السعر: من الأقل</option>
+      <option value="priceDesc">السعر: من الأعلى</option>
+      <option value="name">الاسم</option>
+    </select>
+  </div>
+  <div class="cats" id="cats"></div>
+  <div class="grid" id="grid"></div>
+  <section id="how" style="margin-top:44px">
+    <h2>إزاي بنشتغل؟</h2>
+    <p class="sub">١) اختار منتجاتك وضيفها للطلب. ٢) أكّد طلبك واتساب. ٣) ادفع عند الاستلام بعد تأكيد الطلب والشحن معاك. توريد من موردين مصريين، وتوصيل لحد باب البيت.</p>
+  </section>
+</main>
+<div class="cartbar"><span id="cartInfo" style="cursor:pointer">سلتك فاضية</span><button id="checkout">السلة</button></div>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
 <script src="config.js"></script>
 <script>
-var CFG = window.DROPHUB_CONFIG, cart = {};
-function money(n){ return n.toLocaleString('ar-EG') + ' جنيه'; }
-function visibleProducts(){
-  var q = (document.getElementById('search').value||'').trim();
-  var cat = document.getElementById('catfilter').value;
-  var sort = document.getElementById('sortby').value;
-  var list = CFG.products.filter(function(p){
-    return (!cat || p.category===cat) && (!q || (p.name+' '+p.category).indexOf(q)>-1);
-  });
-  if(sort==='price-asc') list.sort(function(a,b){return a.price-b.price;});
-  else if(sort==='price-desc') list.sort(function(a,b){return b.price-a.price;});
-  else if(sort==='name') list.sort(function(a,b){return a.name.localeCompare(b.name,'ar');});
-  else list.sort(function(a,b){return (b.popularity||0)-(a.popularity||0);});
-  return list;
+const C=window.DROPHUB_CONFIG;
+const DESC={p1:"ينظم البرطمانات والتوابل ويلف بسهولة عشان توصلي لأي حاجة بسرعة.",p2:"أدراج شفافة تشوف اللي جواها من غير ما تفتح كل درج.",p3:"عناية يومية بسيطة بتركيبة خفيفة تناسب الاستخدام اليومي.",p4:"هودي أساسي مريح للبس اليومي في الشتا.",p5:"إضاءة LED مرنة تلزق ورا الشاشة أو تحت الرف.",p6:"سجادة تمرين سميكة ومريحة للتمرين في البيت."};
+const POP={p4:6,p1:5,p5:4,p6:3,p2:2,p3:1};
+let cat="الكل",cart={};
+const SIZES=["S","M","L","XL"];
+const HOODIES=[{color:"بيج",img:"assets/hoodie-beige.png"},{color:"أسود",img:"assets/hoodie-black.png"},{color:"زيتي",img:"assets/hoodie-olive.png"}];
+const sel={};
+C.products.forEach(p=>sel[p.id]={size:p.category==="الملابس"?"M":null,qty:1,color:p.category==="الملابس"?"بيج":null});
+const catsEl=document.getElementById('cats'),grid=document.getElementById('grid');
+const cats=["الكل",...new Set(C.products.map(p=>p.category))];
+catsEl.innerHTML=cats.map(c=>`<button data-c="${c}" class="${c===cat?'on':''}">${c}</button>`).join('');
+catsEl.onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;[...catsEl.children].forEach(x=>x.classList.toggle('on',x.dataset.c===cat));render()};
+document.getElementById('q').oninput=render;
+document.getElementById('sort').onchange=render;
+function sizesHtml(p){
+  if(p.category!=="الملابس")return'';
+  return `<div class="sizes"><span class="lbl">المقاس:</span>${SIZES.map(s=>`<button class="${sel[p.id].size===s?'on':''}" onclick="setSize('${p.id}','${s}',this)">${s}</button>`).join('')}</div>`;
 }
-function renderProducts(){
-  var list = visibleProducts();
-  document.getElementById('products').innerHTML = list.length ? list.map(function(p){
-    return '<div class="card"><img src="'+p.img+'" alt="'+p.name+'" onclick="openProduct(\''+p.id+'\')" style="cursor:pointer"><div class="t">'
-      + (p.example ? '<span class="ex">مثال للعرض</span>' : '')
-      + '<b onclick="openProduct(\''+p.id+'\')" style="cursor:pointer">'+p.name+'</b><span class="cat">'+p.category+'</span>'
-      + '<span style="color:#5A6B80;font-size:13px;line-height:1.6">'+(p.desc||'')+'</span>'
-      + '<span style="color:#B7791F;font-size:13px">'+(p.rating ? '★ '+p.rating+' ('+p.reviews+' تقييم مؤكد)' : '☆ لا تقييمات بعد — التقييم بعد طلب مؤكد')+'</span>'
-      + '<span class="price">'+money(p.price)+'</span>'
-      + '<button class="add" onclick="addToCart(\''+p.id+'\')">أضف للطلب</button></div></div>';
-  }).join('') : '<p class="note">مفيش منتجات مطابقة لبحثك. جرّب كلمة تانية أو فئة تانية.</p>';
+function qtyHtml(p){
+  return `<div class="qty"><button aria-label="تقليل الكمية" onclick="setQty('${p.id}',-1,this)">−</button><span class="qv">${sel[p.id].qty}</span><button aria-label="زيادة الكمية" onclick="setQty('${p.id}',1,this)">+</button></div>`;
 }
-function cartItems(){
-  return CFG.products.filter(function(p){ return cart[p.id] > 0; })
-    .map(function(p){ return {p:p, qty:cart[p.id], line:p.price*cart[p.id]}; });
+function setSize(id,s,btn){sel[id].size=s;[...btn.parentNode.querySelectorAll('button')].forEach(b=>b.classList.toggle('on',b.textContent===s))}
+function setQty(id,d,btn){sel[id].qty=Math.max(1,Math.min(99,sel[id].qty+d));btn.parentNode.querySelector('.qv').textContent=sel[id].qty}
+function render(){
+  const q=document.getElementById('q').value.trim(),s=document.getElementById('sort').value;
+  let list=C.products.filter(p=>(cat==="الكل"||p.category===cat)&&(p.name.includes(q)||p.category.includes(q)));
+  if(s==="pop")list.sort((a,b)=>(POP[b.id]||0)-(POP[a.id]||0));
+  if(s==="priceAsc")list.sort((a,b)=>a.price-b.price);
+  if(s==="priceDesc")list.sort((a,b)=>b.price-a.price);
+  if(s==="name")list.sort((a,b)=>a.name.localeCompare(b.name,'ar'));
+  grid.innerHTML=list.length?list.map((p,i)=>p.category==="الملابس"?hangHtml(p,i):`
+   <article class="card" style="animation-delay:${i*60}ms">
+    <div class="ph" onclick="openP('${p.id}')"><img loading="lazy" src="${p.img}" alt="${p.name}"></div>
+    <div class="bd"><h3>${p.name}</h3><span class="price">${p.price} جنيه</span>
+    ${sizesHtml(p)}
+    <div class="buyRow">${qtyHtml(p)}<button class="add" onclick="add('${p.id}')">أضف</button></div>
+    <button class="detailsBtn" aria-expanded="false" onclick="toggleDetails(this)">التفاصيل ▾</button>
+    <div class="hiddenPart"><div class="cat">${p.category}</div><p class="desc">${DESC[p.id]||''}</p>
+    <span class="rate">لا تقييمات بعد — التقييم بعد طلب مؤكد ومستلم</span>
+    <button class="previewBtn" onclick="openP('${p.id}')">المعاينة الكبيرة</button></div></div>
+   </article>`).join(''):'<div class="empty">لا نتائج مطابقة — جرّب كلمة أو فئة تانية.</div>';
 }
-function cartTotal(){ return cartItems().reduce(function(s,i){ return s+i.line; },0); }
-function renderCart(){
-  var items = cartItems();
-  document.getElementById('cart').innerHTML = items.length ? items.map(function(i){
-    return '<div class="cartline"><span>'+i.p.name+'<br><small>'+money(i.p.price)+'</small></span>'
-      + '<span class="qty"><button onclick="changeQty(\''+i.p.id+'\',-1)">−</button><b>'+i.qty+'</b>'
-      + '<button onclick="changeQty(\''+i.p.id+'\',1)">+</button></span>'
-      + '<b>'+money(i.line)+'</b></div>';
-  }).join('') : '<p class="note">لسه ما ضفتش منتجات. اختار من المنتجات فوق.</p>';
-  document.getElementById('total').textContent = money(cartTotal());
-  var count = items.reduce(function(s,i){ return s+i.qty; },0);
-  document.getElementById('cartinfo').textContent = count
-    ? 'طلبك: ' + count + ' منتج · ' + money(cartTotal()) : 'طلبك فاضي';
-}
-function addToCart(id){ cart[id] = (cart[id]||0)+1; renderCart(); }
-function changeQty(id,d){ cart[id] = Math.max(0,(cart[id]||0)+d); renderCart(); }
-function buildOrderMessage(name, phone, address){
-  var lines = ['طلب جديد من متجر DropHub', ''];
-  cartItems().forEach(function(i){
-    lines.push('- ' + i.p.name + ' × ' + i.qty + ' = ' + money(i.line));
-  });
-  lines.push('', 'الإجمالي (من غير الشحن): ' + money(cartTotal()));
-  lines.push('مصاريف الشحن: تُحسب حسب المحافظة وتُؤكد قبل الشحن');
-  lines.push('الدفع: عند الاستلام', '', 'الاسم: ' + name, 'الموبايل: ' + phone, 'العنوان: ' + address);
-  return lines.join('\n');
-}
-document.getElementById('order').addEventListener('click', function(){
-  var name = document.getElementById('name').value.trim();
-  var phone = document.getElementById('phone').value.trim();
-  var address = document.getElementById('address').value.trim();
-  var err = document.getElementById('err');
-  if(!cartItems().length){ err.textContent = 'ضيف منتج واحد على الأقل لطلبك.'; return; }
-  if(name.length < 3){ err.textContent = 'اكتب اسمك بالكامل.'; return; }
-  if(!/^01[0-9]{9}$/.test(phone.replace(/\s/g,''))){ err.textContent = 'اكتب رقم موبايل مصري صحيح من 11 رقم يبدأ بـ01.'; return; }
-  if(address.length < 10){ err.textContent = 'اكتب عنوانك بالتفصيل (المحافظة والمنطقة والشارع).'; return; }
-  err.textContent = '';
-  var url = 'https://wa.me/' + CFG.whatsappNumber + '?text='
-    + encodeURIComponent(buildOrderMessage(name, phone, address));
-  window.open(url, '_blank');
-});
-(function(){
-  var cats = [];
-  CFG.products.forEach(function(p){ if(cats.indexOf(p.category)<0) cats.push(p.category); });
-  var sel = document.getElementById('catfilter');
-  cats.forEach(function(c){ var o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
-  ['search','catfilter','sortby'].forEach(function(id){
-    document.getElementById(id).addEventListener('input', renderProducts);
-    document.getElementById(id).addEventListener('change', renderProducts);
-  });
-})();
-renderProducts(); renderCart();
-</script>
 
-<div id="pmodal" style="display:none;position:fixed;inset:0;background:rgba(10,31,68,.72);z-index:60;overflow:auto;padding:14px">
-<div style="background:#fff;border-radius:18px;max-width:520px;margin:24px auto;padding:16px">
-<button onclick="closeProduct()" style="float:left;border:0;background:#EEF3F8;border-radius:10px;padding:8px 14px;font:inherit;font-weight:800">إغلاق ✕</button>
-<div id="pslider" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;clear:both"></div>
-<div id="pthumbs" style="display:flex;gap:8px;margin-top:8px"></div>
-<div id="pdetail" style="margin-top:12px"></div>
-</div></div>
-<script>
-function openProduct(id){
-  var p = CFG.products.filter(function(x){return x.id===id;})[0]; if(!p) return;
-  var imgs = p.images && p.images.length ? p.images : [p.img];
-  document.getElementById('pslider').innerHTML = imgs.map(function(src){
-    return '<img src="'+src+'" style="width:100%;flex:0 0 100%;scroll-snap-align:start;height:300px;object-fit:cover">';
-  }).join('');
-  document.getElementById('pthumbs').innerHTML = imgs.map(function(src,i){
-    return '<img src="'+src+'" onclick="document.getElementById(\'pslider\').scrollTo({left:'+(i*-100)+'%',behavior:\'smooth\'})" style="width:58px;height:58px;object-fit:cover;border-radius:10px;cursor:pointer;border:2px solid #00C2A8">';
-  }).join('');
-  document.getElementById('pdetail').innerHTML =
-    '<b style="font-size:21px">'+p.name+'</b><div style="color:#7A8CA0">'+p.category+'</div>'
-    + '<p style="line-height:1.9;color:#33475F">'+(p.desc||'')+'</p>'
-    + '<p style="color:#B7791F">'+(p.rating ? '★ '+p.rating+' من '+p.reviews+' تقييم عميل مؤكد' : '☆ لا تقييمات بعد — تقييم العملاء يظهر بعد طلبات مؤكدة ومستلمة')+'</p>'
-    + '<p style="color:#00806E;font-size:22px;font-weight:800">'+money(p.price)+'</p>'
-    + '<p style="color:#5A6B80">الدفع عند الاستلام · مصاريف الشحن تُؤكد قبل الشحن</p>'
-    + '<button class="add" style="width:100%" onclick="addToCart(\''+p.id+'\');closeProduct()">أضف للطلب</button>';
-  document.getElementById('pmodal').style.display='block';
+function hangHtml(p,i){
+  return `<article class="card hangCard" id="clothes" style="animation-delay:${i*60}ms">
+   <div class="hangRail">${HOODIES.map(hd=>`
+    <button class="hangItem${sel[p.id].color===hd.color?' sel':''}" data-color="${hd.color}" onclick="setColor('${p.id}','${hd.color}',this)" aria-label="هودي ${hd.color}">
+     <span class="sway"><img src="${hd.img}" alt="هودي ${hd.color} متعلق"></span>
+     <span class="cname">${hd.color}</span>
+    </button>`).join('')}
+   </div>
+   <div class="hangCtl"><h3>${p.name} — <span class="colorName">${sel[p.id].color}</span></h3><span class="price">${p.price} جنيه</span>
+   ${sizesHtml(p)}
+   <div class="buyRow">${qtyHtml(p)}<button class="add" onclick="add('${p.id}')">أضف</button></div>
+   <button class="detailsBtn" aria-expanded="false" onclick="toggleDetails(this)">التفاصيل ▾</button>
+   <div class="hiddenPart"><div class="cat">${p.category}</div><p class="desc">${DESC[p.id]||''}</p>
+   <span class="rate">لا تقييمات بعد — التقييم بعد طلب مؤكد ومستلم</span>
+   <button class="previewBtn" onclick="openP('${p.id}')">المعاينة الكبيرة</button></div></div>
+  </article>`;
 }
-function closeProduct(){ document.getElementById('pmodal').style.display='none'; }
+function setColor(id,color,btn){
+  sel[id].color=color;
+  const card=btn.closest('.hangCard');
+  card.querySelectorAll('.hangItem').forEach(x=>x.classList.toggle('sel',x.dataset.color===color));
+  card.querySelector('.colorName').textContent=color;
+}
+function toggleDetails(btn){const card=btn.closest('.card');const open=card.classList.toggle('open');btn.setAttribute('aria-expanded',open);btn.textContent=open?'إخفاء التفاصيل ▴':'التفاصيل ▾'}
+function add(id){
+  const key=id+"|"+(sel[id].size||"")+"|"+(sel[id].color||"");
+  if(!cart[key])cart[key]={id,size:sel[id].size,color:sel[id].color,qty:0};
+  cart[key].qty+=sel[id].qty;
+  updateCart();
+}
+function cartCount(){return Object.values(cart).reduce((a,i)=>a+i.qty,0)}
+function cartTotal(){return Object.values(cart).reduce((a,i)=>a+C.products.find(p=>p.id===i.id).price*i.qty,0)}
+function updateCart(){
+  const n=cartCount();
+  document.getElementById('cartInfo').textContent=n?`سلتك: ${n} قطعة — ${cartTotal()} جنيه`:'سلتك فاضية';
+  document.getElementById('checkout').textContent=n?`السلة (${n})`:'السلة';
+}
+function openCart(){
+  const items=Object.entries(cart);
+  const body=items.length?items.map(([key,i])=>{const p=C.products.find(x=>x.id===i.id);const cimg=i.color?(HOODIES.find(x=>x.color===i.color)||{}).img||p.img:p.img;return `
+   <div class="cartItem"><img src="${cimg}" alt="${p.name}">
+    <div class="ci"><b>${p.name}${i.color?` — ${i.color}`:''}</b><span>${i.size?`المقاس: ${i.size} · `:''}${p.price} جنيه للقطعة</span><br><span>الإجمالي: ${p.price*i.qty} جنيه</span></div>
+    <div class="qty"><button aria-label="تقليل" onclick="cartQty('${key}',-1)">−</button><span class="qv">${i.qty}</span><button aria-label="زيادة" onclick="cartQty('${key}',1)">+</button></div>
+    <button class="rm" onclick="cartRemove('${key}')">حذف</button>
+   </div>`}).join(''):'<div class="empty">سلتك فاضية — ضيف منتج الأول.</div>';
+  document.getElementById('sheet').innerHTML=`
+   <button class="close" onclick="closeM()">×</button>
+   <h2>سلة الطلب</h2>
+   <p class="sub">راجع اللي ضفته، عدّل الكمية أو احذف، وبعدين أكّد الإرسال.</p>
+   ${body}
+   ${items.length?`<p class="cartTotal">الإجمالي: ${cartTotal()} جنيه</p>
+   <button class="add" onclick="sendOrder()">إتمام الطلب وإرساله واتساب</button>`:''}`;
+  document.getElementById('modal').classList.add('open');
+}
+function cartQty(key,d){cart[key].qty+=d;if(cart[key].qty<1)delete cart[key];updateCart();openCart()}
+function cartRemove(key){delete cart[key];updateCart();openCart()}
+function sendOrder(){
+  const items=Object.values(cart);
+  if(!items.length)return;
+  const lines=items.map(i=>{const p=C.products.find(x=>x.id===i.id);return `• ${p.name}${i.color?` — ${i.color}`:''}${i.size?` — مقاس ${i.size}`:''} × ${i.qty} = ${p.price*i.qty} جنيه`});
+  const msg=`طلب جديد من متجر DropHub التجريبي:\n${lines.join('\n')}\nالإجمالي: ${cartTotal()} جنيه\nالدفع عند الاستلام، والشحن يُؤكد قبل الإرسال.`;
+  window.open(`https://wa.me/${C.whatsappNumber}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+function openP(id){
+  const p=C.products.find(x=>x.id===id);
+  const imgs=p.category==='الملابس'?HOODIES.map(x=>x.img):[p.img,...C.products.filter(x=>x.id!==id).slice(0,2).map(x=>x.img)];
+  const mainSrc=p.category==='الملابس'?(HOODIES.find(x=>x.color===sel[p.id].color)||HOODIES[0]).img:p.img;
+  document.getElementById('sheet').innerHTML=`
+   <button class="close" onclick="closeM()">×</button>
+   <img class="main" id="mainImg" src="${mainSrc}" alt="${p.name}"${p.category==='الملابس'?' style="object-fit:contain;border:none;box-shadow:none;background:transparent"':''}>
+   <div class="thumbs">${imgs.map((src,i)=>`<img src="${src}" class="${i===0?'on':''}" onclick="document.getElementById('mainImg').src='${src}';[...this.parentNode.children].forEach(t=>t.classList.remove('on'));this.classList.add('on')">`).join('')}</div>
+   <h2>${p.name}</h2><div class="cat">${p.category}</div>
+   <p class="desc" style="font-size:18px">${DESC[p.id]||''}</p>
+   <span class="rate">لا تقييمات بعد — التقييم بعد طلب مؤكد ومستلم</span>
+   <p style="font-size:24px;margin:10px 0">${p.price} جنيه</p>
+   ${sizesHtml(p)}
+   <div class="buyRow">${qtyHtml(p)}<button class="add" onclick="add('${p.id}');closeM()">أضف</button></div>`;
+  document.getElementById('modal').classList.add('open');
+}
+function closeM(){document.getElementById('modal').classList.remove('open')}
+document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeM()};
+document.getElementById('checkout').onclick=openCart;
+document.getElementById('cartInfo').onclick=openCart;
+const tb=document.getElementById('themeBtn');
+const MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+const SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+function setTheme(t){document.documentElement.dataset.theme=t;tb.innerHTML=t==='dark'?SUN:MOON;tb.setAttribute('aria-label',t==='dark'?'الوضع الفاتح':'الوضع الداكن');tb.title=t==='dark'?'الوضع الفاتح':'الوضع الداكن';try{localStorage.setItem('dh-theme',t)}catch(e){}}
+tb.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+try{const saved=localStorage.getItem('dh-theme');if(saved)setTheme(saved)}catch(e){}
+if(new URLSearchParams(location.search).has('dark'))setTheme('dark');
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('.hangItem');if(c)c.classList.add('grabbed')});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,()=>document.querySelectorAll('.hangItem.grabbed').forEach(c=>c.classList.remove('grabbed'))));
+render();updateCart();
+if(new URLSearchParams(location.search).has('clothes')){const el=document.getElementById('clothes');if(el)el.scrollIntoView({block:'start'});}
+if(new URLSearchParams(location.search).has('still')){const st=document.createElement('style');st.textContent='*{animation:none!important;transition:none!important}';document.head.appendChild(st)}
+if(new URLSearchParams(location.search).has('grab')){const c=document.querySelector('.hangItem.sel')||document.querySelector('.hangItem');if(c){c.classList.add('grabbed');c.scrollIntoView({block:'center'});}}
 </script>
-</body></html>
+</body>
+</html>
